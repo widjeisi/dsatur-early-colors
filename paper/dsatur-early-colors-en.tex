@@ -1,0 +1,1211 @@
+% XeLaTeX (twice) or Tectonic. All figures are part of this source.
+\documentclass[10pt,letterpaper]{amsart}
+\usepackage[no-math]{fontspec}
+\setmainfont{cmunrm.otf}[BoldFont=cmunbx.otf,ItalicFont=cmunti.otf,BoldItalicFont=cmunbi.otf]
+
+\usepackage{tikz,amssymb}
+\usepackage[unicode,hidelinks,bookmarksnumbered,bookmarksopen]{hyperref}
+\hypersetup{pdfauthor={Yaroslav Bondarenko},pdftitle={On the Early Introduction of Colors in DSATUR}}
+\renewcommand{\refname}{References}
+\newtheorem{main}{Theorem}
+\renewcommand{\themain}{\Alph{main}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{prop}[lemma]{Proposition}
+\newtheorem{cor}[lemma]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[lemma]{Example}
+\newcommand{\Col}{\operatorname{Col}}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{\textcolor{black}{\textit{#2}}}}
+\newcommand{\sect}[1]{\hyperref[#1]{\S\,\ref*{#1}}}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-8>cmmi7<8-9>cmmi8<9->cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-8>cmsy7<8-9>cmsy8<9->cmsy10}{}
+\addtolength{\textheight}{11pt}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<->cmex10}{}
+\setlength{\emergencystretch}{1.1em}
+\clubpenalty=8000
+\widowpenalty=8000
+\frenchspacing
+\title[Early Introduction of Colors in DSATUR]{On the Early Introduction of Colors in DSATUR}
+\author[Y. Bondarenko]{Yaroslav Bondarenko}
+\thanks{\textcopyright\ 2026 Yaroslav Bondarenko. \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\date{December 29, 2026}
+
+\begin{document}
+\begin{abstract}
+We say that a new color is introduced \emph{early} in DSATUR if a previously used color is still available. We prove that the minimum order of a $k$-chromatic graph in which every optimal coloring requires $k-2$ early introductions, regardless of how ties are broken, is $2k+\Theta(\sqrt k)$. Adding a single edge can reduce the number of required early introductions to zero while preserving all optimal colorings. For $k\ge338$, we realize the maximum number of early introductions on at most $2k+\floor{\sqrt{8k/3}}+20$ vertices. One additional vertex suffices for the construction in which adding an edge reduces this number to zero.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+In a sequential graph coloring algorithm, assigning an available color to a vertex may rule out every optimal completion. We ask how often a DSATUR run must introduce a new color while an old one is still available, and how small a graph can be if this number is as large as possible.
+
+After the first step on a connected graph, DSATUR~\cite{br} always selects a vertex on the boundary of the colored set. Let $P$ be the set of colored vertices and $f$ their coloring. The algorithm selects a vertex $v\notin P$ of maximum \emph{saturation} $\sat_P(v)=|f(N(v)\cap P)|$. Among vertices of equal saturation, it favors those of maximum degree $d(v)$, as in~\cite{hard}. A fixed linear order $\pi$ on the vertices resolves any remaining ties. The \emph{residual degree} variant~\cite{br} uses $|N(v)\setminus P|$ in place of $d(v)$. We work primarily with the first variant.
+
+The usual rule assigns the first available color to the selected vertex. Graphs on which this rule produces a suboptimal coloring for every $\pi$ were studied in~\cite{hard}. As in exact search~\cite{exact}, we allow the algorithm to choose any available old color or to introduce a new one. A color is available if no colored neighbor of the selected vertex has that color. We call the introduction of a new color \emph{early} if $\sat_P(v)<|f(P)|$.
+
+Throughout, $G$ is a finite simple connected graph with $\chi(G)=k\ge3$. Let $\Col_k(G)$ denote the set of proper colorings $f\colon V(G)\to\{1,\ldots,k\}$. Fixing $f\in\Col_k(G)$ and the order $\pi$ determines a unique run. At each step the selected vertex $v$ receives color $f(v)$. Write $v_1,\ldots,v_n$ for the vertices in the order in which they are selected, put $P_i=\{v_1,\ldots,v_i\}$ and $P_0=\emptyset$, and define
+\begin{align*}
+ e_\pi(f)&=\bigl|\{i\colon f(v_i)\notin f(P_{i-1}),\
+                 \sat_{P_{i-1}}(v_i)<|f(P_{i-1})|\}\bigr|,\\
+ b_\pi(G)&=\min_{f\in\Col_k(G)} e_\pi(f).
+\end{align*}
+Both quantities depend on the degree rule. Unless otherwise stated, we use the original degree.
+
+\begin{lemma}\label{prefix}
+For every initial segment of a run with arbitrary tie-breaking, there is a fixed order $\pi$ that reproduces this segment for every optimal coloring extending it. Moreover, $0\le e_\pi(f)\le k-2$. Equality in the upper bound holds if and only if every color from the third onwards is introduced early.
+\end{lemma}
+\begin{proof}
+Place the vertices already selected first in $\pi$, in the order of selection, and order the remaining vertices arbitrarily. If the first $i-1$ steps have been reproduced, then both runs have the same colored set with the same coloring before step $i$. Hence all saturations and degrees being compared agree. The vertex $v_i$ is among the best candidates and precedes all other uncolored vertices in $\pi$. Induction on $i$ proves the first assertion.
+
+Each of the $k$ colors is introduced exactly once. At the first step there are no old colors. After that step the neighbors of $v_1$ have saturation one and all other uncolored vertices have saturation zero. Since the graph is connected, $v_1$ has a neighbor. Thus $v_2$ is adjacent to the first vertex and the second color is also forced. Exactly $k-2$ introductions remain, each contributing either zero or one to $e_\pi(f)$.
+\end{proof}
+
+We call $G$ \emph{extremal} if $b_\pi(G)=k-2$ for every $\pi$. By Lemma~\ref{prefix}, this means that for every way of breaking ties and every optimal coloring, all introductions after the second are early. Let $m(k)$ be the minimum order of an extremal $k$-chromatic graph. Proposition~\ref{compact} establishes the existence of such graphs for all $k\ge3$.
+
+\begin{main}\label{main}
+For $k\ge432$ we have
+\[
+ \sqrt{k}-33\sqrt[4]{k}\le m(k)-2k\le\floor{\sqrt{3k}}+15.
+\]
+In particular, $m(k)=2k+\Theta(\sqrt{k})$.
+\end{main}
+
+Let $u,v$ be nonadjacent. If $f(u)\ne f(v)$ for all $f\in\Col_k(G)$, then $uv$ is called an \emph{implicit edge}~\cite{implicit}. Adding such an edge preserves all optimal colorings. Its effect on the number of early introductions can be as large as possible.
+
+\begin{main}\label{edge}
+For every $k\ge6$ there is a pair of graphs $G,H=G+uv$ of order $2k+\ceil{2\sqrt{k-1}}$ such that $\chi(G)=\chi(H)=k$ and
+\[
+ \Col_k(G)=\Col_k(H),\qquad b_\pi(G)=k-2,\qquad b_\pi(H)=0
+\]
+for every $\pi$. The same pair works for both degree rules. For $k\ge432$ there is such a pair of order at most $2k+\floor{\sqrt{3k}}+16$.
+\end{main}
+
+The equality $b_\pi(H)=0$ means that for each order $\pi$ there is an optimal coloring with no early introductions. This coloring may depend on $\pi$ and on the degree rule.
+
+In the construction of \sect{simple}, the color of the first vertex remains available at every step from the third through the $k$th. Yet the first $k$ vertices have distinct colors in every optimal coloring. How restrictive is this property?
+
+We call an ordered pair $x,y$ an \emph{initial pair} if the algorithm starts with $x,y$ in that order for some $\pi$. Let $r(G)$ denote the maximum size of a set $R$ that contains an initial pair and on which every $f\in\Col_k(G)$ is injective. Let $m_R(k)$ be the minimum in the definition of $m(k)$ under the additional condition $r(G)=k$.
+
+\begin{main}\label{rigid}
+If $G$ is extremal, $|V(G)|=2k+s$ and $r(G)=k-a$, then
+\[
+                   4(k-a)+4\le(s+2a+6)^2.
+\]
+In particular, $\displaystyle\lim_{k\to\infty}\frac{m_R(k)-2k}{\sqrt{k}}=2$.
+\end{main}
+
+The bound proved in \sect{representatives} shows that to improve on the coefficient $2$ we must give up the full set of representatives. In the construction of \sect{flex}, two cliques of order $k$ overlap. Outside their intersection they use the same set of colors, even though there are no edges between the two remaining parts.
+
+\begin{main}\label{joint}
+For $k\ge338$ we have
+\[
+                    m(k)\le 2k+\floor{\sqrt{8k/3}}+20 .
+\]
+Moreover, there is a pair of graphs of order at most $2k+\floor{\sqrt{8k/3}}+21$ satisfying the coloring conditions of Theorem~\ref{edge} for both degree rules. Within the class of graphs in Proposition~\ref{flexbarrier}, the coefficient $\sqrt{8/3}$ is best possible.
+\end{main}
+
+The lower bound in Theorem~\ref{main} rests on the following observation. Suppose an old color $i$ is available at a vertex $v$, but assigning it there would preclude an optimal completion. Then in every optimal extension of the current partial coloring, $v$ has a neighbor of color $i$ that sees every other color even after $v$ is deleted. Counting such neighbors yields a bound on the order of the graph in \sect{lower} and helps us find a large clique in \sect{clique}.
+
+In \sect{lowpair} we study the structure of extremal graphs when $(n-2k)/\sqrt k\to1$. In particular, for every initial pair $x,y$, the neighborhood $N(y)$ contains a clique of order $k-o(k)$. In \sect{limits} we compare the minimum orders of graphs and pairs of graphs.
+
+\smallskip
+\noindent\textit{Formalization.}
+Theorems~\ref{main}--\ref{joint} and the results on cliques and asymptotic bounds have been formalized in Lean~4. The source files and verification logs accompany the paper. The author used GPT-6.3~Astra to explore constructions and proofs, prepare the manuscript and develop the formalization.
+
+\section{Two cliques and an implicit edge}\label{simple}
+
+\newcommand{\chip}[2]{%
+\ifcase#2\draw[fill=white] (#1) circle(6.6pt);
+\or\filldraw[black] (#1) circle(6.6pt) node[text=white,font=\footnotesize\bfseries] {1};
+\or\filldraw[black!62] (#1) circle(6.6pt) node[text=white,font=\footnotesize\bfseries] {2};
+\or\draw[fill=black!13] (#1) circle(6.6pt) node[text=black,font=\footnotesize\bfseries] {3};
+\fi}
+\newcommand{\nine}[1]{\begin{tikzpicture}[x=25pt,y=22pt,line width=.53pt]
+\coordinate (x) at (0,0);\coordinate (y) at (1.1,-1.15);\coordinate (t) at (2.2,0);
+\coordinate (u) at (1.1,1.15);\coordinate (w) at (-1.1,1.15);
+\coordinate (a) at (-1.1,-1.15);\coordinate (b) at (0,-2.30);
+\coordinate (c) at (3.3,-1.15);\coordinate (d) at (2.2,-2.30);
+\draw (w)--(x)--(u)--(t)--(y)--(x)--(a)--(b)--(x);
+\draw (b)--(d)--(y)--(c)--(t);
+\draw (a) .. controls (-1.45,-4.08) and (3.65,-4.08) .. (c);
+\draw[preaction={draw=white,line width=3pt}] (t)--(d);
+\ifnum#1=1\draw[line width=.8pt,dash pattern=on 3pt off 2pt] (x)--(t);\fi
+\chip{x}{1}
+\ifnum#1=0
+\chip{y}{2}
+\foreach \v in {u,w,a,b,c,d,t}{\chip{\v}{0}}
+\else
+\chip{y}{3}\chip{t}{2}\chip{u}{3}\chip{w}{3}\chip{a}{3}\chip{b}{2}\chip{c}{1}\chip{d}{1}
+\fi
+\foreach \v/\pos in {u/above,w/left,x/left,y/below,t/right,a/left,b/below,c/right,d/below}
+\node[\pos=6.1pt,font=\footnotesize] at (\v) {$\v$};
+\end{tikzpicture}}
+
+\begin{figure}[ht]
+\centering
+\nine{0}\hspace{25pt}\nine{1}
+\caption{The first two steps in $G$ and a three-coloring of $G+xt$.}\label{nine}
+\end{figure}
+
+\begin{example}\label{small}
+The graph $G$ on the left in Figure~\ref{nine} has chromatic number three. Indeed, $x,a,b$ form a triangle, and the coloring on the right is proper even for $G+xt$. We show that, for both degree rules and every $\pi$,
+\[
+                    b_\pi(G)=1,\qquad b_\pi(G+xt)=0.
+\]
+
+In $G$ the degrees of $x,y,t$ are $5,4,4$, respectively. Each of $a,b,c,d$ has degree three, and $u,w$ have degrees two and one, respectively. The first vertex selected is $x$, followed by its highest-degree neighbor $y$. They have no common neighbor, and $t$ has the highest degree among all vertices of saturation one. At the second and third steps, switching to residual degrees subtracts one from the degree of every candidate.
+
+If $f(t)=f(x)$, then $c,d$, both adjacent to $t,y$, must receive the third color. This color is then forbidden at $a$ by $c$ and at $b$ by $d$. Since $a,b$ are adjacent to $x$, both must receive color $f(y)$, contradicting the edge $ab$. Hence $xt$ is an implicit edge. At the third step $t$ sees only $y$, so the third color is introduced early.
+
+Adding $xt$ raises the degrees of $x,t$ to six and five. They are now selected first. Of their two common neighbors $y,u$, the vertex $y$ wins under either degree rule. It sees both colors, so the third introduction is forced.
+\end{example}
+
+The following observation lets us handle both degree rules at once. If a vertex $v$ of saturation $d$ has $d+c$ colored neighbors, then for every competing vertex $w$ of the same saturation we have
+\[
+ |N(v)\setminus P|-|N(w)\setminus P|\ge d(v)-d(w)-c.
+\]
+Indeed, $w$ has at least $d$ colored neighbors. In particular, a degree advantage greater than $c$ persists when we switch to residual degrees.
+
+\begin{prop}\label{compact}
+For $k\ge3$ there is an extremal graph $F$ of order $2k+\ceil{2\sqrt{k-1}}$ with $r(F)=k$. It is also extremal under the residual degree rule.
+\end{prop}
+\begin{proof}
+Put
+\[
+  p=\ceil{\sqrt{k-1}},\qquad q=\ceil{(k-1)/p},\qquad \delta=q+2-p.
+\]
+Since $(p-1)^2< k-1\le p^2$, we have $p-2<(k-1)/p\le p$. Thus $q\in\{p-1,p\}$ and $\delta\in\{1,2\}$. Take two disjoint cliques $A,B$ of order $k-1$ each, choose $y\in B$ and put $U=B\setminus\{y\}$. Distribute the vertices of $A$ cyclically among $p$ parts $A_1,\ldots,A_p$, starting with $A_1$. Then $|A_1|=q$ and $1\le |A_i|\le q$.
+
+Add a vertex $x$ and two independent sets $Z=\{z_1,\ldots,z_p\}$ and $L$, where $|L|=q+1$. Choose $L_0\subseteq L$ of size $\delta$. Join $x$ to $y$ and to every vertex of $A\cup L$, each $z_i$ to every vertex of $B\cup A_i$, and each vertex of $L_0$ to every vertex of $U$. Add no other edges. The resulting graph $F$ is connected, since $x$ has neighbors in both cliques and is adjacent to all of $L$, and each $z_i$ has a neighbor in $B$.
+
+The clique $\{x\}\cup A$ requires $k$ colors. For the upper bound, color $A$ and $B$ independently with colors $2$ through $k$, give $x$ and all $z_i$ color $1$, and give all of $L$ the color of $y$. Conversely, in any $k$-coloring all $z_i$ have the unique color missing from $B$. This color is forbidden at every vertex of $A$, since each belongs to some $A_i$. In the clique $\{x\}\cup A$ it must therefore appear at $x$. Hence the vertices of $R=\{x\}\cup B$ have distinct colors in every optimal coloring.
+
+Counting neighbors gives
+\begin{align*}
+ d(x)&=1+(k-1)+(q+1)=k+q+1,& d(y)&=k-1+p,\\
+ d(u)&=k-2+p+\delta=k+q \quad(u\in U),&
+ d(z_i)&=k-1+|A_i|\le k+q-1 .
+\end{align*}
+The degrees in $A$, $L_0$ and $L\setminus L_0$ are $k$, $k-1$ and one, respectively. Since $p\ge2$ and $p\le q+1$, the first vertex is $x$, and $y$ is its unique neighbor of highest degree.
+
+Suppose that after $x,y$ we have colored exactly $j$ vertices of $U$, where $0\le j< k-2$. Each remaining vertex of $U$ is adjacent to every colored vertex except $x$ and sees $j+1$ distinct colors. No vertex has higher saturation, since $x,y$ have no common neighbor. Every candidate outside $U$ has degree strictly less than $k+q$. The vertices of $U$ have exactly $j+1$ colored neighbors, so they also win under the residual degree rule. This completes the induction on $j$.
+
+The first $k$ vertices therefore form exactly the set $R$, which contains the initial pair and meets every color class once. Each step in $U$ introduces a new color while the color of $x$ is available. Thus $F$ is extremal and $r(F)=k$. Finally, $q=p-1$ if $k-1\le p(p-1)$, and $q=p$ otherwise. Since $(p-\tfrac12)^2=p(p-1)+\tfrac14$ and $k-1$ is an integer, these cases correspond to the values $2p-1$ and $2p$ of $\ceil{2\sqrt{k-1}}$, respectively. Hence
+\[
+ |V(F)|=2(k-1)+1+p+(q+1)=2k+\ceil{2\sqrt{k-1}}.\qedhere
+\]
+\end{proof}
+
+\begin{proof}[Proof of the first part of Theorem~\ref{edge}]
+Let $k\ge6$. Then $p\ge3$, $q\ge2$ and $|A_1|=q$. Choose $a\in A_1$ and $\ell\in L_0$ and put
+\[
+                   G=F+\ell a,\qquad H=G+ay.
+\]
+In every $k$-coloring of $G$, the vertex $\ell$ sees $x$ and all of $U$, whence $f(\ell)=f(y)$. The edge $\ell a$ gives $f(a)\ne f(y)$. Thus every $k$-coloring of $G$ is also proper for $H$. Such colorings exist, since in the coloring of Proposition~\ref{compact} we may assign to $a$ any color used on $U$.
+
+In $G$ the degrees of $a,\ell$ have increased to $k+1,k$, respectively. Both are less than $d(y)$ and $d(u)$ for every $u\in U$. The vertices $x,y$ still have no common neighbor, so the proof of Proposition~\ref{compact} gives the same initial segment $x,y,U$ and $k-2$ early introductions.
+
+In $H$ we have $d(y)=k+p$, $d(a)=k+2$ and $d(x)=k+q+1$. If $q=p$, then $x$ is the unique vertex of maximum degree and $y$ outranks all its other neighbors. If $q=p-1$, then exactly $x$ and $y$ have maximum degree, and they are adjacent. Thus for any $\pi$ these two vertices come first in one order or the other. Their unique common neighbor $a$ is forced to take the third color.
+
+To determine the fourth vertex, consider the uncolored vertices of saturation two. These are precisely $z_1$, the vertices of $A\setminus\{a\}$, and $\ell$. All others have saturation at most one. The degree of $z_1$ is $k-1+q\ge k+1$, whereas its competitors have degree $k$. Hence $z_1$ comes next and repeats the color of $x$. Every vertex of $U$ sees the colors of $y,z_1$. To see all three colors, an uncolored vertex would have to be adjacent to both $y$ and $a$, since their colors have each appeared only once. But the only common neighbors of $y$ and $a$ in $H$ are $x,z_1$, both already colored. All remaining vertices outside $U$ have degree less than $k+q$.
+
+Fix $\pi$ and a degree rule. Let $u_*$ be the first vertex of $U$ in $\pi$. In the coloring of Proposition~\ref{compact}, permute the colors on $A$ so that $f(a)=f(u_*)$. This is possible because $f(u_*)\ne f(y)$. This permutation changes neither the first four vertices selected nor the order in which the algorithm selects them. All vertices of $U$ have the same degree and the same colored neighbors, so $u_*$ comes first among them. It repeats the third color. Once $j\ge1$ vertices of $U$ have been colored, each remaining vertex of $U$ sees all $j+2$ colors used so far on $y,z_1$ and these $j$ vertices. It outranks all competitors outside $U$ by degree and must introduce a new color. At each of the steps considered, the colored neighbors of the selected vertex have distinct colors. Thus all strict comparisons remain valid for residual degrees. By the end of the traversal of $U$ all colors have appeared. Completing the run according to $f$ requires no new colors, so $b_\pi(H)=0$.
+\end{proof}
+
+\section{A lower bound}\label{lower}
+
+Let $G$ be extremal, with $n=|V(G)|$ and $\Delta=\Delta(G)$. We first prove that $n\ge 2k+3$. For this it suffices to consider the steps preceding the introduction of the third color. To bound $n-2k$ for large $k$, we will track all early introductions.
+
+Call a vertex \emph{large} if its degree is at least $k$ and \emph{small} otherwise. Let $H$ be the subgraph induced by the large vertices. Any proper partial coloring from a palette of $k$ colors that colors all large vertices extends to an optimal coloring. Indeed, the remaining small vertices can be colored greedily in any order.
+
+Consider initial segments of DSATUR runs using only colors from $\{1,2\}$. Call such a segment \emph{extendible} if its coloring extends to a proper $k$-coloring. In particular, the empty segment is extendible. The boundary of the colored set consists of the uncolored vertices with a colored neighbor. At the end of an extendible segment no boundary vertex sees both colors. Otherwise the next step would force the introduction of a third color, contradicting extremality. Thus, once at least one step has been taken, any vertex of maximum degree on the boundary may be selected. By Lemma~\ref{prefix} we may break ties as we proceed.
+
+\begin{lemma}\label{boundary}
+At the end of every extendible segment, at least $k-1$ large vertices remain uncolored. If the segment is nonempty and none of these vertices lies on the boundary, at least $k+1$ remain.
+\end{lemma}
+\begin{proof}
+If at most $k-2$ large vertices remain, assign them distinct colors from $3,\ldots,k$ and finish by coloring the small vertices. This argument still applies after any proper move using one of the first two colors. Thus, as long as uncolored vertices remain, such a move is possible and preserves extendibility. This gives a two-coloring of $G$, a contradiction.
+
+Now suppose that $k-1$ or $k$ large vertices remain and none lies on the boundary. Color small vertices with colors $1,2$ until a large vertex first appears on the boundary. Until then the colors of the remaining large vertices can be taken from any optimal coloring of $G$. A large vertex must eventually reach the boundary by connectivity.
+
+Let $p$ be the last small vertex colored. It is the only colored vertex adjacent to any of the remaining large vertices. Hence the segment is still extendible. Indeed, permute the colors of an optimal coloring of $G$ so that the color of $p$ agrees with the one already assigned, and use this coloring on the remaining large vertices.
+
+DSATUR now selects a large vertex $v$ adjacent to $p$. Give it the other of the two colors. If there were $k-1$ large vertices, colors $3,\ldots,k$ suffice for the rest. This gives an extendible segment with $k-2$ uncolored large vertices, contradicting the first assertion. If there were $k$, one of them is nonadjacent to $p$ since $d(p)<k$. In the extension, give that vertex the color of $p$ and assign the other $k-2$ vertices distinct colors from $3,\ldots,k$. Thus the segment ending at $v$ is extendible.
+
+There are now $k-1$ large vertices left. If any lies on the boundary, color a large vertex at the next step with one of the two colors. Again this yields an extendible segment with $k-2$ large vertices left. If none lies on the boundary, repeat the argument for the case of $k-1$ large vertices already considered.
+\end{proof}
+
+\begin{lemma}\label{degree}
+For every initial pair $x,y$ we have $N(x)\cap N(y)=\emptyset$. Moreover, $k+1\le\Delta\le n-k$.
+\end{lemma}
+\begin{proof}
+An initial pair is extendible because its vertices are adjacent. A common neighbor would force the third color. If $\Delta>n-k$, then $d(y)\le n-\Delta<k$, so $x$ has no large neighbor. There are at most $k-2$ vertices outside $N[x]$. This contradicts Lemma~\ref{boundary} after the first step.
+
+Suppose $\Delta\le k$. Then all large vertices have the same degree $k$. We first show that $H$ is bipartite. Among all proper colorings of $H$ from a palette of $k$ colors, choose one in which colors $1,2$ together cover as many vertices as possible. Suppose some vertex $w$ has another color. In some component of the subgraph induced by colors $1,2$, the vertex $w$ has neighbors of both colors. Otherwise, by interchanging the two colors in individual components, we could make all neighbors of $w$ that have either color monochromatic and add $w$ to the other class.
+
+Join two such neighbors of $w$ of different colors by a path in this component. The coloring of $H$ extends to an optimal coloring of $G$. Start the run at one end of the path and follow the path according to this coloring. Each successive choice is allowed, since all boundary vertices have saturation one and the next vertex on the path has maximum degree. Once the other end is colored, $w$ sees both colors. This contradiction proves that $H$ is bipartite.
+
+Now start with a large vertex, which exists by Lemma~\ref{boundary}. Color one component of $H$ at a time, using its bipartition to assign colors $1,2$. On completing a component, select a large vertex on the boundary if one exists and start its component. Otherwise, color a small vertex. For the first vertex of each component and for each small vertex, choose an available color from $1,2$.
+
+We verify that the segment remains extendible. At any stage, only the last of the colored small vertices, say $p$, can be adjacent to uncolored large vertices. Indeed, we select a small vertex only when there are no large vertices on the boundary. To extend the coloring, take a two-coloring of $H$ consistent with the large vertices already colored. If $p$ exists, replace the color of $p$ by color $3$ on all as yet uncolored large vertices in this two-coloring. The resulting coloring is proper, and we can finish by coloring the remaining small vertices.
+
+Consequently, saturation is always constant on the boundary. While a component is in progress, we may select a vertex of that component adjacent to an already colored vertex in it. The color prescribed by the bipartition is available, since all colored neighbors have the same color. We can thus color all large vertices, contrary to Lemma~\ref{boundary}.
+\end{proof}
+
+\begin{prop}\label{stronglower}
+For $k\ge3$, every extremal $k$-chromatic graph has at least $2k+3$ vertices.
+\end{prop}
+\begin{proof}
+Suppose $n\le2k+2$. We show that the vertices of maximum degree form an independent set. If two such vertices $x,y$ are adjacent, they form an initial pair. By Lemma~\ref{degree},
+\[
+                 2k+2\le 2\Delta=|N(x)\cup N(y)|\le n\le 2k+2.
+\]
+Hence $\Delta=k+1$ and the neighborhoods of $x,y$ partition $V(G)$. For every neighbor $z$ of $x$ of degree $\Delta$ we have $N(z)=N(y)$, since the same argument applies to the pair $x,z$. The neighbors of $y$ of degree $\Delta$ satisfy the analogous property.
+
+Start with $x,y$. All remaining vertices lie on the boundary. As long as vertices of degree $\Delta$ remain, give each the color of the vertex among $x,y$ with the same neighborhood. This change is valid in every optimal completion. All uncolored large vertices now have degree $k$. If some optimal completion gives one of them color $1$ or $2$, select that vertex and keep its color. Otherwise give any of them an available color from $1,2$. This creates no conflict with the remaining large vertices in the chosen completion, and the small vertices can be recolored. Repeating these steps colors all large vertices, contrary to Lemma~\ref{boundary}.
+
+Thus every neighbor of a vertex $x$ of maximum degree has degree at most $k$. Indeed, for a highest-degree neighbor $y$ we have $d(y)\le n-\Delta\le k+1$. If $d(y)=k+1$, then $d(x)=d(y)=\Delta$, contradicting the independence just proved. In particular, any large neighbor of $x$ can be selected second.
+
+Fix such a vertex $x$ and put
+\[
+ O=V(G)\setminus N[x],\qquad S=\{y\in N(x):d(y)=k\}.
+\]
+We have $|O|=n-\Delta-1\le k$. If $S$ is empty, no large vertex lies on the boundary after the first step, contradicting Lemma~\ref{boundary}. For each $y\in S$, all its $k-1$ neighbors other than $x$ lie in $O$ by Lemma~\ref{degree}. In particular, $S$ is independent. Let $A$ consist of the vertices of $O$ adjacent to at least one vertex of $S$, and let $B=O\setminus A$. Then $k-1\le|A|\le|O|\le k$ and $|B|\le1$.
+
+We claim that if $|A|=k$, then $A$ is not a clique. In this case $A=O$, $\Delta=k+1$, and at least two vertices of $S$ are needed to cover $A$ by their neighborhoods. The neighborhoods of these two vertices of $S$ in $A$ intersect, since $2(k-1)>k$. If $A$ is a clique, then a common neighbor in $A$ has degree at least $(k-1)+2=\Delta$, and all other vertices of $A$ have degree at least $k$. This common neighbor and any other vertex of $A$ then form an initial pair with a common neighbor in $A$, which is impossible.
+
+We will color only large vertices, according to the rule
+\[
+       f(v)=1\quad(v\in\{x\}\cup A),\qquad
+       f(v)=2\quad(v\in S\cup B).
+\]
+Every proper initial segment obtained in this way starting at $x$ is extendible. First give color $2$ to all remaining vertices of $S$, which is allowed by the definition of $A$. If at least two vertices in $O$ have already been colored, at most $k-2$ large vertices remain, and colors $3,\ldots,k$ suffice for them. Otherwise give color $2$ to the vertex of $B$, if present. The set $A$ can be colored with $k-1$ colors from $1,3,\ldots,k$, since either $|A|\le k-1$ or $A$ contains two nonadjacent vertices that can share a color. At most one vertex of $A$ has a prescribed color, so we need only permute the color names. All large vertices are now colored.
+
+It remains to check that the rule gives legal moves. Start with $x$ and any vertex of $S$. As long as $S$ contains uncolored vertices, favor them when degrees tie. Thus every vertex selected from $O$ before we finish $S$ has degree greater than $k$. It is adjacent to some already colored vertex of $S$. Indeed, otherwise it is nonadjacent to the second vertex of the run, implying $|O|=k$ and $\Delta=k+1$. It could then have reached the boundary only through an earlier colored vertex of $O$, also of degree $\Delta$. This contradicts the independence of the maximum-degree vertices.
+
+Thus until we finish $S$, every vertex selected from $O$ belongs to $A$ and sees color $2$. Once we finish $S$, this holds for all remaining vertices of $A$. If the vertex of $B$ reaches the boundary, it is adjacent to a colored vertex of $A$ and sees color $1$. The vertices of $S$ always see the color of $x$. Since the segment is extendible, no boundary vertex sees both colors. Hence the prescribed color is always available. As long as uncolored large vertices remain in $S\cup A$, there is a large vertex on the boundary. When they are exhausted, at most one large vertex remains, contradicting Lemma~\ref{boundary}.
+\end{proof}
+
+We now turn to the excess $s=n-2k$. Fix $\pi$. At each step choose an old color whenever this allows an extension to a proper $k$-coloring. Otherwise take a new color from any such extension. Since an optimal coloring exists at the outset, this rule yields at least one complete run. Number the resulting classes $C_1,\ldots,C_k$ in order of first appearance. From here on, the subscripts in $v_j$ and $P_j$ refer to colors. Write $v_j$ for the first vertex of class $C_j$ and $P_j$ for the set of vertices colored before $v_j$.
+
+For $j\ge3$ at least one old color $i$ is available at $v_j$, since extremality makes each of the last $k-2$ introductions early. Yet the color selection rule ensures that in no optimal extension of the coloring of $P_j$ does $v_j$ receive an old color. Both properties depend only on the coloring of $P_j$. This allows us to vary the extension in the next lemma.
+
+\begin{lemma}\label{witness}
+Let $j\ge3$ and suppose that color $i<j$ is available at $v_j$. Consider any optimal extension of the coloring of $P_j$ and denote its classes by $C_1,\ldots,C_k$, retaining the old color labels and labeling the color of $v_j$ by $j$. Then $v_j$ has a neighbor $w\in C_i\setminus P_j$ that has a neighbor in every other class in $G-v_j$. In particular, $|C_j|\ge2$.
+\end{lemma}
+\begin{proof}
+All neighbors of $v_j$ of color $i$ lie outside $P_j$. Delete $v_j$. If each of these neighbors misses some color other than $i$, recolor it with such a color. These changes are compatible because $C_i$ is independent. Restoring $v_j$ with color $i$ gives an optimal extension of the coloring of $P_j$ in which $v_j$ receives an old color. This contradicts the color selection rule. Hence the required $w$ exists. It has a neighbor in $C_j\setminus\{v_j\}$, proving the last assertion.
+\end{proof}
+
+Return to the chosen coloring. Call such a vertex $w$ a \emph{witness} for $i,j$. The requirement that a vertex see every other color class is familiar from the definition of the $b$-chromatic number~\cite{bchrom}. Here it is essential that this property persist after the deletion of $v_j$. The vertex $w$ has at least one neighbor in each of the $k-1$ other classes and an extra neighbor in $C_j$. Thus the number of distinct indices $j$ for which $w$ serves as a witness is at most
+\[
+                 d(w)-(k-1)\le\Delta-(k-1)\le s+1
+\]
+by Lemma~\ref{degree}.
+
+For $j\ge3$ the vertex $v_j$ has a neighbor in each earlier class, since otherwise it could receive the color of that class. Moreover, there is an edge from $C_j\setminus\{v_j\}$ to every other class. Otherwise we could move this entire set into a single other class. This would preserve the coloring of $P_j$ but leave $v_j$ alone in its class, contrary to Lemma~\ref{witness}. Hence at least two edges join $C_j$ to each earlier class. For a later class, apply the same argument to that class.
+
+We call a class $C_j=\{v_j,u_j\}$ with $j\ge3$ a \emph{pair}. The vertex $u_j$ sees every other class. The sum of the degrees of $v_j,u_j$ is at most $2(k+s)$, and each of the $k-1$ other classes accounts for at least two edges. Consequently, at most $2(s+1)$ classes are joined to the pair by three or more edges.
+
+\begin{lemma}\label{late}
+Let $C_j=\{v,u\}$ be a pair with $v=v_j$, and suppose that color $i<j$ is available at $v$. If $|C_i|\le2$, then $k-j\le4(s+1)$.
+\end{lemma}
+\begin{proof}
+The class $C_i$ contains an already colored vertex and a witness outside $P_j$. Thus $|C_i|=2$. At least two edges join $C_i$ to each other class $C_t$. This was shown above for $\max\{i,t\}\ge3$. If $\{i,t\}=\{1,2\}$, one edge joins the first two vertices of the run and another joins the witness to $C_t$.
+
+We claim that for $t>j$ there are at least five edges from $C_i\cup C_j$ to $C_t$. Put $B=C_i\cap N(v)$. Temporarily remove $C_t$ and replace classes $i,j,t$, respectively, by
+\[
+             (C_i\setminus B)\cup\{v\},\qquad B,\qquad\{u\}.
+\]
+All three sets are independent. The coloring of $P_j$ is preserved, since $B$, $C_j$ and $C_t$ are disjoint from $P_j$. If each vertex of the original $C_t$ could be added to one of the three sets, we could make all these additions simultaneously by independence of $C_t$. Then $v$ would receive the old color $i$. Hence some vertex $z\in C_t$ sees all three sets and has two neighbors in one of the original classes $C_i,C_j$. There is another edge from $C_t\setminus\{z\}$ to that same class, since both $v_t$ and $C_t\setminus\{v_t\}$ see it. At least two edges go to the other class.
+
+In the sum of the degrees of the four vertices of $C_i\cup C_j$, each of the two classes contributes at least $2(k-1)$. Each $C_t$ with $t>j$ contributes at least one additional edge. Thus
+\[
+         4(k-1)+(k-j)\le\sum_{z\in C_i\cup C_j}d(z)\le4(k+s).
+\]
+\end{proof}
+
+\begin{lemma}\label{exchange}
+Retain the notation of the preceding lemma, with no restriction on $|C_i|$. Let $C_t=\{p,q\}$ be a later pair, and suppose the only edges between the two pairs are $up,vq$. Then $p$ has a neighbor in $C_i\cap P_j$. If the witness $w$ for $i,j$ is unique and no vertex of $C_i\setminus P_j$ is adjacent to both $p,q$, then $p$ is also adjacent to $w$.
+\end{lemma}
+\begin{proof}
+In the absence of the first neighbor we could replace $C_i,C_j,C_t$ by the independent sets
+\[
+        (C_i\cap P_j)\cup\{v,p\},\qquad\{u,q\},\qquad C_i\setminus P_j.
+\]
+Indeed, $v$ has no neighbor in $C_i\cap P_j$ because $i$ is available, and $vp,uq$ are nonedges. This would preserve the coloring of $P_j$ and give $v$ color $i$.
+
+Now interchange $u$ and $p$. Both vertices lie outside $P_j$, and the new classes $\{v,p\}$ and $\{u,q\}$ are independent. By Lemma~\ref{witness} there is a witness $w'\in C_i\setminus P_j$ for this extension. It is adjacent to $v,p$ and sees $\{u,q\}$. By hypothesis it is nonadjacent to $q$, hence adjacent to $u$. In the original coloring after deletion of $v$, the vertex $w'$ sees color $j$ at $u$ and color $t$ at $p$. All other colors are unchanged. Thus $w'$ was already a witness in that coloring, so $w'=w$.
+\end{proof}
+
+When choosing witnesses from a class $C_i$, we can always exclude $v_i$. To obtain the desired coefficient in the lower bound, we need to exclude one more vertex simultaneously for all the introductions under consideration.
+
+Fix an integer $b\ge1$ and put
+\[
+              D_0=s+2+5b(s+1),\qquad T=2D_0+s+1.
+\]
+Let $J_i$ be the set of indices $j$ with $i<j\le k-T$ for which $C_j$ is a pair and color $i$ is available at $v_j$.
+
+\begin{lemma}\label{pool}
+If $i\ge3$ and $3\le |C_i|\le b+1$, then $C_i$ contains a set of $|C_i|-2$ vertices that includes a witness for $i,j$ for every $j\in J_i$.
+\end{lemma}
+\begin{proof}
+Put $r=v_i$ and $W=C_i\setminus\{r\}$. Suppose none of the sets $W\setminus\{w\}$ works. Then for every $w\in W$ there is a $j_w\in J_i$ for which $w$ is the unique witness. Indeed, a witness exists and $r$ is already colored. In particular, $w\notin P_{j_w}$.
+
+Include in $D$ the indices of all classes of size at least three. There are at most $s+2$ of them, since $\sum_i(|C_i|-2)=s$ and only the first two classes can be singletons. For each $w$ add the index $j=j_w$ and the indices of all classes joined to $C_j$ by at least three edges or containing at least two neighbors of $u_j$ or of $w$. The first condition excludes at most $2(s+1)$ indices. Each of $u_j,w$ sees every other class, so each accounts for at most $s+1$ further indices. Since $|W|\le b$, we obtain
+\[
+                |D|\le s+2+b\bigl(1+4(s+1)\bigr)\le D_0.
+\]
+If $t>j_w$ and $t\notin D$, then $C_t$ is a pair and the two edges between it and $C_{j_w}$ form a matching. Indeed, both vertices of $C_t$ see $C_{j_w}$, and $u_{j_w}$ has exactly one neighbor in $C_t$.
+
+We show that $r$ sees every class whose index lies outside $D$. This is already known for earlier classes. Let $j_0=\min_{w\in W}j_w$. Since $P_{j_0}\subseteq P_{j_w}$ and $w\notin P_{j_w}$, we have $C_i\cap P_{j_0}=\{r\}$. If $i<t<j_0$ and $r$ misses $C_t$, then color $i$ is available at $v_t$. Its witness in $W$ has two neighbors in $C_t$, so $t\in D$. If $t>j_0$ and $t\notin D$, the first part of Lemma~\ref{exchange} applied to $j_0$ gives a vertex of $C_t$ with a neighbor in $C_i\cap P_{j_0}=\{r\}$.
+
+Thus $r$ sees at least $k-1-|D|$ classes. Since $d(r)\le k+s$, at most $s+1+|D|$ classes contain two or more neighbors of $r$. Take the last $T$ indices together with $\max_w j_w\le k-T$. From these $T+1$ indices exclude the elements of $D$ and the indices of classes containing at least two neighbors of $r$. At most $2|D|+s+1\le T$ indices are excluded. Since $\max_w j_w\in D$, any remaining index $t$ is strictly greater than all $j_w$.
+
+Both vertices of $C_t$ see $C_i$, and at least one of them, say $p$, is nonadjacent to $r$. Among the neighbors of $p$ in $W$, choose $w$ with $j_w$ as small as possible. By the choice of $D$, no vertex of $W$ has two neighbors in $C_t$. By the second part of Lemma~\ref{exchange}, the endpoint in $C_t$ of the edge from $u_{j_w}$ is adjacent to the unique witness $w$. This endpoint is $p$, since $w$ has only one neighbor in $C_t$. By the first part of the same lemma, $p$ has a neighbor $a\in C_i\cap P_{j_w}$. But $a\ne r$, so $a\in W$. Now $a\notin P_{j_a}$ and $a\in P_{j_w}$ imply $j_a<j_w$, contrary to the choice of $w$.
+\end{proof}
+
+\begin{proof}[Proof of the lower bound in Theorem~\ref{main}]
+By Lemma~\ref{witness} at most two classes are singletons. Hence
+\[
+             \sum_{|C_i|\ge3}(|C_i|-2)
+             =s+\bigl|\{i:|C_i|=1\}\bigr|\le s+2.
+\]
+Set aside the first two introductions, the last $T$ introductions, and all introductions of classes of size at least three. For each remaining $j$, choose one available old color $i$. By Lemma~\ref{late}, $|C_i|\ge3$ since $T>4(s+1)$.
+
+For the chosen $i$ we have $j\in J_i$. By Lemma~\ref{pool}, $|C_i|-2$ witnesses suffice for each such class, except for the first two classes and classes of size at least $b+2$. In each exceptional class $|C_i|-1$ vertices suffice, since $v_i$ is already colored. Each class of size at least $b+2$ contributes at least $b$ to the sum of the excesses $|C_i|-2$. Thus there are at most $\floor{(s+2)/b}$ such classes. In total, $s+4+\floor{(s+2)/b}$ vertices suffice, each serving as a witness at most $s+1$ times. Consequently,
+\begin{equation}\label{finite}
+\begin{aligned}
+ k &\le 2+(s+2)+T+(s+1)\left(s+4+\floor{\frac{s+2}{b}}\right)\\
+   &=(s+1)\left(s+8+10b+\floor{\frac{s+2}{b}}\right)+5 .
+\end{aligned}
+\end{equation}
+In particular, taking $b$ of order $\sqrt{s+1}$ makes the right-hand side $s^2+O((s+1)^{3/2})$.
+
+For an explicit bound we need only consider the case $s\le z=\floor{\sqrt{k}}$. Put $t=\floor{\sqrt z}$ and $b=t+1$. Since $z<(t+1)^2$, we have $(s+2)/(t+1)<t+3$. By~\eqref{finite},
+\[
+         k\le (s+1)(s+11t+20)+5\le(s+11t+22)^2.
+\]
+Hence $\sqrt{k}\le s+11t+22\le s+33\sqrt[4]{k}$. It remains to take a graph of order $m(k)$.
+\end{proof}
+
+\section{Representatives of color classes}\label{representatives}
+
+Let $G$ be extremal and let $R$ be a set containing an initial pair $x,y$ such that every optimal coloring is injective on $R$. Fix one such coloring $f$. Put
+\[
+ K=|R|,\qquad M=n-2K+2,\qquad X=N(x),\qquad Y=N(y).
+\]
+In this section we call the vertices of $R\setminus\{x,y\}$ \emph{representatives}. In every optimal coloring, the class of each representative meets both $X$ and $Y$, since otherwise we could recolor $x$ or $y$ with its color. These neighborhoods are disjoint by Lemma~\ref{degree}. Since $y\in X$ and $x\in Y$, both neighborhoods have size at least $K-1$. Write
+\[
+ |X|=K-1+d,\quad |Y|=K-1+h,\quad
+ |V(G)\setminus(X\cup Y)|=M-d-h .
+\]
+Here $0\le h\le d$ since $d(x)=\Delta$. By the choice of the second vertex, every vertex in $X$ has degree at most $d(y)=K-1+h$.
+
+\begin{lemma}\label{outside}
+At most $d(M-d)$ representatives lie outside each of the neighborhoods $X,Y$.
+\end{lemma}
+\begin{proof}
+Let $z$ be one of $x,y$, and let $v$ be a representative nonadjacent to $z$. Then $v$ has a neighbor $w$ of color $f(z)$ that sees every other color in $G-v$. Otherwise, as in Lemma~\ref{witness}, we could recolor all neighbors of $v$ of color $f(z)$ and then give $v$ the color of $z$. None of the recolored neighbors would belong to $R$, since $z$ is nonadjacent to $v$ and is the only vertex of $R$ of color $f(z)$. This would give an optimal coloring in which $v,z$ have the same color.
+
+For each such $v$ choose one witness $w$. The vertex $w$ has two neighbors of color $f(v)$, and distinct representatives have distinct colors. Thus the number of representatives choosing the same $w$ is at most
+\[
+             d(w)-(k-1)\le (K-1+d)-(k-1)\le d.
+\]
+If $w\in X$, the same argument gives the upper bound $h$.
+
+When $z=x$, all witnesses lie outside $X$. This region already contains $x$ and, in $Y$, at least one vertex of each of the $K-2$ represented colors. None of these vertices can be a witness. At most $n-|X|-(K-1)=M-d$ positions remain. This gives the first bound.
+
+When $z=y$, all witnesses lie outside $Y$. At most $d$ positions are available in $X$, since $X$ contains $y$ and all $K-2$ represented colors. Outside $X\cup Y$ at most $M-d-h$ positions remain. The resulting bound is $dh+(M-d-h)d=d(M-d)$.
+\end{proof}
+
+Each of the $K-2$ classes of representatives contains at least two vertices. Together with $x,y$ they account for at least $2(K-2)+2$ vertices, so at most $n-2K+2=M$ of these classes have size greater than two. In each remaining pair one vertex lies in $X$ and the other in $Y$. The type of a pair is determined by which neighborhood contains its representative.
+
+\begin{lemma}\label{types}
+At least three edges join any two pairs of different types.
+\end{lemma}
+\begin{proof}
+Let the pairs be $\{v,u\}$ and $\{p,q\}$, with representatives $v,p$, where $v,q\in Y$ and $u,p\in X$. In each pair the representative sees every other class meeting $R$, since otherwise it could take that class's color. The same holds for its partner. Otherwise we could recolor the partner with a missing color, and the representative's class would cease to meet one of the neighborhoods. As shown above, this is impossible in any optimal coloring.
+
+Thus each of the four vertices has a neighbor in the other pair. If only two edges join the pairs, they form a matching. If $v,p$ are nonadjacent, these edges are $vq,up$. Replacing the two classes by $\{v,p\},\{u,q\}$ gives the representatives the same color. If $v,p$ are adjacent, the edges are $vp,uq$, and we can form the pairs $\{v,q\},\{u,p\}$. Both vertices of the first pair lie in $Y$ and hence are nonadjacent to $x$. Giving $x$ their color again yields a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rigid}]
+Take $R$ of maximum size, so that $K=k-a$. Choose one of the pairs, if any. As in the proof of Lemma~\ref{types}, at least two edges join it to each of the other $K-1$ classes meeting $R$. The sum of its vertex degrees is at most $2(K-1+d)$. Each pair of the other type contributes at least one additional edge by Lemma~\ref{types}. There are therefore at most $2d$ such pairs. The representatives of all pairs of the chosen type lie in one of the two disjoint neighborhoods and hence outside the other. By Lemma~\ref{outside} there are at most $d(M-d)$ of them. Including classes of size greater than two, we obtain
+\[
+                   K-2\le M+2d+d(M-d).
+\]
+If there are no pairs, the inequality is immediate. Since $4d(M+2-d)\le(M+2)^2$, we have
+\[
+              4K+4\le 4M+12+(M+2)^2=(M+4)^2.
+\]
+Substitute $K=k-a$ and $M=s+2a+2$.
+
+For $a=0$ we have $s+6\ge2\sqrt{k+1}$. Applying this bound to a graph of order $m_R(k)$ and using Proposition~\ref{compact}, we obtain
+\[
+  2\sqrt{k+1}-6\le m_R(k)-2k\le\ceil{2\sqrt{k-1}} .
+\]
+Dividing by $\sqrt k$ and passing to the limit proves the second assertion.
+\end{proof}
+
+\section{A clique in an extremal graph}\label{clique}
+
+When $n=2k+s$ and $s=o(k)$, almost all classes in the coloring of \sect{lower} have size two. We show that we can select one vertex from almost every such pair so that the selected vertices form a clique.
+
+\begin{prop}\label{core}
+Let $G$ be extremal, with $|V(G)|=2k+s$ and $k\ge10s+18$. Then
+\[
+                    \omega(G)\ge k-3s-6 .
+\]
+\end{prop}
+\begin{proof}
+Consider the coloring of \sect{lower}. Recall that a pair is a class of size two with index $j\ge3$. If $h$ of the classes $C_3,\ldots,C_k$ have size at least three, then by Lemma~\ref{witness},
+\[
+                  2k+s\ge 2+2(k-2)+h.
+\]
+Thus $h\le s+2$ and there are at least $k-s-4$ pairs.
+
+We need two bounds. By Lemma~\ref{degree}, $\Delta\le k+s$. If a vertex sees every other class and has at least two neighbors in $t$ of them, then $k-1+t\le\Delta$, giving $t\le s+1$. Next, as shown in \sect{lower}, for $j\ge3$ each earlier class is seen by both $v_j$ and at least one vertex of $C_j\setminus\{v_j\}$. In particular, both vertices of a pair see each earlier class. At least two edges join a pair to any other class, since the later of the two classes has index at least three. The sum of the degrees in a pair is at most $2(k+s)$. Subtracting two edges for each of the $k-1$ other classes shows that at most $2(s+1)$ classes are joined to the given pair by at least three edges.
+
+\smallskip
+\noindent\emph{Exchanges.}
+Let $C_{j_0}=\{v,u\}$ be the first pair, with $v=v_{j_0}$. Delete $v$ and keep the colors of all vertices in $P_{j_0}$ fixed. In the coloring of $G-v$, call the unique vertex of color $j_0$ the \emph{free vertex}. Initially this is $u$. Suppose $z$ is free and $\{a,b\}$ is an unchanged pair with index greater than $j_0$. If $z\not\sim a$, give $z$ the color of the pair and give $b$ color $j_0$. Denote this exchange by $z\to b$. The coloring remains proper, since $\{a,b\}$ and $\{z\}$ are replaced by independent sets $\{a,z\}$ and $\{b\}$. All affected vertices lie outside $P_{j_0}$.
+
+After any sequence of exchanges, the free vertex sees every other color in the resulting coloring. Otherwise we could recolor it with a missing color and restore $v$ with color $j_0$. This would give an optimal extension of the coloring of $P_{j_0}$ in which $v$ is the only vertex of color $j_0$. This contradicts Lemma~\ref{witness}, since at least one old color was available when $v$ was selected.
+
+\smallskip
+\noindent\emph{Selecting the pairs.}
+The vertex $u$ sees every later pair. Let $D$ consist of the indices $i>j_0$ for which $C_i$ is a pair containing exactly one neighbor of $u$. Write $C_i=\{a_i,b_i\}$, where $u\sim b_i$ and $u\not\sim a_i$. Discarding the first pair and at most $s+1$ pairs containing two neighbors of $u$ gives
+\[
+         |D|\ge (k-s-4)-1-(s+1)=k-2s-6>8(s+1)+3 .
+\]
+The last inequality follows from $k\ge10s+18$. Each vertex $b_i$ sees all other classes of the original coloring. Indeed, after the exchange $u\to b_i$ it is free, and all classes except $i$ and $j_0$ are unchanged. In the original class $C_{j_0}$ it has the neighbor $u$.
+
+We claim that if exactly two edges join $C_i$ and $C_j$ for $i,j\in D$ with $i\ne j$, then $b_i\sim b_j$. Suppose instead that $b_i\not\sim b_j$. Then $b_i\sim a_j$ and $b_j\sim a_i$, since both vertices see the opposite pair. Perform the exchanges $u\to b_i\to a_j$. The second is allowed because $b_i\not\sim b_j$. Now $a_j$ is free and sees the class of color $i$, consisting of $u$ and $a_i$. Since $a_j\not\sim u$, we obtain a third edge $a_ja_i$.
+
+Put $\ell=\min D$. For any distinct $i,j\in D$, including the case $j=\ell$, there exists $m\in D\setminus\{i,j,\ell\}$ such that
+\begin{equation}\label{spare}
+       a_m\not\sim b_i,\qquad a_m\not\sim b_j,\qquad b_m\not\sim a_\ell .
+\end{equation}
+Indeed, exclude $i,j,\ell$ and the indices of pairs joined by at least three edges to any of $C_i,C_j,C_\ell$. Also exclude pairs containing two neighbors of $b_i$ or of $b_j$. In total we exclude at most
+\[
+                  3+3\cdot2(s+1)+2(s+1)<|D|
+\]
+indices. Take any remaining index $m$. Exactly two edges join $C_m$ to each of the three specified pairs, so $b_m$ is adjacent to $b_i,b_j,b_\ell$. Neither $b_i$ nor $b_j$ has a second neighbor in $C_m$, giving the first two conditions in~\eqref{spare}. Since $m>\ell$, both vertices of $C_m$ see $C_\ell$. Each accounts for exactly one edge, so $b_m\not\sim a_\ell$.
+
+\smallskip
+\noindent\emph{Constructing the clique.}
+First we show that $b_\ell\sim b_i$ for all $i\in D\setminus\{\ell\}$. Otherwise choose $m$ by~\eqref{spare} for $i,\ell$ and perform the exchanges
+\[
+                    u\longrightarrow b_i\longrightarrow a_\ell\longrightarrow a_m .
+\]
+They are allowed since $u\not\sim a_i$, $b_i\not\sim b_\ell$ and $a_\ell\not\sim b_m$. After the second exchange the class of color $\ell$ is $\{b_i,b_\ell\}$, and the third exchange leaves it unchanged. By~\eqref{spare} the free vertex $a_m$ misses this class, which is impossible.
+
+Remove from $D$ the indices of pairs containing two neighbors of $b_\ell$. The resulting set $I$ contains $\ell$ and satisfies $|I|\ge|D|-(s+1)$. For $j\in I\setminus\{\ell\}$ we have $a_j\not\sim b_\ell$ since $b_j\sim b_\ell$. If $b_i\not\sim b_j$ for distinct $i,j\in I\setminus\{\ell\}$, choose $m$ by~\eqref{spare} for $i,j$. Starting again from the original coloring of $G-v$, perform the exchanges
+\[
+       u\longrightarrow b_i\longrightarrow a_j\longrightarrow a_\ell\longrightarrow a_m .
+\]
+The first is allowed by the definition of $D$, the second by assumption, the third because $a_j\not\sim b_\ell$, and the last because $a_\ell\not\sim b_m$. The class of color $j$ becomes $\{b_i,b_j\}$ after the second exchange and is unchanged thereafter. By~\eqref{spare} the free vertex $a_m$ misses this class. This contradiction proves that the vertices $b_i$, $i\in I$, are pairwise adjacent.
+
+Each is also adjacent to $u$. Hence
+\[
+                 \omega(G)\ge 1+|I|\ge 1+|D|-(s+1)\ge k-3s-6 .\qedhere
+\]
+\end{proof}
+
+\noindent\emph{Remark.}
+Suppose the clique $Q$ from Proposition~\ref{core} is precolored from a palette of $k$ colors. By permuting colors in any optimal coloring of $G$, we can make it agree with the prescribed coloring on $Q$. Starting from this precoloring and following the resulting coloring, we introduce exactly $k-|Q|\le3s+6$ further colors for every $\pi$ and either degree rule. This also bounds the number of early introductions. For graphs of order $m(k)$, Proposition~\ref{compact} gives $s=O(\sqrt k)$, so $k\ge10s+18$ for all sufficiently large $k$.
+
+\section{Two cliques with a common palette}\label{flex}
+
+In Proposition~\ref{compact}, the color of the first vertex $x$ remains available until the last color is introduced. We now split the introductions into two stages. During the traversal of the clique $S$, the color of $x$ is available. During the traversal of the clique $T$, the color of a vertex of $S$ is available. Adding an edge changes the start of the run so that both colors are forbidden at the required steps.
+
+\begin{prop}\label{flexpair}
+For each $k\ge338$ put
+\[
+h=\min\{j\ge1\text{ an integer}\mid k-1\le6j(j-1)\}.
+\]
+There exist connected graphs $G$ and $H=G+ay$ of order $2k+4h+15$ such that $\chi(G)=\chi(H)=k$, $\Col_k(G)=\Col_k(H)$ and, for every $\pi$ and both degree rules,
+\[
+                  b_\pi(G)=k-2,\qquad b_\pi(H)=0 .
+\]
+Moreover, $4h+15\le\floor{\sqrt{8k/3}}+21$.
+\end{prop}
+
+\begin{proof}
+The choice of $h$ gives $h\ge9$ and
+\begin{equation}\label{flexround}
+        6(h-1)(h-2)< k-1\le6h(h-1).
+\end{equation}
+Put $b=h-8$, $w=k-1-b-6$ and $\sigma=w+6=k-1-b$. In particular, $b\ge1$, $w\ge1$ and $\sigma>7$.
+
+\smallskip
+\noindent\emph{Edges.}
+In addition to $x,y,o$, take disjoint sets
+\[
+\begin{array}{ll}
+ A=\{a_1,\ldots,a_{k-1}\},& W=\{w_1,\ldots,w_w\},\\
+ P=\{p_1,\ldots,p_6\}, &P'=\{p'_1,\ldots,p'_6\},\\
+ T=\{t_1,\ldots,t_b\}, &T'=\{t'_1,\ldots,t'_b\},\\
+ Z=\{z_1,\ldots,z_{2h}\},&L=\{\ell_1,\ldots,\ell_{h+16}\}.
+\end{array}
+\]
+Write $S=W\cup P$, $a=a_1$, $z=z_1$ and $D=\{o\}\cup W\cup P'$. In $G$, form the cliques
+\[
+        \{x\}\cup A,\qquad D\cup T,\qquad D\cup T',\qquad S .
+\]
+Join each $p_i$ to $o$ and to every vertex of $P'\setminus\{p'_i\}$. Include all edges between $P$ and $T\cup T'$ except those from $p_1$ to $T$ and from $p_2$ to $T'$. Join $p_i$ to the first $l_i$ vertices of $L$, where
+\[
+        (l_1,\ldots,l_6)=(b+2,b+1,h+1,h+1,h,h).
+\]
+Join $x$ to $y$ and to every vertex of $T\cup T'\cup L$, and join $y$ to every vertex of $S\cup Z$. Join $a$ to all of $T$. Join each $a_i$ to $z_{1+((i-1)\bmod 2h)}$.
+
+Join every vertex of $Z$ to all of $W$. The table specifies the remaining neighbors of each such vertex.
+\[
+\begin{array}{c|c|c}
+\text{Vertex}&\text{Neighbors in }P\cup P'&\text{Neighbors in }T\cup T'\\ \hline
+ z_1&P&T\\
+ z_j,\ 2\le j\le h+1 &(P\setminus\{p_3,p_4\})\cup\{p'_3,p'_4\}&T\\
+ z_j,\ h+2\le j\le2h &(P\setminus\{p_5,p_6\})\cup\{p'_5,p'_6\}&T'
+\end{array}
+\]
+There are no other edges in $G$. Put $H=G+ay$. The two cliques $\{x\}\cup A$ and $D\cup T$ have $k$ vertices each. The vertices outside them are $y$ and those in $P,T',Z,L$, so
+\[
+       |V(G)|=2k+1+6+b+2h+(h+16)=2k+4h+15.
+\]
+Connectivity follows because the only vertices outside the closed neighborhoods of $x,y$ are $o$ and the vertices of $P'$, all adjacent to every vertex of $W$.
+
+\smallskip
+\noindent\emph{Optimal colorings.}
+In every $k$-coloring $f$ of $G$, the cliques $D\cup T$ and $D\cup T'$ force $f(T)=f(T')$. Each vertex $p_i$ sees all colors of $D$ except the color of $p'_i$ and all colors of at least one of the cliques $T,T'$. Hence $f(p_i)=f(p'_i)$. Now each $z_j$ sees all colors of $D\cup T$ except the color of $o$, so $f(z_j)=f(o)$. In the clique $\{x\}\cup A$, the color of $o$ must occur at $x$, since each vertex of $A$ has a neighbor in $Z$.
+
+Thus the vertices of $\{x\}\cup S\cup T$ have distinct colors. The vertex $y$ sees $x$ and all of $S$, so its color coincides with that of exactly one vertex of $T$. Since $a$ is adjacent to all of $T$, adding the edge $ay$ preserves every $k$-coloring.
+
+For any $t\in T$ we construct a coloring common to both graphs with $f(y)=f(t)$ and $f(a)=f(p_1)$. Color the clique $D\cup T$ with $k$ colors. Assign the colors of $T$ to $T'$ in any order, give each $p_i$ the color of $p'_i$, and give $x$ and all of $Z$ the color of $o$. Give $y$ and all of $L$ the color of $t$. Assign all colors except that of $o$ to $A$, giving $a$ the color of $p_1$. The edges from $a$ to $T\cup\{y\}$ are properly colored because $f(p_1)\notin f(T)$. The edges from $L$ to $P\cup\{x\}$ also have differently colored endpoints. All other edges are properly colored by construction. The clique of order $k$ proves optimality.
+
+\smallskip
+\noindent\emph{Degrees.}
+In $G$ we have
+\begin{equation}\label{flexdeg}
+\begin{array}{ll}
+ d(x)=k+3h, & d(y)=k+h+8,\\
+ d(p_1)=k+3h-1, & d(v)=k+3h-2\quad(v\in S\setminus\{p_1\}),\\
+ d(t_i)=k+h+7, & d(t'_i)=k+h+4,\\
+ d(o)=k+h-3, & d(p'_i)\le k+2h-4,\\
+ d(a)=k+h-8,& d(a_i)=k\quad(i>1),\\
+ d(z_j)\le k+3h-3,& d(\ell_i)\le7 .
+\end{array}
+\end{equation}
+Indeed, $x$ has $2b+h+16$ neighbors besides $A$ and $y$, and $y$ has $\sigma+2h$ neighbors besides $x$. The vertex $o$ has $b+6$ neighbors outside $D\cup T$, and each vertex of $W$ has in addition $y$ and all of $Z$. Write $c_i$ for the number of vertices of $Z$ adjacent to $p'_i$. Then
+\[
+ (c_1,\ldots,c_6)=(0,0,h,h,h-1,h-1),\qquad
+ d(p'_i)=k-1+b+5+c_i .
+\]
+The neighbors of $p_i$ include $\sigma-1$ vertices in $S$, the vertices $y,o$, five vertices in $P'$, exactly $2h-c_i$ in $Z$ and $l_i$ in $L$. In $T\cup T'$ it has $b$ neighbors for $i=1,2$ and $2b$ otherwise. This gives the stated degrees in $P$.
+
+Besides the $k-1$ neighbors in their respective cliques, the vertices of $T$ and $T'$ are adjacent to $x$ and to five vertices of $P$. The vertices of $T$ also see $a$ and $h+1$ vertices of $Z$, while those of $T'$ have just $h-1$ additional neighbors in $Z$. Each $z_j$ has exactly $1+w+6+b=k$ neighbors outside $A$. The number of neighbors in $A$ is largest at $z$. By~\eqref{flexround},
+\[
+         h+7 < 3h-9+\frac6h < \frac{k-1}{2h}
+                      \le \ceil{\frac{k-1}{2h}}\le3h-3 .
+\]
+In particular, $d(z)>d(t_i)$. Passing to $H$ increases the degrees of $a,y$ by one and leaves all other degrees unchanged.
+
+\smallskip
+\noindent\emph{Vertex selection.}
+Fix $\pi$. In $G$ take any optimal coloring. In $H$ let $t_*$ be the first vertex of $T$ in the order $\pi$ and take the coloring constructed above with $f(y)=f(t_*)$ and $f(a)=f(p_1)$. We show that under both degree rules the runs begin as follows.
+\[
+ \begin{array}{c@{\qquad}cccccc}
+ G&x&y&S&z&T&\\
+ H&x&y&a&z&S&T .
+ \end{array}
+\]
+A set in the display stands for the consecutive selection of all its vertices. By~\eqref{flexdeg}, in both graphs $x$ is the unique vertex of maximum degree and $y$ has the highest degree among its neighbors. It is important here that $x$ has no neighbors in $P'$.
+
+In $G$, the vertices $x,y$ have no common neighbor. If the set colored after them is $U\subset S$, the colored neighbors of each vertex in $S\setminus U$ form the clique $\{y\}\cup U$. The saturation $1+|U|$ is maximal, and the degree comparison favors $S$. The first vertex of $S$ is $p_1$. All $\sigma$ steps in $S$ introduce new colors while the color of $x$ is available. After these steps, $z$ sees all $\sigma+1$ colors of the clique $\{y\}\cup S$. The other vertices of $Z$ are nonadjacent to $x$ and to two vertices of $S$. The vertices of $T,T'$ are nonadjacent to $y$ and to one vertex of $S$. The vertices of $D\setminus W$ are nonadjacent to $x,y$, the vertices of $A$ see only the color of $x$, and the degrees in $L$ are at most seven. Thus $z$ alone has maximum saturation and repeats the color of $x$.
+
+In $H$ the unique common neighbor of $x,y$ is $a$, which must introduce the third color. The vertices of saturation two are now precisely $z$, which sees $y,a$, and the vertices of $T\cup(A\setminus\{a\})$, which see $x,a$. Since $d(z)>d(t_i)$, the next vertex is $z$. It repeats the color of $x$. The vertices of $S$ now see the colors of $y,z$. Saturation three is impossible, since the common neighbors of $y,a$ are the already colored vertices $x,z$. The highest degree among the remaining vertices is attained by $p_1$, which repeats the color of $a$. Once the colored set in $S$ is $U$ with $p_1\in U$, each vertex of $S\setminus U$ sees all colors used so far on the clique $\{y,z\}\cup U$. The degree comparison again favors $S$, and the remaining introductions in $S$ are forced.
+
+In every comparison before the traversal of $T$, the colored neighbors of the selected vertex have distinct colors. The comparisons therefore remain valid for residual degrees.
+
+\smallskip
+\noindent\emph{Completing the runs.}
+Suppose that $U\subset T$ has already been colored in $T$. In $G$ the colored neighbors of each vertex of $T\setminus U$ are precisely
+\[
+                    \{x,z\}\cup(S\setminus\{p_1\})\cup U .
+\]
+In $H$ there is one additional colored neighbor, $a$, of the same color as $p_1$. The only two colored neighbors sharing a color are $x,z$. The saturation is $\sigma+|U|$ in $G$ and $\sigma+|U|+1$ in $H$.
+
+In both graphs, the vertices of $Z\setminus\{z\}$ are nonadjacent to $x,z,a$ and to two vertices of $S$, so their saturation is at most $1+\sigma-2+|U|$. The colored neighbors of each $p'_i$ lie in $(S\setminus\{p_i\})\cup U$, those of $o$ lie in $S\cup U$, and those of each vertex of $T'$ lie in $\{x\}\cup(S\setminus\{p_2\})$. In $G$ the vertex $a$ sees the colors of $x$ and of the vertices in $U$, while in $H$ it is already colored. The other vertices of $A$ see at most two colors, and the degrees in $L$ are at most seven. Thus only $o$ and the vertices of $T'$ can tie the vertices of $T\setminus U$ in saturation. Their degrees are smaller by at least three. This more than offsets the single repeated color at the vertices of $T$ when residual degrees are compared.
+
+In $G$ exactly one vertex of $T$ repeats the color of $y$. The other $b-1$ steps in $T$ introduce new colors while the color of $p_1$ is available. The total number of early introductions is $\sigma+b-1=k-2$. In $H$, just before the first step in $T$, all vertices of $T$ have equal degrees and identical sets of colored neighbors. Hence $t_*$ comes first and repeats the color of $y$. Once $t_*\in U$, every vertex of $T\setminus U$ sees every color used so far, so all remaining introductions are forced. In both graphs, by the end of the traversal of $T$ all colors have appeared on $\{x\}\cup S\cup T$. Thus $b_\pi(G)=k-2$ and $b_\pi(H)=0$.
+
+Finally, \eqref{flexround} implies $k\ge6h^2-18h+14$. Hence
+\[
+       \frac{8k}{3}\ge (4h-6)^2+\frac43,\qquad
+       4h+15\le \floor{\sqrt{8k/3}}+21 .\qedhere
+\]
+\end{proof}
+
+Can we improve the coefficient by replacing $T,T'$ with an arbitrary number of cliques sharing the same palette? We give conditions under which this is impossible. They capture only the degree constraints of the construction.
+
+\begin{prop}\label{flexbarrier}
+Let $G$ be extremal under the original degree rule, let $x,y$ be an initial pair, and let $|V(G)|=2k+s$. Suppose that $q,b,z$ are positive integers and that $G$ contains pairwise disjoint sets $D,T_1,\ldots,T_q,Z$ with the following properties.
+\begin{enumerate}
+\item $|D|=k-b$, $|T_i|=b$, each $D\cup T_i$ is a clique, and $T_i\subseteq N(x)$.
+\item $Z\subseteq N(y)$, $|Z|=z$, and $y$ has at least $k-b-1$ neighbors outside $Z$. Some vertex of $D$ is adjacent to all of $Z$.
+\item Each vertex of $Z$ is adjacent to at least $b$ vertices in the union of the $T_i$, and
+\[
+                      \sum_{v\in Z} d(v)\ge z(k-1)+k-1 .
+\]
+\end{enumerate}
+Then
+\[
+        s\ge
+        \begin{cases}
+          2\sqrt{k-1}-2,&q=1,\\
+          \sqrt{8(k-1)/3}-2,&q=2,\\
+          \sqrt{3(k-1)}-2,&q\ge3 .
+        \end{cases}
+\]
+\end{prop}
+\begin{proof}
+Put
+\[
+   d_*=\max\left\{\frac{k-1}{z},\,z+(q-1)b\right\},\qquad
+   e_*=\max\left\{z-b,\,\frac zq\right\}.
+\]
+The degree of $x$ is maximum. In particular, it is at least the average degree of the vertices in $Z$. Also, a vertex of $D$ adjacent to all of $Z$ has $k-b-1$ neighbors in $D$ and another $qb$ in the union of the $T_i$. Hence $d(x)\ge k-1+d_*$.
+
+There are at least $zb$ edges between $Z$ and the union of the $T_i$. Some vertex among the $qb$ vertices of this union has at least $z/q$ neighbors in $Z$ in addition to the $k-1$ neighbors in its clique. Since $y$ is selected second, its degree is at least that of every vertex in $N(x)$. Taking into account the neighbors of $y$ outside $Z$ as well, we obtain $d(y)\ge k-1+e_*$. By Lemma~\ref{degree} the neighborhoods of $x,y$ are disjoint. Thus
+\[
+             s+2\ge d_*+e_*,\qquad d_*z\ge k-1 .
+\]
+
+For $q=1$ we have $d_*+e_*\ge d_*+z\ge2\sqrt{d_*z}$. For $q=2$ we have both $d_*+e_*\ge 2z$ and $d_*+e_*\ge d_*+z/2$. If $d_*\le3z/2$, then $2z\ge\sqrt{8d_*z/3}$. Otherwise,
+\[
+       (d_*+z/2)^2-\frac83 d_*z=(d_*-3z/2)(d_*-z/6)\ge0 .
+\]
+Finally, for $q\ge3$ the bounds $d_*\ge z+2b$ and $e_*\ge z-b$ give
+\[
+              d_*+e_*\ge \frac{d_*+3z}{2}\ge\sqrt{3d_*z} .
+\]
+In all three cases the result follows from $d_*z\ge k-1$.
+\end{proof}
+
+In the graph $G$ of Proposition~\ref{flexpair} we can take $q=2$, $T_1=T$, $T_2=T'$ and the original $D,Z$. Every vertex of $W$ is adjacent to all of $Z$, the vertex $y$ has exactly $k-b$ neighbors outside $Z$, and the sum of the degrees in $Z$ is $k|Z|+k-1$. Thus among graphs satisfying the hypotheses of Proposition~\ref{flexbarrier} for at least one value of $q$, the minimum order is
+\[
+                         2k+\sqrt{8k/3}+O(1).
+\]
+We have not derived these hypotheses from extremality alone. The lower bound therefore applies only to this family.
+
+In $H$ it is important that $p_1$ come first in $S$, so that it repeats the color of $a$. In $G$ the order within $S$ is immaterial. This allows us to save one vertex.
+
+\begin{prop}\label{trim}
+For $k\ge338$ and $h$ as in Proposition~\ref{flexpair}, there exists an extremal graph of order $2k+4h+14$. In particular,
+\[
+                       m(k)\le 2k+\floor{\sqrt{8k/3}}+20 .
+\]
+\end{prop}
+\begin{proof}
+Delete the leaf $\ell_{h+16}$ and the edge $p_1\ell_{b+2}$ from $G$. All remaining vertices of $L$ are still adjacent to $x$, so the graph stays connected. The clique $D\cup T$ has order $k$, and the original coloring gives a proper $k$-coloring of the new graph. All color constraints outside $L$ derived in the proof of Proposition~\ref{flexpair} still hold, since their derivation used no edges incident with $L$.
+
+We now have $d(x)=k+3h-1$ and $d(v)=k+3h-2$ for every $v\in S$. By~\eqref{flexdeg} the first two vertices are still $x,y$. Suppose that the vertices colored since then form a proper subset $U$ of $S$. The vertices of $S\setminus U$ have maximum saturation $1+|U|$ and higher degree than any uncolored competitor outside $S$. Thus the algorithm traverses all of $S$. The order within $S$ does not affect the colors that $z$ and the vertices of $T$ see afterwards. The argument for their selection is the same as in Proposition~\ref{flexpair}. First $z$ repeats the color of $x$, then exactly one vertex of $T$ repeats the color of $y$. The others introduce new colors while the color of $p_1$ is available. Including the introductions in $S$, we obtain $\sigma+b-1=k-2$ early introductions. The bound on $4h+15$ from Proposition~\ref{flexpair} completes the proof.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{main}, \ref{edge} and~\ref{joint} (conclusion)]
+Theorem~\ref{joint} follows from Propositions~\ref{flexpair}--\ref{trim}. For Theorems~\ref{main} and~\ref{edge}, it remains to prove the upper bounds for $k\ge432$.
+
+If $432\le k\le52^2$, then $(2-\sqrt3)\sqrt k<14$, whence
+\[
+            \ceil{2\sqrt{k-1}}\le\floor{\sqrt{3k}}+15 .
+\]
+It suffices to apply Proposition~\ref{compact} and the first part of Theorem~\ref{edge}. If $k\ge52^2$, then $(\sqrt3-\sqrt{8/3})\sqrt k\ge5$. Thus
+\[
+            \floor{\sqrt{8k/3}}+5\le\floor{\sqrt{3k}} .
+\]
+Adding $15$ and $16$ to both sides in turn and applying Theorem~\ref{joint} gives the two bounds. Finally, $\sqrt k-33\sqrt[4]k\sim\sqrt k$, which together with the upper bound gives $m(k)=2k+\Theta(\sqrt k)$.
+\end{proof}
+
+\noindent\emph{Remark.}
+Suppose $G$ is extremal, $|V(G)|=m(k)=2k+s$, $a=k-r(G)$ and $k\ge432$. By Theorems~\ref{rigid} and~\ref{main},
+\[
+        4(k+1)\le(s+2a+6)^2+4a\le(s+2a+7)^2
+                        \le(\sqrt{3k}+2a+22)^2 .
+\]
+Consequently, $k-r(G)\ge\sqrt{k+1}-\sqrt{3k}/2-11$. Thus even the weaker condition $r(G)=k-o(\sqrt k)$ is impossible along a sequence of graphs of minimum order.
+
+\section{Pairs in the neighborhood of the first vertex}\label{lowpair}
+
+Let $G$ be extremal, $n=2k+s$, $\Delta=k+d$ and $e=s-d$. By Lemma~\ref{degree}, $1\le d\le s$. We refine the color selection rule of \sect{lower}. Number the colors in order of first appearance. At each step choose the \emph{least} color index that permits an extension to a proper $k$-coloring. This is a special case of the previous rule, so all lemmas in \sect{lower} still apply. Now every vertex of class $C_i$ has a neighbor in each $C_j$ with $j<i$. Indeed, in the absence of such a neighbor we could change the color of this vertex alone to $j$ while preserving all earlier steps. This contradicts the choice made when the vertex was colored.
+
+Denote the first two vertices by $x,y$ and the neighborhood of $x$ by $X$. Since $y$ has maximum degree in $X$ and $N(y)\cap X=\emptyset$,
+\[
+                d(z)\le d(y)\le n-\Delta=k+e\qquad(z\in X).
+\]
+Let $C_t=\{p,q\}$ be any pair. Write $E_i$ for the number of edges between $C_i$ and $C_t$ for $i\ne t$. As shown in \sect{lower}, $E_i\ge2$. If $C_t\subseteq X$, then
+\begin{equation}\label{pairbudget}
+             \sum_{i\ne t}(E_i-2)\le 2(k+e)-2(k-1)=2(e+1).
+\end{equation}
+
+\begin{lemma}\label{paircover}
+Let $i<t$. Consider all indices $j\ne t$ for which
+\[
+i<j,\qquad k-j>4(s+1),\qquad C_j=\{v_j,u_j\}\text{ is a pair},
+ \qquad E_j=2
+\]
+and color $i$ is available at $v_j$. One can choose at most $E_i-2$ vertices in $C_i$ that include a witness for $i,j$ for every such $j$.
+\end{lemma}
+\begin{proof}
+Let $J$ be the set of these indices and assume it is nonempty. Let $B$ be the set of vertices in $C_i$ with a neighbor in $C_t$. All witnesses for $i,j$ belong to $B$, since they see color $t$ even after $v_j$ is deleted.
+
+We use the following exchange. Let $Q\subseteq C_t$ and $D=N(Q)\cap C_i$, and suppose no edge joins $D$ to $C_t\setminus Q$. We may interchange colors $i,t$ on $Q\cup D$, obtaining the classes
+\[
+                (C_i\setminus D)\cup Q,\qquad
+                (C_t\setminus Q)\cup D .
+\]
+Both are independent. If $Q\cup D$ is disjoint from $P_j$, then the coloring of $P_j$ is preserved. In that case Lemma~\ref{witness} gives a witness for $i,j$ in the new class of color $i$. Any such witness in $C_i\setminus D$ was already a witness before the exchange. Indeed, its neighbor in the new class of color $t$ belongs to $C_t\setminus Q$, since it has no neighbors in $D\subseteq C_i$. All classes other than $i,t$ are unchanged.
+
+Let $j_0=\min J$. We claim that $B\cap P_{j_0}$ is nonempty. Otherwise perform the exchange with $Q=C_t$ and $D=B$. If $t<j_0$, the exchange preserves all steps before $v_t$ and allows us to give $v_t$ color $i<t$. If $j_0<t$, the exchange preserves $P_{j_0}$. No vertex of $C_i\setminus B$ can be a witness, and each vertex of $C_t$ sees exactly one vertex of $C_{j_0}$, since $E_{j_0}=2$ and both see this earlier class. Yet a witness is adjacent to both $v_{j_0}$ and $u_{j_0}$. Both cases yield a contradiction.
+
+Fix $a\in B\cap P_{j_0}$. Since $a$ is already colored, it cannot be a witness for any $j\in J$. If $|B|<E_i$, the set $B\setminus\{a\}$ suffices. We may therefore assume $|B|=E_i$, so every vertex of $B$ has exactly one neighbor in $C_t$. Suppose $a\sim p$. If no vertex can be removed from $B\setminus\{a\}$, then for each $w\in B\setminus\{a\}$ there is a $j_w\in J$ for which $w$ is the unique witness. In particular, $w\notin P_{j_w}$.
+
+The set $D=N(q)\cap C_i$ is nonempty since $i<t$, and it excludes $a$. Choose $b\in D$ minimizing $j_b$ and put $j=j_b$. Then $D\cap P_j=\emptyset$. If $q\in P_j$, the exchange with $Q=\{q\}$ would preserve all steps preceding the coloring of $q$ and allow $q$ to receive color $i<t$. Hence $q\notin P_j$. The same exchange therefore preserves $P_j$. It removes the unique original witness $b$ from the class of color $i$. The new witness must consequently be $q$.
+
+But then both edges between $C_t$ and $C_j$ are incident with $q$. For $j<t$ this is impossible because $p$ sees the earlier class $C_j$. For $t<j$, the vertex $v_j$ is nonadjacent to $p$, and $q$ is still uncolored, so color $t$ is available at $v_j$. By Lemma~\ref{late} this implies $k-j\le4(s+1)$, contrary to the choice of $j$. This completes the proof.
+\end{proof}
+
+\begin{prop}\label{lowpairbound}
+If some pair lies entirely in $X$, then
+\[
+                 k\le 2(e+1)(d+1)+O(s^{3/2}).
+\]
+For every sequence of such graphs with $k\to\infty$, it follows that $\liminf s/\sqrt k\ge\sqrt2$.
+\end{prop}
+\begin{proof}
+Put $b=\floor{\sqrt{s+2}}+1$ and $T=2(s+2+5b(s+1))+s+1$ as in Lemma~\ref{pool}. Set aside the first two classes, at most $s+2$ classes of size at least three, the last $T$ classes, the chosen class $C_t$, and the classes $C_j$ with $E_j>2$. By~\eqref{pairbudget} there are at most $2(e+1)$ of the latter. For each remaining pair $C_j$ choose one available old color $i$. Lemma~\ref{late} gives $|C_i|\ge3$, so in particular $i\ne t$.
+
+For $i<t$, Lemma~\ref{paircover} shows that $E_i-2$ witnesses suffice. For $i>t$ every vertex of $C_i$ sees color $t$, so $E_i\ge|C_i|$. By Lemma~\ref{pool}, $|C_i|-2\le E_i-2$ witnesses suffice if $|C_i|\le b+1$. In the remaining classes $|C_i|-1\le E_i-1$ suffice, since $v_i$ is already colored. The number of these exceptional classes is at most $(s+2)/b$. Each witness accounts for at most $\Delta-(k-1)=d+1$ introductions. By~\eqref{pairbudget},
+\[
+ k\le s+5+T+2(e+1)
+       +(d+1)\left(2(e+1)+\frac{s+2}{b}\right).
+\]
+For later use, put
+\[
+             R(s)=(s+1)\bigl(30+12\floor{\sqrt{s+2}}\bigr).
+\]
+Since $(s+2)/b<b$ and $d+e=s$, expanding the preceding bound gives
+\[
+      k\le 2(e+1)(d+1)+R(s),\qquad 2k\le s^2+2R(s).
+\]
+For the second inequality first apply $4(e+1)(d+1)\le(s+2)^2$, then bound the remaining terms. By Theorem~\ref{main}, $s\to\infty$. Since $R(s)=O(s^{3/2})$, division by $s^2$ gives the required lower bound.
+\end{proof}
+
+
+\subsection*{Distribution of vertices among color classes}
+
+We introduce a parameter independent of the choice of witnesses. Let $B$ be the number of indices $i\ge3$ for which $|C_i|\ge3$ and at least two vertices of $C_i$ lie in $X$. Put $\beta=B/s$ and $\eta=e/s$. The count following Lemma~\ref{pool} gives $B\le s+2$.
+
+\begin{prop}\label{concentration}
+Suppose no pair is contained in $X$. If $d\ge e$, then
+\[
+ \frac{k}{s^2}\le 2\eta-2\eta^2+(1-2\eta)\beta+O(s^{-1/2})
+     \le \frac{1+\beta^2}{2}+O(s^{-1/2}).
+\]
+If $d<e$, then $k/s^2\le 1/2+O(s^{-1/2})$.
+\end{prop}
+\begin{proof}
+Take $b,T$ as in Proposition~\ref{lowpairbound}. After discarding the first two classes, the last $T$ classes and those of size at least three, at least $k-O(s^{3/2})$ introductions remain. For each choose one available old color. As in the proof of~\eqref{finite}, for the chosen colors we can take sets of witnesses $W_i\subseteq C_i$ of total size $w\le s+O(\sqrt s)$. Take the sets for unused colors to be empty. For $i\ge3$ we have $|W_i|\le |C_i|-2$ for classes of size at most $b+1$, and $|W_i|\le |C_i|-1$ for the remaining classes, of which there are at most $(s+2)/b$. For a pair, $W_i$ is empty by Lemma~\ref{late}.
+
+Let $z$ be the number of selected vertices outside $X$. Write $x_i=|C_i\cap X|$ and $z_i=|W_i\setminus X|$. If $i\ge3$ and $x_i\le1$, then
+\[
+             x_i+z_i\le |C_i|-1+\delta_i .
+\]
+Here $\delta_i=1$ for $|C_i|\ge b+2$ and $\delta_i=0$ otherwise. For all remaining $i$ the bound $x_i+z_i\le |C_i|$ suffices. There are at most $B+2$ such indices, since $X$ contains no pair. Summing gives
+\[
+             k+d+z\le n-k+B+2+(s+2)/b,
+             \qquad z\le e+B+O(\sqrt{s}) .
+\]
+
+Each vertex outside $X$ can serve as a witness at most $d+1$ times. For vertices in $X$ we also have the bound $e+1$. If $d<e$, the inequality $k\le(d+1)w+O(s^{3/2})$ suffices. If $d\ge e$, then
+\[
+ \begin{aligned}
+ k&\le(e+1)w+(d-e)z+O(s^{3/2})\\
+  &\le es+(s-2e)(e+B)+O(s^{3/2}).
+ \end{aligned}
+\]
+For an explicit estimate substitute $w\le s+4+\floor{(s+2)/b}$ and $z\le e+B+2+\floor{(s+2)/b}$. At most $s+4+T$ introductions were set aside. Thus for $d\ge e$ we obtain
+\[
+     k+2e^2+2eB\le 2es+sB+R(s).
+\]
+For $d<e$ the same count using only the bound $d+1$ gives $2k\le s^2+2R(s)$. In the first case, divide by $s^2$ and complete the square to obtain
+\[
+ 2\eta-2\eta^2+(1-2\eta)\beta
+ =\frac{1+\beta^2}{2}-2\left(\eta-\frac{1-\beta}{2}\right)^2 .\qedhere
+\]
+\end{proof}
+
+\begin{cor}\label{concentrationsharp}
+Suppose that along a sequence of extremal graphs $k\to\infty$ and $s/\sqrt{k}\to c<\sqrt2$. Then for any choice of the order $\pi$, with colors chosen as at the start of this section, eventually no pair lies in $X$ and
+\[
+           \liminf\frac{B}{s}\ge\sqrt{2/c^2-1}.
+\]
+In particular, if $c=1$, then $d=s-o(s)$ and $e=o(s)$. There are $s-o(s)$ classes of size three with two vertices in $X$ and the third in $N(y)$. For every fixed $\varepsilon>0$, in $s-o(s)$ such classes the third vertex serves as a witness for at least $(1-\varepsilon)s$ distinct introductions.
+\end{cor}
+\begin{proof}
+If $X$ contained a pair infinitely often, Proposition~\ref{lowpairbound} would give $c\ge\sqrt2$ along the corresponding subsequence. For the same reason $d\ge e$ for all sufficiently large $k$. The proof of Proposition~\ref{concentration} gives
+\[
+ \left(\frac Bs\right)^2
+ \ge \frac{2k}{s^2}-1-\frac{2R(s)}{s^2}
+      +\left(2\frac es+\frac Bs-1\right)^2 .
+\]
+Dropping the square on the right and using $B\ge0$ gives the asserted bound.
+
+When $c=1$, the right-hand side without the square tends to one. Since $B\le s+2$, we have $\beta\to1$ and the square itself tends to zero. Hence $\eta\to0$. The total excess over two in classes of size at least three is at most $s+2$, so all but $o(s)$ classes counted by $B$ have size three. The total excess in the remaining classes of size at least three is $o(s)$.
+
+Keep the sets $W_i$ from the preceding proof. Assign each introduction under consideration to one witness in the corresponding $W_i$. There are $k-O(s^{3/2})=s^2-o(s^2)$ such introductions, $w\le s+o(s)$, and each vertex is assigned at most $s+1$ introductions. Thus $w=s+o(s)$ and the sum, over all $w$ vertices, of the deficits of their assigned counts from $s+1$ is $o(s^2)$. Only $o(s)$ vertices can have a deficit of at least $\varepsilon s$. In $X$ each vertex is assigned at most $e+1=o(s)$ introductions. Hence almost all selected witnesses lie outside $X$. Each triple under consideration contains at most one selected witness, and only $o(s)$ witnesses lie outside these triples.
+
+Finally, almost all pairs have one vertex in $X$. Indeed, the classes that are not pairs contain only $O(s)$ vertices in total, whereas $|X|=k+d$ and no pair lies entirely in $X$. Take a pair $C_t$ with one vertex in $X$. The proofs of Lemma~\ref{paircover} and Proposition~\ref{lowpairbound} used the assumption that both vertices of $C_t$ lie in $X$ only to bound the sum of their degrees in~\eqref{pairbudget}. We now have instead
+\[
+                   \sum_{i\ne t}(E_i-2)\le d(y)-k+d+2 .
+\]
+Repeating the count in Proposition~\ref{lowpairbound} with this substitution gives
+\[
+               k\le (d+1)\bigl(d(y)-k+d+2\bigr)+O(s^{3/2}).
+\]
+Since $k/s^2\to1$ and $d/s\to1$, it follows that $d(y)\ge k-o(s)$. Only $k+e-d(y)=o(s)$ vertices remain outside $X\cup N(y)$. This completes the proof.
+\end{proof}
+
+\subsection*{The structure of triples when the limiting coefficient is one}
+
+For disjoint sets of vertices $A,B$, let $E(A,B)$ denote the number of edges between them. In the next proposition, as before, classes are ordered by the first appearance of their colors.
+
+\begin{prop}\label{rigidtriples}
+Suppose $k\to\infty$ and $s/\sqrt k\to1$. Then we can select $g=s-o(s)$ triples $C_i=X_i\cup\{w_i\}$ with $X_i=C_i\cap X$, $|X_i|=2$ and $w_i\in N(y)$ satisfying the following conditions.
+\begin{enumerate}
+\item Each triple is assigned $s-o(s)$ distinct pairs $C_j$ such that
+$j>i$, color $i$ is available at $v_j$, and $w_i$ is the unique witness for $i,j$. No pair is assigned twice.
+\item For all but $o(s^2)$ choices of a selected triple $C_i$
+and an arbitrary pair $C_t$, we have $E(C_i,C_t)=3$. In particular, for all but $o(s^2)$ assigned pairs there is exactly one edge from the corresponding $X_i$ to the pair.
+\item For all but $o(s^2)$ choices of two selected triples $C_i,C_t$
+with $i<t$ we have $E(C_i,C_t)=4$. Moreover, $w_i,w_t$ are nonadjacent, each has exactly one neighbor in the other triple, and the neighbor of $w_i$ in $X_t$ is also adjacent to a vertex of $X_i$.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+Use the assignment of introductions from the proof of Corollary~\ref{concentrationsharp}. We can retain $s-o(s)$ triples for which the number of assigned introductions is $s-o(s)$ uniformly over the retained triples. Indeed, if the deficits from $s+1$ sum to $\delta s^2$ with $\delta>0$, discard the vertices with deficit greater than $s\sqrt\delta$. There are at most $s\sqrt\delta$ of them. For each retained triple also discard the cases in which a vertex of $X_i$ is a witness as well. There are at most $2(e+1)=o(s)$ such cases per triple. Denote the remaining sets of assigned indices by $J_i$. All $j\in J_i$ satisfy
+$k-j>4(s+1)$.
+
+The vertex $w_i$ sees every other class and both vertices of every pair indexed by $J_i$. Since $d(w_i)\le k+d$, it has more than one neighbor in at most $d+1-|J_i|=o(s)$ classes apart from these pairs. Thus for all but $o(s^2)$ choices of two selected triples, each of $w_i,w_t$ has exactly one neighbor in the other triple.
+
+Consider such a choice. If $w_i,w_t$ were adjacent, we could interchange their colors. Suppose, for instance, that $\max J_i<\max J_t$. For every $j\in J_i$ both vertices are still uncolored just before this introduction, so the exchange preserves $P_j$. In the new coloring the only possible witness for $i,j$ is $w_t$. Indeed, if a vertex of $X_i$ became a witness, its neighbor of color $t$ would have to lie in $X_t$, since it is nonadjacent to $w_i$. It would therefore have been a witness before the exchange. Hence $w_t$ sees both vertices of every pair in $J_i$ and of every pair in $J_t$. This is impossible because $|J_i|+|J_t|>d+1$ for sufficiently large $s$.
+
+Now let $i<t$ and let $a\in X_t$ be the unique neighbor of $w_i$ in $C_t$. If $a$ has no neighbor in $X_i$, we can interchange the colors of $a,w_i$. In the original run $a$ could not have been colored before $w_i$, since the exchange would then have allowed it to take the smaller color $i$. Hence the exchange preserves $P_j$ for every $j\in J_i$. By the same argument, the only possible witness after the exchange is $a$. But then $|J_i|\le d(a)-(k-1)\le e+1$, which is impossible. Thus $a$ sees at least two vertices in $C_i$. The other two vertices of $C_t$ each see at least one vertex in $C_i$ by the choice of the least possible color. Consequently, $E(C_i,C_t)\ge4$ in all the cases considered.
+
+To count the exceptions, let $I$ be the index set of the selected triples and $D$ the index set of all pairs. Put $g=|I|$ and $P=|D|$. Since only the first two classes can be singletons, $P\ge k-s-4$. Fix $t\in D$ and put
+\[
+ F_t=\{i\in I:E(C_t,C_i)=2\},\qquad
+ D_t=\{\ell\ne t:E(C_t,C_\ell)\ge3\}.
+\]
+At least two edges join $C_t$ to each other class. Hence $|D_t|\le 2s+2$. If $C_t$ meets $X$, the sum of the degrees in $C_t$ is at most $2k+s$, so $|D_t|\le s+2$.
+
+Let $i\in F_t$. Then $i<t$, since otherwise all three vertices of $C_i$ would see $C_t$. For every $j\in J_i\setminus\{t\}$ we have $j\in D_t$. Indeed, if $E(C_j,C_t)=2$, Lemma~\ref{paircover} would require a witness for $i,j$ in the empty set. This argument does not require $C_t\subseteq X$. Thus $D_t$ contains $I\setminus F_t$ and all the sets $J_i\setminus\{t\}$ for $i\in F_t$. These sets are pairwise disjoint. For sufficiently large $s$ we have $g\ge3s/4$ and $|J_i|\ge3s/4$ for all $i\in I$. Hence
+\[
+             g+(3s/4-2)|F_t|\le |D_t|.
+\]
+For $s\ge16$ this implies that $F_t$ is empty if $C_t$ meets $X$, and $|F_t|\le3$ otherwise. By the proof of Corollary~\ref{concentrationsharp} only $O(s)$ pairs miss $X$. Thus $\sum_{t\in D}|F_t|=O(s)$.
+
+It remains to bound the number of choices with more edges than required. Fix $i\in I$. Let $p_i$ count the indices $t\in D$ for which $E(C_i,C_t)\ne3$, and let $f_i$ count the indices $t\in D$ for which $i\in F_t$. Then
+\[
+       \sum_{t\in D} E(C_i,C_t)\ge 3P+p_i-2f_i .
+\]
+Let $b_i$ count the indices $t\in I\setminus\{i\}$ for which at least one of $w_i,w_t$ has more than one neighbor in the other triple. We showed above that $\sum_i b_i=o(s^2)$ and that at least four edges join the triples in all other cases. Let $q_i$ be the number of indices counted by $b_i$ plus the number of remaining indices $t\in I\setminus\{i\}$ for which there are more than four edges. Then
+\[
+       \sum_{t\in I\setminus\{i\}} E(C_i,C_t)
+           \ge 4(g-1)+q_i-5b_i .
+\]
+The sum of the degrees of the three vertices of $C_i$ is at most $3k+d+2e$. Adding the bounds and using $P\ge k-s-4$, we obtain
+\[
+             p_i+q_i\le 4(s-g)+e+16+2f_i+5b_i .
+\]
+Since $g=s-o(s)$, $e=o(s)$ and $\sum_i f_i=O(s)$, we have $\sum_i(p_i+q_i)=o(s^2)$. This proves both assertions on edge counts. For $t\in J_i$, two edges are incident with $w_i$. If there are three edges in total, exactly one comes from $X_i$.
+\end{proof}
+
+\begin{cor}\label{tripledirection}
+In the notation of Proposition~\ref{rigidtriples}, suppose the pair $C_j$ is assigned to the triple $C_i$ and $E(C_i,C_j)=3$. Then the unique edge from $X_i$ to $C_j$ joins a vertex of $X_i\cap P_j$ to $u_j$. Moreover, if $w_i$ has a unique neighbor $a\in X_t$ in another selected triple $C_t$, then either $a\in P_j$ or $a\sim u_j$.
+\end{cor}
+\begin{proof}
+The vertex $w_i$ is adjacent to $v_j,u_j$ and lies outside $P_j$. If no edge joined $C_i\cap P_j$ to $C_j$, we could replace $C_i,C_j$ by the classes $(C_i\cap P_j)\cup C_j$ and $C_i\setminus P_j$. This would give an optimal extension of the coloring of $P_j$ assigning color $i$ to $v_j$. Thus such an edge exists. It ends at $u_j$ because color $i$ is available at $v_j$.
+
+In particular, $v_j$ has no neighbor in $X_i$. If $a\notin P_j$ and $a\not\sim u_j$, replace the classes $C_i,C_j,C_t$, respectively, by
+\[
+          X_i\cup\{v_j\},\qquad \{u_j,a\},\qquad
+          (C_t\setminus\{a\})\cup\{w_i\}.
+\]
+Each of the three sets is independent, and no previously colored vertex changes color. Again we obtain a contradiction to the choice of color at $v_j$.
+\end{proof}
+
+\begin{cor}\label{forcedclique}
+Under the hypotheses of Proposition~\ref{rigidtriples}, one can retain $s-o(s)$ of the selected triples and choose a vertex $r_i\in X_i$ in each so that all $r_i$ are pairwise adjacent. Moreover, for each retained triple and \emph{every} pair $C_j$ assigned to it with $E(C_i,C_j)=3$, the unique edge from $X_i$ to $C_j$ is $r_i u_j$.
+\end{cor}
+\begin{proof}
+By Proposition~\ref{rigidtriples}, each triple is assigned $s-o(s)$ pairs, with only $o(s^2)$ exceptions in total to the equality $E(C_i,C_j)=3$. Thus, after discarding $o(s)$ triples, we may assume that each remaining triple has at least one assigned pair joined to it by three edges. Let $I$ be the remaining index set and $g$ its size. For each $i\in I$ let $R_i$ consist of the vertices of $X_i$ that are endpoints of the unique edge from $X_i$ to some such pair.
+
+Choose $r_i\in R_i$ arbitrarily. By Corollary~\ref{tripledirection} there is a corresponding pair $C_{j_i}$ with edge $r_i u_{j_i}$. The other vertex of $X_i$ has no neighbors in $C_{j_i}$. Move it to that class. All these moves are compatible because the indices $j_i$ are distinct. The classes with indices $i\in I$ now have the form $\{r_i,w_i\}$. Hence, setting $R=\{r_i:i\in I\}$ and $W=\{w_i:i\in I\}$, we have
+\[
+             g=\chi(G[R\cup W])\le\chi(G[R])+\chi(G[W]).
+\]
+Indeed, a coloring of $G[R\cup W]$ with fewer colors, together with the remaining $k-g$ classes, would color $G$ with fewer than $k$ colors.
+
+By Proposition~\ref{rigidtriples}, $G[W]$ has only $o(s^2)$ edges. Thus $\chi(G[W])=o(s)$. Indeed, in a subgraph of minimum order with chromatic number $a$, every vertex has degree at least $a-1$, since otherwise it could be colored after the rest of the subgraph. Hence there are at least $a(a-1)/2$ edges.
+
+Thus for \emph{every} choice of $r_i\in R_i$ we have $\chi(G[R])\ge g-o(s)$ with a uniform error term. Form a graph on $I$ by joining $i,t$ if at least one edge between $R_i$ and $R_t$ is missing. Given a matching of size $a$ in this graph, we can choose nonadjacent representatives independently for the two endpoints of each matching edge. Giving each such pair a common color yields $\chi(G[R])\le g-a$. Hence $a=o(s)$. Deleting the endpoints of a maximum matching leaves $s-o(s)$ indices for which every two sets $R_i,R_t$ are completely joined.
+
+Among these indices only $o(s)$ can satisfy $|R_i|=2$. Otherwise, along a subsequence there would be four edges between $X_i,X_t$ for $\Omega(s^2)$ choices of two triples. By Proposition~\ref{rigidtriples} there are almost always exactly two such edges, since of the four edges between the triples, one is incident with each of $w_i$ and $w_t$, and $w_i,w_t$ are nonadjacent. Discarding these indices gives the required singleton sets $R_i$.
+\end{proof}
+
+\subsection*{A clique in the neighborhood of the second vertex}
+
+\begin{prop}\label{highclique}
+Under the hypotheses of Proposition~\ref{rigidtriples}, put $Y=N(y)$. There exists a set $H$ of $k-o(k)$ pair indices such that
+\[
+ v_t\in X,\qquad u_t\in Y,\qquad
+ d(v_t)=k+o(s),\qquad d(u_t)=k+s-o(s)\quad(t\in H),
+\]
+and the vertices $u_t$, $t\in H$, form a clique. The error terms in the degree estimates are uniform in $t$.
+\end{prop}
+\begin{proof}
+Consider pairs $C_t$ with one vertex in $X$ and the other in $Y$. By the proof of Corollary~\ref{concentrationsharp} there are $k-o(k)$ such pairs. For each of them we may use the actual degrees in the sum in that proof in place of their upper bounds. This gives
+\[
+ k\le (d+1)\bigl(d(v_t)+d(u_t)-2k+2\bigr)+O(s^{3/2}).
+\]
+Since $k/s^2\to1$ and $d/s\to1$, the degree sum is at least $2k+s-o(s)$. The vertex in $X$ has degree at most $k+e=k+o(s)$ and the vertex in $Y$ has degree at most $k+d\le k+s$. This gives the required estimates regardless of the order in which the two vertices appear.
+
+In the sets $J_i$ of Proposition~\ref{rigidtriples} retain only those indices $j$ for which $E(C_i,C_j)=3$. We still have $\sum_i|J_i|=k-o(k)$. Consider $j\in J_i$ and a pair $C_t$ of the above type with $t>j$. For each fixed $j$, with at most $O(s)$ exceptions among the indices $t$, exactly two edges join $C_j,C_t$, and each of $u_j,w_i$ has a unique neighbor in $C_t$. Indeed, at most $2(s+1)$ classes are joined to $C_j$ by three or more edges, and $u_j,w_i$ see all other classes, each having two or more neighbors in at most $s+1$ classes.
+
+Write $C_t=\{p,q\}$, where $u_j\sim p$. Both vertices of the later pair see $C_j$, so the two edges are $u_jp,v_jq$. By Lemma~\ref{exchange}, $p$ sees $C_i\cap P_j\subseteq X_i$. It is also adjacent to $w_i$. Indeed, if $w_i$ were adjacent only to $q$ in this pair, then, as in Corollary~\ref{tripledirection}, we could replace $C_i,C_j,C_t$ by the independent sets
+\[
+       X_i\cup\{v_j\},\qquad \{u_j,q\},\qquad \{p,w_i\}.
+\]
+Here $v_j$ misses $X_i$ by the first part of the same corollary. The exchange would preserve $P_j$ and give $v_j$ the old color $i$.
+
+Thus $p$ has two neighbors in $C_i$. It also sees every class of the original coloring except its own. To see this, delete $v_j$ and replace the classes of colors $j,t$ by $\{p\}$ and $\{u_j,q\}$. If $p$ misses a class with index outside $\{j,t\}$, move it to that class and restore $v_j$ with color $j$. This would extend the coloring of $P_j$ with a singleton class $C_j$, which is impossible by Lemma~\ref{witness}. In the original class $C_j$, the vertex $p$ has the neighbor $u_j$.
+
+Now fix $t$. If $p$ lies in $X$ for at least one of the indices $j$ considered, then this vertex is uniquely determined by $t$ and has two neighbors in at most $e+1$ classes. Thus there are at most $e+1$ corresponding indices $i$ and at most $(e+1)(s+1)=o(k)$ indices $j$, since $|J_i|\le s+1$. Accounting for all discarded cases gives the following property for all but $o(k^2)$ choices of two pairs with $j<t$.
+\begin{equation}\label{highorientation}
+\text{Two disjoint edges join $C_j,C_t$, and the neighbor of $u_j$ in $C_t$ lies in $Y$.}
+\end{equation}
+
+Choose a pair index $j_0=o(k)$ for which
+\eqref{highorientation} fails for only $o(k)$ later pair indices. Such a choice is possible by averaging. More precisely, suppose there are at most $\delta k^2$ exceptions, where $\delta\to0$ and $\delta\ge1/k$. Then at most $\sqrt\delta k$ indices $j$ give rise to more than $\sqrt\delta k$ exceptions. Take the first of the remaining pair indices.
+
+Apply the clique construction from the proof of Proposition~\ref{core}, starting with $C_{j_0}$ and including in $D$ only those later pairs with one vertex in $X$ and the other in $Y$ for which~\eqref{highorientation} holds with $j=j_0$. This works because the exchanges involve only $C_{j_0}$ and later pairs, and the choice of an auxiliary index in~\eqref{spare} requires only $|D|>8(s+1)+3$. Here $|D|=k-o(k)$. Thus after discarding at most $s+1$ indices, the unique neighbors $b_t$ of $u_{j_0}$ in the remaining pairs form a clique. All $b_t$ lie in $Y$.
+
+Finally, suppose $b_j=v_j$ in one of the remaining pairs. Then for every later remaining pair $C_t$, condition
+\eqref{highorientation} fails. Indeed, $v_j$ is already adjacent to the unique vertex $b_t$ in $Y$, so the second disjoint edge, incident with $u_j$, cannot end in $Y$. If there are $r$ such indices $j$, this gives at least $\binom r2$ exceptions. Hence $r=o(k)$. After discarding them we have $b_t=u_t$ in every remaining pair.
+\end{proof}
+
+\begin{prop}\label{joinedclique}
+Under the hypotheses of Proposition~\ref{rigidtriples}, one can choose $s-o(s)$ indices from Corollary~\ref{forcedclique} and $k-o(k)$ indices from Proposition~\ref{highclique} so that the corresponding vertices $r_i$ and $u_b$ together form a clique. Moreover, for all but $o(s^2)$ choices of two retained triples, the edges between them are precisely the four edges
+\[
+             r_i r_t,\qquad q_i q_t,\qquad w_i q_t,\qquad w_t q_i,
+       \qquad X_i=\{r_i,q_i\}.
+\]
+\end{prop}
+\begin{proof}
+Let $I$ be the index set from Corollary~\ref{forcedclique}, and let $H'$ be the index set from Proposition~\ref{highclique}. In $H'$ retain only the indices $j\in J_i$, $i\in I$, for which $E(C_i,C_j)=3$. Denote the resulting set by $H$. By Proposition~\ref{rigidtriples} the sets $J_i$ are pairwise disjoint, their union has size $(s-o(s))(s-o(s))=k-o(k)$, and the equality $E(C_i,C_j)=3$ fails for only $o(s^2)$ assigned pairs. Hence $|H|=k-o(k)$.
+
+For $b\in H$ let $p_b$ count the indices $j<b$ in $H$, and let $z_b$ count the pairs whose vertices are both adjacent to $u_b$. Put
+\[
+ L=\floor{\sqrt{k(s+1)}}+1,\qquad
+ H_0=\{b\in H:|\{j\in H:v_b\sim u_j\}|\le L\}.
+\]
+The vertex $u_j$ sees every other class. Thus $z_j\le s+1$, and since the vertices $u_j$ are pairwise adjacent, each edge $u_jv_b$ with $j,b\in H$ accounts for one of the pairs counted by $z_j$. There are at most $k(s+1)<L^2$ such edges. Consequently,
+$|H\setminus H_0|\le L=o(k)$.
+
+We now prove a bound that we will also use in the next corollary. For $b\in H_0$ we have
+\begin{equation}\label{earlierbudget}
+             p_b+(s+1)z_b\le (s+1)^2+(s+1)+L .
+\end{equation}
+Of the $p_b$ indices discard those $j$ for which $v_b\sim u_j$ or $u_b\sim v_j$. This costs at most $L+s+1$ indices. For every remaining $j$ the only edges between $C_j$ and $C_b$ are $u_ju_b,v_jv_b$, since $v_b$ sees the earlier class $C_j$. Let $j\in J_i$. By Lemma~\ref{exchange}, $u_b$ sees $C_i\cap P_j$. It is also adjacent to $w_i$. Otherwise, as in the proof of Proposition~\ref{highclique}, replacing three classes by $X_i\cup\{v_j\}$, $\{u_j,v_b\}$ and $\{u_b,w_i\}$ would give $v_j$ the old color $i$. Since $w_i\notin P_j$, the vertex $u_b$ has at least two neighbors in $C_i$. There are at most $s+1-z_b$ such triples, each assigned at most $s+1$ pairs. This proves~\eqref{earlierbudget}.
+
+Put $A_i=H_0\cap J_i$ for $i\in I$ and write $\sum_{i\in I}|J_i\setminus A_i|=\varepsilon s^2$. Then $\varepsilon=o(1)$, since the sets $J_i$ are disjoint and only $o(k)=o(s^2)$ indices have been lost. Remove from $I$ the indices for which $|J_i\setminus A_i|>\sqrt{\varepsilon}\,s$. There are at most $\sqrt{\varepsilon}\,s=o(s)$ of them, and now $h_0=\min_{i\in I}|A_i|=s-o(s)$.
+
+Let $H_1$ consist of those $b\in H_0$ for which $z_b\le h_0-10$. For each discarded index, \eqref{earlierbudget} gives
+\[
+               p_b\le (s+1)(s+12-h_0)+L=o(k).
+\]
+The values $p_b$ are distinct, so $|H_1|=k-o(k)$. For $b\in H_1$ we have
+\begin{equation}\label{doublebudget}
+ \bigl|\{a\in H_0\setminus\{b\}:u_b\sim v_a\}\bigr|
+                       \le z_b\le h_0-10 .
+\end{equation}
+
+Consider the bipartite graph with parts $I,H_1$ in which $i,b$ are adjacent if $r_i\not\sim u_b$. We show that every matching in this graph has size $o(s)$. Suppose $i,b_i$ and $t,b_t$ are two edges of a matching with $w_i\not\sim w_t$. For each $h\in\{i,t\}$ choose distinct $a_h,j_h\in A_h$ outside $\{b_i,b_t\}$ so that $v_{a_h}\not\sim u_{b_h}$. This is possible by~\eqref{doublebudget}. Also choose two fresh, distinct indices $c_h\in H_0$ such that
+\[
+            v_{b_h}\not\sim u_{c_h},\qquad v_{c_h}\not\sim u_{a_h}.
+\]
+The first condition rules out at most $L$ indices by the definition of $H_0$. The second rules out at most $s+1$, since $u_{a_h}$ sees all other classes and is adjacent to every $u_c$ with $c\ne a_h$, $c\in H_0$. By Corollary~\ref{forcedclique}, $q_h$ misses $C_{j_h}$ and $r_h$ is nonadjacent to $v_{a_h}$. Move $q_h$ into $C_{j_h}$ and replace the classes $C_h,C_{a_h},C_{b_h},C_{c_h}$ by
+\[
+  \{w_h\},\qquad \{r_h,v_{a_h},u_{b_h}\},\qquad
+  \{v_{b_h},u_{c_h}\},\qquad \{v_{c_h},u_{a_h}\}.
+\]
+Merging the classes $\{w_i\}$ and $\{w_t\}$ gives a coloring with $k-1$ colors. Hence the vertices $w_i$ corresponding to the edges of the matching form a clique. If its order is $r$, the third part of Proposition~\ref{rigidtriples} gives $\binom r2=o(s^2)$, so $r=o(s)$. Removing the endpoints of a maximum matching from both parts leaves no edges. This proves the first assertion.
+
+For the second assertion, repeat the argument with a bipartite graph on the remaining indices $i$ and the indices of \emph{all} pairs $C_b$, joining $i,b$ if $r_i$ misses $C_b$. Now, given two matching edges with $w_i\not\sim w_t$, it suffices to move $r_h$ into $C_{b_h}$ and $q_h$ into $C_{j_h}$, choosing $j_h\in A_h$ outside $\{b_i,b_t\}$ for $h\in\{i,t\}$. As above, deleting $o(s)$ indices from each part leaves no edges. Thus each remaining $r_i$ sees at least $k-s-o(s)$ pairs and $s-o(s)$ other vertices $r_t$. Since $d(r_i)\le k+e=k+o(s)$, only $o(s)$ neighbors of $r_i$ can be among the vertices $w_t,q_t$. The third part of Proposition~\ref{rigidtriples} now gives the asserted list of four edges for all but $o(s^2)$ choices of two triples.
+\end{proof}
+
+In the notation of the proof, let $Z\subseteq H'$ consist of the indices $b$ for which $u_b$ belongs to the joint clique. Then each retained vertex $r_i$ has at most $|H'\setminus Z|=o(k)$ nonneighbors among $\{u_b:b\in H'\}$.
+
+\begin{cor}\label{strongcore}
+Under the hypotheses of Proposition~\ref{rigidtriples} we have
+\[
+                         \omega(G)\ge k-s-o(s).
+\]
+Moreover, we can choose a clique of this size such that either $k-o(k)$ of its vertices lie in $Y$ or $k-o(k)$ of them lie in $X$. In the second case there is also a disjoint clique of $k-o(k)$ vertices in $Y$.
+Which of the two cases holds may depend on the graph.
+\end{cor}
+\begin{proof}
+Use the notation of the proof of Proposition~\ref{joinedclique}. Let $Q=\{u_b:b\in H\}$ and put
+\[
+    \delta=\floor{\frac{s^2+32(s+1)+2L-|H|}{s}} .
+\]
+Suppose at most $s+3$ indices are forbidden. Among the others we will find an index $b\in H_0$ with $z_b\le\delta$ followed by at least $8(s+1)+4$ allowed indices in $H_0$.
+
+Set aside the last $8(s+1)+4$ allowed indices in $H_0$ and take the last remaining allowed index. Such an index exists since $|H_0|=k-o(k)$ and $s=o(k)$. For this index,
+\[
+         p_b\ge |H|-L-(s+3)-8(s+1)-4-1.
+\]
+Substitution into~\eqref{earlierbudget} gives
+\[
+         sz_b\le s^2+32(s+1)+2L-|H|.
+\]
+In particular, $\delta\ge0$. Since $|H|/s^2\to1$ and $L=o(s^2)$, we have $\delta=o(s)$.
+
+Return to the proof of Proposition~\ref{core}. Delete the vertex $v$ of the first pair $C_{j_0}=\{v,u\}$. Forbid $j_0$ and the indices of pairs containing two neighbors of $u$. At most $s+2$ indices are forbidden. Choose $p\in H_0$ as above. The vertex $u$ has exactly one neighbor $b_p$ in $C_p$, so we can perform the exchange $u\to b_p$.
+
+In the original coloring $b_p$ sees every class except its own. If $b_p=v_p\in X$, then at most $e+1$ pairs contain two of its neighbors, since $d(b_p)\le k+e$. If $b_p=u_p$, there are at most $\delta$ such pairs. In either case their number is bounded by
+\[
+                  q=e+1+\delta=o(s)
+\]
+and is in any event at most $s+1$.
+
+Now forbid $j_0,p$ and the indices of all pairs containing two neighbors of $b_p$. There are at most $s+3$ forbidden indices. The set $D'$ of remaining pair indices satisfies
+\[
+            |D'|\ge (k-s-4)-2-q=k-s-6-q .
+\]
+The exchange $u\to b_p$ left all these pairs unchanged. In the new coloring of $G-v$, the vertex $b_p$ is free and has exactly one neighbor in each pair $C_i$ with $i\in D'$. Write $C_i=\{a'_i,b'_i\}$, where
+$b'_i\sim b_p$.
+
+Fix the coloring immediately after the first exchange. In this coloring each $b'_i$ sees all colors except its own. Indeed, after the exchange $b_p\to b'_i$ this vertex is free, and in the former color class of the free vertex it had the neighbor $b_p$. Hence at most $s+1$ pairs in $D'$ contain two neighbors of $b'_i$. As in the proof of Proposition~\ref{core}, if $E(C_i,C_j)=2$ for distinct $i,j\in D'$, then $b'_i\sim b'_j$.
+
+With the second set of forbidden indices, choose $\ell\in H_0\cap D'$ by the same rule. If $b'_\ell=v_\ell$, the degree bound implies that at most $e+1$ pairs in $D'$ contain two of its neighbors. If $b'_\ell=u_\ell$, there are at most $z_\ell\le\delta$ such pairs, since every pair in $D'$ is unchanged. In either case there are at most $q$ such pairs.
+
+For any $i,j\in D'$ choose the auxiliary index $m$ in~\eqref{spare} from the indices set aside after $\ell$. There are $8(s+1)+4$ of them, and the choice of $m$ rules out at most $8(s+1)+3$. Two facts are essential here. The number of edges between unchanged pairs stays the same, and $m>\ell$ implies that both vertices of $C_m$ see $C_\ell$. Thus the two final exchange arguments in the proof of Proposition~\ref{core} apply with $b_p$ in place of $u$. After discarding pairs containing two neighbors of $b'_\ell$, the corresponding vertices $b'_i$ form a clique $Q'$ with
+\[
+                  |Q'|\ge |D'|-q\ge k-s-6-2q=k-s-o(s).
+\]
+
+If $Q'$ meets $Q$, both cliques lie in the closed neighborhood of a common vertex. Thus $|Q\cup Q'|\le k+s+1$ and $|Q\cap Q'|=k-o(k)$. If the cliques are disjoint, then since $X\cap Y=\emptyset$, only $n-|X|-|Q|=o(k)$ vertices lie outside $X\cup Q$. Hence $|Q'\cap X|=k-o(k)$.
+
+\end{proof}
+
+\section{Asymptotic bounds}\label{limits}
+
+Let $M_0(k)$ be the minimum order of a graph $G$ to which one can add a single edge to obtain a graph $H$ such that
+\[
+  \chi(G)=\chi(H)=k,\qquad \Col_k(G)=\Col_k(H),\qquad
+  b_\pi(G)=k-2,\qquad b_\pi(H)=0
+\]
+for every $\pi$ under the original degree rule. Let $M(k)$ be the corresponding minimum when the same pair must work for both degree rules.
+
+Every pair admissible for $M(k)$ is admissible for $M_0(k)$. The first graph of every pair admissible for $M_0(k)$ is extremal. Thus whenever a pair exists for both rules,
+\[
+                       m(k)\le M_0(k)\le M(k).
+\]
+For $k=3$, Example~\ref{small} gives $M(3)\le9$, while Proposition~\ref{stronglower} gives $m(3)\ge2\cdot3+3=9$. Hence
+\[
+                         m(3)=M_0(3)=M(3)=9 .
+\]
+
+For every $k\ge6$, existence of a pair follows from Theorem~\ref{edge}. For $k\ge432$, Theorems~\ref{main} and~\ref{joint} give
+\[
+  2k+\sqrt{k}-33\sqrt[4]{k}
+  \le m(k)\le M_0(k)\le M(k)
+  \le 2k+\floor{\sqrt{8k/3}}+21 .
+\]
+For each of the three functions $g=m,M_0,M$ put $c_k(g)=(g(k)-2k)/\sqrt{k}$. Subtracting $2k$ and dividing by $\sqrt{k}$ gives
+\[
+                1-\frac{33}{\sqrt[4]{k}}\le c_k(g)
+                     \le\sqrt{8/3}+\frac{21}{\sqrt{k}} .
+\]
+Hence
+\[
+       1\le\liminf_{k\to\infty} c_k(g)
+        \le\limsup_{k\to\infty} c_k(g)\le\sqrt{8/3} .
+\]
+In particular, all three minima are $2k+\Theta(\sqrt{k})$.
+
+Suppose $c_k(m)\to1$ along some subsequence. For each of these $k$, take any graph $G$ of order $m(k)$ attaining the minimum and any initial pair $x,y$ in it. Proposition~\ref{joinedclique} and Corollary~\ref{strongcore} give
+\[
+ \begin{gathered}
+     \omega(G[N(x)])\ge\sqrt k-o(\sqrt k),\qquad
+     \omega(G[N(y)])=k-o(k),\\
+     \omega(G)\ge k-\sqrt k-o(\sqrt k).
+ \end{gathered}
+\]
+Moreover, we can select $\sqrt{k}-o(\sqrt{k})$ vertices in $N(x)$ and $k-o(k)$ vertices in $N(y)$ whose union is a clique. The bound on $\omega(G)$ may be attained by a different clique. Proposition~\ref{core} guaranteed only $\omega(G)\ge k-3s-6$ without specifying the location of the clique.
+
+Combining the bound on $m_R(k)$ in the proof of Theorem~\ref{rigid} with the upper bound on $m(k)$ in Theorem~\ref{joint}, we obtain for $k\ge338$
+\[
+ (2-\sqrt{8/3})\sqrt k-26
+ \le 2\sqrt{k+1}-\floor{\sqrt{8k/3}}-26
+ \le m_R(k)-m(k).
+\]
+On the other hand, Proposition~\ref{compact} and Lemma~\ref{degree} give $m_R(k)-m(k)\le\ceil{2\sqrt{k-1}}$. Thus requiring a full set of representatives containing an initial pair increases the minimum order by $\Theta(\sqrt k)$.
+
+\smallskip
+\noindent\emph{The gap between the minima.}
+For every $k\ge432$ the bounds above give
+\[
+     0\le M_0(k)-m(k)\le
+        \left(\sqrt{8/3}-1\right)\sqrt{k}+33\sqrt[4]{k}+21 .
+\]
+Under an additional structural assumption the gap is bounded by a constant. Let $m_*(k)$, $M_{0,*}(k)$ and $M_*(k)$ denote the corresponding minima when $G$ is required to satisfy the hypotheses of Proposition~\ref{flexbarrier} for some $q\ge1$. We impose no such restriction on $H$. For $k\ge338$, Propositions~\ref{flexpair} and~\ref{flexbarrier} give
+\[
+  2k+\sqrt{8(k-1)/3}-2
+  \le m_*(k)\le M_{0,*}(k)\le M_*(k)
+  \le 2k+\floor{\sqrt{8k/3}}+21 .
+\]
+Thus for each of these three minima the normalized excess converges to $\sqrt{8/3}$. Moreover, $0\le M_*(k)-m_*(k)\le23$. Indeed, the two outer expressions differ by less than $24$, since $\sqrt{8/3}/(\sqrt k+\sqrt{k-1})<1$, and the difference of the two minima is an integer.
+
+If for every sufficiently large $k$ there exists at least one graph of order $m(k)$ satisfying the hypotheses of Proposition~\ref{flexbarrier}, then $m(k)=m_*(k)$ and $M(k)\le M_*(k)$. In that case the three unrestricted limits also equal $\sqrt{8/3}$ and $M_0(k)-m(k)\le23$. Whether a minimizer must satisfy these hypotheses remains unknown.
+
+\smallskip
+\noindent\emph{Open questions.}
+Does the limit of $(m(k)-2k)/\sqrt{k}$ exist without additional assumptions on the graph? Does $m(k)=M_0(k)$ hold for all sufficiently large $k$?
+
+\begin{thebibliography}{JKMP}
+\bibitem[Br]{br} D.~Brélaz,
+\doi{10.1145/359094.359101}{New methods to color the vertices of a graph},
+Commun. ACM \textbf{22} (1979), 251--256.
+
+\bibitem[FGT]{exact} F.~Furini, V.~Gabrel, I.-C.~Ternier,
+\doi{10.1002/net.21716}{An improved DSATUR-based branch-and-bound algorithm for the vertex coloring problem},
+Networks \textbf{69} (2017), 124--141.
+
+\bibitem[IM]{bchrom} R.~W.~Irving, D.~F.~Manlove,
+\doi{10.1016/S0166-218X(98)00146-2}{The $b$-chromatic number of a graph},
+Discrete Appl. Math. \textbf{91} (1999), 127--141.
+
+\bibitem[JKMP]{hard} R.~Janczewski, M.~Kubale, K.~Manuszewski, K.~Piwakowski,
+\doi{10.1016/S0012-365X(00)00439-8}{The smallest hard-to-color graph for algorithm DSATUR},
+Discrete Math. \textbf{236} (2001), 151--165.
+
+\bibitem[Ma]{implicit} J.~A.~Martin H.,
+\textit{Graph-chromatic implicit relations},
+\href{https://arxiv.org/abs/0901.1255}{arXiv:0901.1255} (2009).
+\end{thebibliography}
+\end{document}

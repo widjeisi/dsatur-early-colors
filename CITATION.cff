@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the preprint for the mathematical results and the software release for the Lean formalization."
+type: software
+title: "On the Early Introduction of Colors in DSATUR — Lean proofs and examples"
+authors:
+  - family-names: Bondarenko
+    given-names: Yaroslav
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Lean 4 formalization and computational examples accompanying the
+  preprint On the Early Introduction of Colors in DSATUR. The repository
+  includes both the English and Russian editions under CC BY 4.0.
+  The MIT license applies to the software and its documentation.
+keywords:
+  - DSATUR
+  - graph coloring
+  - extremal graph theory
+  - Lean 4
+  - formal verification
+preferred-citation:
+  type: unpublished
+  title: "On the Early Introduction of Colors in DSATUR"
+  authors:
+    - family-names: Bondarenko
+      given-names: Yaroslav
+  year: 2026
+  version: "1.0.0"
+  license: CC-BY-4.0
+  languages:
+    - eng
+    - rus
+  notes: "Preprint. Russian title: О раннем введении цветов в DSATUR."

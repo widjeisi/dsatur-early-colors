@@ -1,0 +1,2336 @@
+Fresh project build. Using only external dependencies from .lake/packages.
+619da9cc97c2ec7835a685c198f0e828638ce4eede5ad3633a5616c3d6589725 Completion.lean
+3b3ff3ef4c7f1c2d4063ce43334d7cdd504198c79cf2755e249ffe93a2010272 CompletionStatements.lean
+8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205 lean-toolchain
+b5eebc5f0be188551ad5118b700c69d8cbde44a926505587828eb7407a023b1a lakefile.toml
+9b41fe67598d537f8208b2e589e9912e58d34589cacf78e8159425bbcea5274b lake-manifest.json
+b703e9c742a986db91cc7942c00ab3dcc5694eaf34e1033b7661a2b3da98704a EarlyColors.lean
+c8c0087ce0cb31abb4aa057a832e0383e412f7bdab656aa98059a05add2da346 Growth.lean
+0ce9e9c39a31d3364625ef0c87ea58f61815fa9b61efe3f71255396078ee0d9a Refined.lean
+a23a0b295ff84fdc8b125ba5e9ccb3cbc6f3bc47b16b6d8936937351a12ce424 CoreClique.lean
+04b1a684f4849267baedfb1685c1fb86844727bd92e6c70a96f813758fe30501 SplitBound.lean
+4e3279ea5bcc2621377ab99142347a3845e10ee06001404fd90922befc86f27d SplitBoundStatements.lean
+658fdd1c5b65d7498193afac20090f242af5c6f92b2f90c73ef138f1e5990029 check_completion.py
+ba3a47505a032f1678199619be63b0817f2990fa12e49525d0839c479d14cec1 Completion/AllPairs.lean
+2fc592063a1ac850000fee5f7b3af275a8810877ae1de5d8db13dd8ae27dbf3e Completion/Blocks.lean
+252c6ee5e110a48a5b79f45bd1feedc28f6001077dd5d021388bc60d70e823f9 Completion/Boundary.lean
+d4d030a4ba32460275269d34afbbbfe69ec2008896074118c8261d0280a08aba Completion/Bounds.lean
+20c4bfacb1a8160493e7db578316381ef03ed9b33ab15752b512907fd7d9dfad Completion/ClipColor.lean
+84168cb731c8c819d53ce482de35a0882d857d514ed4636df15150a72e5967d5 Completion/ClipLimit.lean
+ee825246fe61b2ffecb037678676f328c2d0b8f404ae492ef06559501e937918 Completion/ClipPaint.lean
+d5b9b9d77c38bb1770a216e5f060aa4f91b37787569718cf57505861b890adbe Completion/ClipResult.lean
+5b2af7fad11dd9573499b543986af5ff825e0de34fb5392152424d04b6631be8 Completion/ClipThin.lean
+84494e4cc87e9e545ce2768c43189fd8da3a7c7623d2b2ae73a12655c0ff1964 Completion/Concentration.lean
+b1dd38220133f71805176c7146f606bc2331fdac3215a43e7a076c1b1fd589fa Completion/Consequences.lean
+aa67bbc1bc19e1727b754567c72788c1701aa305d81ff29b4127219209b15f5f Completion/CoreBuild.lean
+a1d3837502863dff17902a3fc975fbfabbb0c932515035c79ffa2c3a7d9882ef Completion/CoreLate.lean
+873394cbed8ec11f29a2a722ffd212f88e4db5c42875665ca524b41069a4a8f4 Completion/CoreLimits.lean
+9418b5cf30825c43aa1c350447c6b5f846721edc0a050490b7a39c5bded49f4a Completion/CorePick.lean
+7f1baa142f4f4c4038f1074507f8a4d136d2aca8b9066475321ef2b0ae4426ac Completion/CoreReserve.lean
+f2dddfe401e8394dce728aff57ffeee1ecda7fbd6fe7b3094e605b1d44167810 Completion/CoreResult.lean
+a0abb941f8bc0794bf5ec891eaad31a0e615720db7f1ab2408501c407d4c3be0 Completion/CoreSides.lean
+b51e0750d72c9c6419ccdbb87bfa70b17f39032a620a22be20e92a85799c22c4 Completion/CoreStage.lean
+b6cfdafaf9fe78f5d603ae09535a1b9101e95b7d470161d232f1e5fc02a71a77 Completion/CoreSwitch.lean
+df4376c1b55d81fb2490b87f588033bfdf516a1e85a74918501c423f9ac6ec97 Completion/CountRule.lean
+8f96e359087143b92b16f5d1deba945f7c41b77ae222498a02c689e018fd50b7 Completion/DelayColors.lean
+d4ae20c7f45ffae7e38811462a2859211a3a54b83f6fe9542c179647ece111df Completion/DelayDegrees.lean
+08b6684c3ed71790a76530652455adfeb914ca4e1bac6f7292b07006a7a9c1e6 Completion/DelayFree.lean
+6e04daaf78dc207b09791f085f22d4ecf6502f423f251ff31494359c57832456 Completion/DelayFront.lean
+0986a51e50d529224c06046139ec18627005e201eb4482734fa5006fe1dd2853 Completion/DelayGraph.lean
+c4bd15820f7a71a2ff3fb3c9cfc4479004572cdd54dac3a37e051be15245f819 Completion/DelayHard.lean
+866b10f034104b06e3d12fb3059dc5a793016e6b7f9e39cff0328bcbc877b525 Completion/DelayResult.lean
+0125fe0a170d1eeb103f1de8fe46ec1c604539ff0fb7e27a547a61d578ad838e Completion/Engine.lean
+bede58b6755a28df5b6c96af9827253858e2316a22fe6926dc0899c2b8a84670 Completion/ExactWitness.lean
+200caf9a958de1abd6917efd1065cb2e72f05f25df032d21101e295c7f6dd772 Completion/ExchangePair.lean
+1ebaa093e49d77d218f8c20e7ddd829e48cf45101a4c398f96f09fa4c77ac6a5 Completion/FBarrier.lean
+2b4f73de2e5c4680afbeec6fc7a074a7ccd06792954f2615e9f6443fe3727db0 Completion/FGuard.lean
+96649ae9121cf92d0f183dab11c96000318f3351780e2686c26514dabb6920e8 Completion/FIndex.lean
+11ea6d1130d175abd2a3866316c1f5f472f392f42d34f6771e6b50b23f31af9a Completion/FLate.lean
+e9800ca4115e6a6e5e83af90220001a779dd092836a75da0cbbd4d9a7a476e00 Completion/FLimits.lean
+2f223e0d3ec68431ee63ab808f5349315252583d841c1531e2f55e2740315c56 Completion/FMin.lean
+9634352a50aae0d86d837c99da187c096608514a4b23c311cf8a0ff7bcfd7886 Completion/FOptimal.lean
+0a4800f3108749af09688ecd3854b4d44c4ce1b4b4b101a32e01f68daa3fb319 Completion/FPaint.lean
+85a84a0d2cefbfcebc25febaaf36030df4c9f66adf448cfde781151c1a2a3db6 Completion/FPairColors.lean
+e19d47cafd8f5200daaec664cc4b505f1173c8014fa2fd52c7095ce64e58a7ea Completion/FPairDegrees.lean
+483919641c49b1abd6645118aa511bb770fff5351ba710a4584eb26c5c5b5c50 Completion/FPairGraph.lean
+2c2ca6ff9da5667a532e67f3d9080a3ead23cc4a4f99f3b06c6fddce47d04a49 Completion/FPairResult.lean
+c1e25417bb463b1bac08e970a0f61836c62e6283b86f5670efb19716c3cb4d23 Completion/FPairStart.lean
+f57b23b3c0d0e43ea3b19f1883104b399cbf3fbc415165c830d7091ddbfc2e7c Completion/FParameters.lean
+25d915d1713e93719ca39a1dee9dc55461792ad15a228844ae92a2604df7001d Completion/FPrice.lean
+a128726711fd8ca8d84d966df5ee242fc5c16ec0f71cd7b8c2b4116f782845a1 Completion/FShape.lean
+42e1b8debd5554414ddfde7bcfede98e653247d2083c25f7507b0da571f5ded9 Completion/Greedy.lean
+7ec0a4d17f2aaa041e9a6b5a7a6cae8171d65cc04fd7dd8f80af29f4b05f5894 Completion/GreedyTrace.lean
+f8061340ca25ef66e1c3b492e4500e049bc6546e58bc25d178de2fa6af2c7dd3 Completion/Guard.lean
+0f6fb7447efd4c1fc9c653d221d88290d73e6f5af7fd38c6e207912bb1bb213c Completion/HighClique.lean
+1f2fccc5634d965531bfb8a7857c95c18d05c714b8cac586351160b2848f854b Completion/HighCount.lean
+84b7d9cc7f7ee4dda1d1ed2c45e286fac909b5fbb84db5e1ae1de90781806f63 Completion/HighDegree.lean
+5ffe448fbd23e5ed2fa0a260727d76a4b4504527eee7e8db815069487e81ecab Completion/HighLimits.lean
+0e7fc821bdd5d6552b696d12841888fb92defff90c3ca2f7399426c981fc4501 Completion/HighLink.lean
+7f5cd24affc3b2bce4613a3562b1cdfafb951f88f34da8878641d0ccd89f932d Completion/HighResult.lean
+eab395d0932397f23842130f22145c29d2201bf8540734e0eb30520c5d1565a5 Completion/HighSide.lean
+d6eaacc3733a4af55af5df9d4443ebfef69aaffab30a349ac962ae1b3f9c972a Completion/HighTable.lean
+6b5d8ab896dc5c36e7acfc4979d952db32fd03a235d254fcc8871ac9ad12d5ce Completion/JoinBudget.lean
+25fba206fcd2d40d7dab41809e2c3a569b1b52e2c38acfc42b5c0e99e7b86177 Completion/JoinCover.lean
+303c933ae7aedf0af432a57626af73f36d0bcba4feaee51599f97676472daf84 Completion/JoinCross.lean
+6f2719b1dcecb6466c599ae7f1cd7f176aaa30e746bd53672f9cbbb4c7ffa710 Completion/JoinEscape.lean
+3c7b6c23e276a4587c896eb4baf7bb7d8d8befeb3d8bb29a8464b276e60f3612 Completion/JoinFinite.lean
+4bd248fa7160d2f3c206d02ca8196302edc8d779cea1c7009eef3fd4e8207cd8 Completion/JoinLimits.lean
+200defa63be43b14f0a3a61b9fbce49985b26e288536f9c46db9ad7741853221 Completion/JoinMove.lean
+4e55cea60c1fc400f962e1640e01276b6c8f0306783f9c0f5b63b8f45eeba506 Completion/JoinPattern.lean
+c9f7eae375f1e3c4d91279027939f114a4b7d9201e74e41afce341c44c4109e2 Completion/JoinResult.lean
+d7ca0c8b7d49320195e06213a35a7ef5e1c177f955d6b8c19560306486d1bd86 Completion/JoinRotate.lean
+f836083d41acd4bf53a02e3ef1bf108168075bbf897e922569393b0fe8967a62 Completion/JoinTotal.lean
+fdcacec541df4657940078a7bfe2f9b564b9a6be2fc547689faf1f2a71483e0e Completion/Late.lean
+136d5ecd0a273ea6faff184a8251acdbaa5d8ddff30276f0d388075759d6999b Completion/Limits.lean
+83b511e2919fa8d0e5539214ff73a7979f8cd138c9381a1ae3b5b2a7b31d8bc7 Completion/March.lean
+367c3118dfeae0e555e3fc78b6a624be2fa834cb448ae30c61236774cdccd0cc Completion/MinimumCliques.lean
+7587d2fc832e0ea14b8ad942a5a645cc68399d6812e92b593851694fb22b1f3f Completion/Nine.lean
+77eaeb9ddd90ab4663c2d2153bb291626d6bdbb0084d4a7b54bdc4bcbb982873 Completion/OrderRule.lean
+029440451020b526d9a3cdc1c396ce377da02ed425e44ed8af89677115b05854 Completion/Paint.lean
+944576cfd59a02c14ec8f71e21f80c8b726d53c1d5b23084afd246bcb9a13644 Completion/PairColors.lean
+1d59df9390e3a8ad537309c8f195876956445b37ae79a90bd36224abf6fc5104 Completion/PairCost.lean
+5684f16ce5e49091db64d8134c8f0716771411e1a88d8e3993878aaf77c16a71 Completion/PairCover.lean
+ebeb297cf17346b8b2c17526447d27363273523ff43c01e7da06744f4fdaa1d7 Completion/PairDegrees.lean
+df2980ee82d52b175cba7ad0aa7d20eff8b079f1c3cf466c996d364108f403ca Completion/PairGraph.lean
+6f2aa1344901bc3393003da11f8568d307fa7bb57fa0b10344b4941682b972fe Completion/PairLimit.lean
+66f307fb9cbc56054d44d2c3cfbeab98747ab672c0c9d746d9f0919730caf88d Completion/PairPrivate.lean
+133db96baff690318d9263fa5df6ca89a3eeff2d560b61f64272b305753b34b7 Completion/PairResult.lean
+cf86576a30d2cd4cc79a6b0481505b7326d8c6d49dc42d23251ccc92dd0f4e41 Completion/PairStart.lean
+85711231ae0399652417dc359901a1a42cb1739a4fe913b6ffdf8b83528ac6dc Completion/PairStartOrder.lean
+35e659843ab988ca1b7fa77fab3f41a4b8b9b28d53fcdd932e26e929c1a34393 Completion/PrefixBudget.lean
+cd78da1130cf267bd7f1c93087a287a94258686cbf1cf67f3b10321cef8f51eb Completion/PrefixRoute.lean
+1af124860d28d5feb1b154b62810fe2d024159062e983c5b9b11d34a041acad4 Completion/Price.lean
+174405e8ce7c7840542120c77927a9cf7d92506275bdd919e2e25800aa41c2df Completion/Rainbow.lean
+d48a54e6a812a7788b48867653ef74ff0af4cc3d90afc3c83125ab40bf92a627 Completion/Residual.lean
+46b114b6f1e8a27fa4e5b2dbe304756e9c7cc0ab9879642dae3650ff900bb48d Completion/Selection.lean
+52661334c19c5978238664bc4fabd313ddd07ab07c6de56b22e8a926ca70eddc Completion/Small.lean
+af7ec8cb2b097cd83fa99359d30dbffbef0eaca14894e9228d97552d1563f675 Completion/SmallStart.lean
+26bcaf9593894a586e917217b0963afe59a371127a280035533c0b8917857de5 Completion/Spread.lean
+8f59f39ed284df789946670b065f3b016c948175185de5cf7476c4715df2f3c8 Completion/SpreadLimit.lean
+f6f0158579599b89b9ef3d4cade9a9590dac50415cd6bbcd1e73018cbc704dd7 Completion/Start.lean
+9e06c458954626183aeeed6f76020b196b9a63e389c6e5124e706453127f59fd Completion/Statement.lean
+f0419d799e78e8dfd5161c30ab84250790a118ab4a8a1193d2d19558a96ecb34 Completion/Switch.lean
+b0277d5ff6e9a2e25589f21f3b8765c70f14cd13b2379a22d41355b9427457c8 Completion/SyncEdge.lean
+5a58203acc854a29f7afb1e0df6787d343e442c99d35e0c71025f87c491bd0fa Completion/SyncFirst.lean
+9ffd17eb9efd02acb922f107ac991cc285e9306c6d0211670a36b2b4174236ba Completion/SyncRank.lean
+b828b845346cb725ab12a2fa7d415c6aa46c9f0ac0fca8786415433cf610cda0 Completion/SyncSuffix.lean
+32db419d34b8f2946448ffc8ebf320d3678ee6a32fdc946a37a5a5ea2ecb9a67 Completion/TripleCount.lean
+fb4a0b0b31a307eb3b111c8888332494218f439365f894109d0d4c2bb686c569 Completion/TripleDeficit.lean
+673de2333b115ecc54818d1c011d5aa9fe40690e189e683787cdadfb5f711e6a Completion/TripleDirection.lean
+6d63c359d7ae4ae230000e5e03d397a876f8e5be5c18f2a5d10ecc2d4bc78d10 Completion/TripleEdges.lean
+467b65c65e67a195355a395d57a4490e818ed28a6cee377ebd3ea7a35d680daa Completion/TripleExtract.lean
+78527067870b462b186ab2cb1cf2f677ee82aa16be3c33590fc56a711d44f3ca Completion/TripleFamily.lean
+e9a379dcd8e28d83ddbf79b64166054bb027bb1ca0b4afd07b0e1fd55275ea8b Completion/TripleGaps.lean
+f945f18d236ae78bc751d3b6eb1096a4f1d24d871d82dbc6309b2150a168552b Completion/TripleLimit.lean
+09b2c919ae3fd757d6b2145e3ffda35ecb48e1f8845354654109d2f360fcb76c Completion/TripleLimits.lean
+f0a8aa82d509fd790128acdcb972999f5cf9de5d7efe90e536b125ed2bfca2b5 Completion/TripleResult.lean
+da3d90a96c33776ea181f5a30e25d6c1a9b17e517235be5e2bbdd464c1fc728c Completion/TripleSum.lean
+ea80a2ff6a4d9138ed5c23705bb1f57b1d37155c413390614a3cae0f0c660bf9 Completion/TripleSwap.lean
+ebff0e974d61dbd4d31046a9f762601d454820548da301d8fdb42c23bab202d3 Completion/TripleTotal.lean
+8d4875c4d03437e699e4e840f5119bfe3c69b813470193a16db2c46e3c8db1b2 Completion/TurnLimit.lean
+d76c5248181d18957c52a40dff23709f37dac535911834d22740cfc73698dfd1 Completion/Within.lean
+7646d30e5937eae4002b1c4cb7920b1cec5abaa778a670365a148e57abc4dbfc CoreClique/Arms.lean
+9bd148debf2979828b755122d26ee419bd7374ec93f0e1ff879a8d2ca8a71824 CoreClique/Main.lean
+927caff96a99b7e4d83aab192cd1b4805340ee06c9ee99e0c7d00e0e707c8c2b CoreClique/Pivot.lean
+53015286b4532a4902a56de01a25e969a47c6c8a07b9f91e43f74267b942b32c CoreClique/Reserve.lean
+d7dbbd50f377b79b20fef45a8c69f6f134ec6744c8c579eb3eecf770c94dce4e EarlyColors/Advance.lean
+5cac6d89885026b6f8918558909aef1d9090d4dccd4638a92dbc8640a54edf51 EarlyColors/Asymptotic.lean
+a378ca9a5a07c9a4146ceb8da9d0b992236c34db3d02cb7c9b43c52feba44284 EarlyColors/Bags.lean
+3a12b54f7d1da849f4d2803f5c9ba3397d0e27d18f9f52a2eb3be8ecaf294d67 EarlyColors/Bridge.lean
+4865fb3a5bd0949917955fc783fd1cbcf2a0501436ec77bf20cae8abc654f8b1 EarlyColors/Circle.lean
+7a0040318551c678a611441b96cbd8b26676c3963d0e0548390c3ca586b9eb94 EarlyColors/Close.lean
+e127cdeeb98344f837b3f3db21d63fa7f479d68798d44aff3dc244975a757625 EarlyColors/Dense.lean
+af3430fa6e7dccf6a3b5ab59679e58b84905d8407de0c76f6920cec21513d7d9 EarlyColors/Deterministic.lean
+9eb85b00a14d8f4968bb9466025008a0e7c55fdb14e8dc2bafb58a29a12455bd EarlyColors/Extension.lean
+b556e7e8e73aef07521f67ef191edf90e396e90cb8d7dba16dfb441e28e7b85e EarlyColors/Family.lean
+62f111bd7deafdeb9234587dd4a63dae574bb251cafb0260094939cae7cdcc92 EarlyColors/First.lean
+0e1d0e78967cab30e09e383770e7df4b7935b31f1c011ae18d404229e508bab3 EarlyColors/Fixed.lean
+d7c0870b69d1584c13f002a35f27d39f37906367685efc4c8e7c8b1f80a01482 EarlyColors/Frame.lean
+ef5a44489f522f04d10cbe819dc02fe4bc5e61e3080727824d8a525619f5991b EarlyColors/Gap.lean
+ae7c04867ada7397af5c4b0353f88f183b9af92ceb7925374d47e35c6cc711f5 EarlyColors/Guided.lean
+8d13e849b17133f1b92837c15f68bfd385f39872d097702dd37edd5e4cd42977 EarlyColors/High.lean
+d3c86fdc0265595156213bc6ecb05a01e8e9d06099f91422d7e07f1069ddc3a6 EarlyColors/Intervals.lean
+efa7383a65b5b97378fe59b45ec2e77a3ae30b6d71525cb8a8aed7cc6e8b8ffe EarlyColors/Join.lean
+a4ce437fb742315cb597a86139e59ac7107c82c82a1105063edd49f9551fac4e EarlyColors/Kempe.lean
+ed3a14c719188e36be52b70b249c070fae13b3f0f61c213d6a2da063df494c90 EarlyColors/Lower.lean
+b796f16540e95b6a0d18aaf9c5113ee4601779aa6d0a9f8d1e4d989603b00118 EarlyColors/Model.lean
+68ac79f85763b08b247bd8baef783221bad95db8aae8ba5b481e9c9fa62cb7d1 EarlyColors/Optimum.lean
+d969aaa92d27880ced55e355ca727282839021df52451d03f889ca7f3b2e9ca6 EarlyColors/Outer.lean
+8493930aea15cfb7b22a2bae2b14a3486e8b62965cbe61423fc1ca16d99a51b7 EarlyColors/Period.lean
+acd06792c472453dc4bc6ce35edd6a8c147ecc236448623216b201b4496e7144 EarlyColors/Phases.lean
+a23034dbb76d25dc4b33f6036d863153789ddde5cac9f11b23a77bcafc6a7877 EarlyColors/Ranks.lean
+c804d2ad49072658bbac1f1f1af934c6c79aac23298fd749572f0fd17a95ba19 EarlyColors/Regular.lean
+128369aeb9a480cfd41b1a29f9a2cbaf105830b4dce6ce1a61a850670ac0d141 EarlyColors/Settled.lean
+b9483dd8dc0f11cab83dd9ff754ac0bfbdb6abdff0920496099121d21494988e EarlyColors/Sharp.lean
+324707bdd11595d6241ede7c980aa078e2100c6eac960495b6657f761ed02ec8 EarlyColors/Squares.lean
+73a5e2caf1efaf508f2d71453a19dae68a1a52e02493a68e1beedb592cc7c212 EarlyColors/Strong.lean
+942c5b288940ae1882a8d90f5d6575d6a4747f7f316e49eff0823db6bcbb00b6 EarlyColors/Tables.lean
+de0ab06daf2eae655f028deb44f0de6a3c7bf2efc8ce7754752723c9eca2548a EarlyColors/Thin.lean
+0452fdaf970a4b8b026b61a3e4a52a2a65d2e8511bb0ee3f2a0a8138c426e251 EarlyColors/Three.lean
+1894daa6560c7b7baf635c3608836af5abd3d57c1609925e454edb76091fad5f EarlyColors/Threshold.lean
+2d70912ff3714aabe68295594f1f15b86de6f3f523b02b93a81cd0a7513192cb EarlyColors/Trap.lean
+633a5b73da12c2859acd004c5484eda406ce6f8ae1d9c22ae61c7fe8b71ebc84 EarlyColors/Triangle.lean
+4d1fdb8aec3724a52c5b2512ea654fc5f4af61bc0f80f364456cde8e71fc1c56 EarlyColors/Upper.lean
+fc7e73bd92e12a7f5bf0caddeb0bdf1502328e34b19f26a8c06149cbb475a72f Growth/Bound.lean
+4ce06e68d51634e80c88f8e9b34dffaec3abfd09d9891f9fee30adae7eb03b28 Growth/Counts.lean
+5bac3a9058ccd4d0667f38fb43854566d093a34cf660c62b14fc336016893a8d Growth/Edges.lean
+69aa237afa8a9a626ebee28a135bc2b8fc8117f2e0e8d8f7a4fa14574f094920 Growth/Exchange.lean
+f9d5268d2f1bcd04f6cf07b570ac8cbc2a2aa0bf2528dec505aa4eacac16686d Growth/Suffix.lean
+9f333ab6a33e8895f20aac96352ccf7d70eac7b293f81bd72205007bda1d3e3b Growth/Trace.lean
+af4804d4f846e6e0cf6a1ff187d670155af236294edfa4903f3b8ddce6205790 Refined/Capacity.lean
+d8f0299dd7ab1742d09715701dcb3c6ea86d6d98da8c1ca5ec26e30476b7c196 Refined/Estimate.lean
+7d8478256ca55da7fdcb5e91d88a0e187afd6d6622dcd1f1afca66753c5f1e7d Refined/Limit.lean
+718925a4bfb5ff1923d5176402fb02e141c46349dc3ac6582d05666a3b766a4b Refined/Pairs.lean
+5c445c975d2de6c7fda58f4c5032e458c7d163572e6d3cbec6563511cea90039 Refined/Partner.lean
+dd680f4d7a8babe6a065e5012d97bf64f20ab04dfa9cfbc1bdb5557b72f8c50e Refined/Rainbow.lean
+26fef8cdb4e184f07ca7b0965f66f1479042024e32239ca0438e1cf6317f6812 Refined/Reduce.lean
+f53c17a5df9277ae7b14c2062e1e27b384b5929e8c92af9bc0ef87939ae43cae Refined/Rigidity.lean
+4527d047249785709886a6c756f53e43026b32d0b567dd7aba9ebc020b4526ee Refined/Roots.lean
+a93c2ff0609caab5734fd0e5e3664e88473336960044548938295b2cbb184b13 Refined/Shared.lean
+9d652c4aae6dbf8f341a8480e45db74e0a0c4443d7d9b684d4287fa6ea041f61 Refined/Test.lean
+1a59f1e2d5eedc0c9c88419590834c481f3a7c7bb2fc8d28a5eecd2052bfc3dc SplitBound/Degrees.lean
+0010d2586fc0691a062e5d41d65566c167d6f7d1669b26e3895c26cb6715c572 SplitBound/Forcing.lean
+3e1c800b3555a99c56265470b06e76acb47523060c90be968f16a1c10156f6c3 SplitBound/Graph.lean
+bce10f49210caca599687dee0279ddff4ebc2e21463aebdbc27fa757efa608cd SplitBound/Index.lean
+5080f3d9ed8dfa94107709354baa6edd090c1fda87b4c9f66040c95fe5ece282 SplitBound/Loss.lean
+487f06d08593e515f2c9a4a50b2d3dac3897cea68cbc2446f9edb7c75453cca5 SplitBound/Palette.lean
+e28bfaea1af8c4b8c2675e32a35213109d2b71c4e53f28281948a5e51fcef286 SplitBound/Priority.lean
+2b573e3846cfbee4b0473d3f270de64e0b97d6e376d5432f225a17bab229cf36 SplitBound/Result.lean
+221dfc223264dd6fe85bf6b060f511451637236ebc05a29ba5f76cbc0ea9b1f5 SplitBound/Run.lean
+b5d6bcd2c2bb187fb595314ef35a3fe089a189c07ffcb25a381fce6555268142 SplitBound/Suffix.lean
+$ lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+$ lake build EarlyColors Growth Refined CoreClique SplitBound Completion
+✔ [3156/3547] Built EarlyColors.Model (2.7s)
+✔ [3158/3547] Built EarlyColors.Phases (5.0s)
+✔ [3160/3547] Built EarlyColors.Extension (6.0s)
+✔ [3162/3547] Built EarlyColors.Ranks (6.1s)
+✔ [3163/3547] Built EarlyColors.Frame (6.2s)
+✔ [3166/3547] Built EarlyColors.Kempe (6.5s)
+✔ [3168/3547] Built EarlyColors.Bags (4.9s)
+✔ [3170/3547] Built EarlyColors.Tables (4.0s)
+✔ [3172/3547] Built EarlyColors.Three (5.2s)
+✔ [3174/3547] Built EarlyColors.First (6.6s)
+✔ [3176/3547] Built EarlyColors.Intervals (6.0s)
+✔ [3178/3547] Built EarlyColors.Regular (6.0s)
+✔ [3180/3547] Built EarlyColors.Family (13s)
+✔ [3182/3547] Built EarlyColors.Guided (4.9s)
+✔ [3184/3547] Built EarlyColors.Upper (5.4s)
+✔ [3186/3547] Built EarlyColors.Fixed (4.9s)
+✔ [3188/3547] Built EarlyColors.Lower (5.5s)
+✔ [3190/3547] Built EarlyColors.Join (5.5s)
+✔ [3192/3547] Built Completion.Engine (5.1s)
+✔ [3193/3547] Built EarlyColors.Sharp (8.8s)
+✔ [3196/3547] Built EarlyColors.Asymptotic (5.1s)
+✔ [3198/3547] Built EarlyColors.High (5.9s)
+✔ [3200/3547] Built EarlyColors.Optimum (5.4s)
+✔ [3202/3547] Built Completion.Blocks (5.5s)
+✔ [3204/3547] Built EarlyColors.Circle (10s)
+✔ [3205/3547] Built EarlyColors.Trap (5.3s)
+✔ [3208/3547] Built EarlyColors.Threshold (6.7s)
+✔ [3210/3547] Built EarlyColors.Deterministic (5.8s)
+✔ [3212/3547] Built Completion.SyncEdge (4.9s)
+✔ [3214/3547] Built Completion.Switch (4.9s)
+✔ [3216/3547] Built EarlyColors.Gap (4.9s)
+✔ [3218/3547] Built EarlyColors.Thin (4.9s)
+✔ [3220/3547] Built EarlyColors.Dense (4.2s)
+✔ [3222/3547] Built Completion.March (6.8s)
+✔ [3224/3547] Built EarlyColors.Period (6.3s)
+✔ [3226/3547] Built EarlyColors.Outer (4.6s)
+✔ [3228/3547] Built Completion.Small (5.2s)
+✔ [3230/3547] Built EarlyColors.Settled (4.4s)
+✔ [3232/3547] Built EarlyColors.Close (10s)
+✔ [3234/3547] Built Completion.SmallStart (6.7s)
+✔ [3236/3547] Built EarlyColors.Advance (5.5s)
+✔ [3238/3547] Built EarlyColors.Strong (3.7s)
+✔ [3240/3547] Built Completion.AllPairs (5.2s)
+✔ [3242/3547] Built Growth.Trace (3.6s)
+✔ [3244/3547] Built Completion.Nine (4.0s)
+✔ [3246/3547] Built EarlyColors.Triangle (12s)
+✔ [3248/3547] Built Growth.Exchange (5.4s)
+✔ [3250/3547] Built EarlyColors.Squares (2.6s)
+✔ [3252/3547] Built Growth.Edges (3.1s)
+✔ [3254/3547] Built EarlyColors.Bridge (3.4s)
+✔ [3256/3547] Built Growth.Suffix (3.6s)
+✔ [3258/3547] Built EarlyColors (3.3s)
+✔ [3261/3547] Built Growth.Counts (4.6s)
+✔ [3263/3547] Built Growth.Bound (4.3s)
+✔ [3265/3547] Built Growth (3.6s)
+✔ [3268/3547] Built Refined.Roots (3.7s)
+✔ [3270/3547] Built Refined.Partner (3.4s)
+✔ [3272/3547] Built Refined.Test (2.4s)
+✔ [3274/3547] Built Refined.Shared (2.3s)
+✔ [3276/3547] Built Refined.Reduce (2.4s)
+✔ [3278/3547] Built Refined.Estimate (3.0s)
+✔ [3280/3547] Built Refined.Limit (3.5s)
+✔ [3282/3547] Built Completion.PrefixBudget (3.6s)
+✔ [3284/3547] Built Completion.PrefixRoute (2.9s)
+✔ [3286/3547] Built Refined.Pairs (3.2s)
+✔ [3288/3547] Built Completion.Greedy (3.9s)
+✔ [3290/3547] Built Completion.SyncFirst (4.1s)
+✔ [3292/3547] Built Refined.Capacity (4.5s)
+✔ [3294/3547] Built CoreClique.Pivot (4.8s)
+✔ [3296/3547] Built Completion.SyncSuffix (4.4s)
+✔ [3298/3547] Built CoreClique.Arms (4.0s)
+✔ [3300/3547] Built Refined.Rainbow (4.8s)
+✔ [3302/3547] Built Completion.GreedyTrace (5.7s)
+✔ [3304/3547] Built Completion.SyncRank (4.7s)
+✔ [3306/3547] Built CoreClique.Reserve (4.7s)
+✔ [3308/3547] Built Refined.Rigidity (4.5s)
+✔ [3310/3547] Built Completion.ExchangePair (4.6s)
+✔ [3312/3547] Built Refined (4.3s)
+✔ [3315/3547] Built CoreClique.Main (4.8s)
+✔ [3317/3547] Built SplitBound.Index (4.7s)
+✔ [3319/3547] Built Completion.PairPrivate (4.5s)
+✔ [3321/3547] Built CoreClique (4.2s)
+✔ [3324/3547] Built Completion.PairCover (4.5s)
+✔ [3326/3547] Built Completion.PairCost (3.9s)
+✔ [3328/3547] Built Completion.PairStartOrder (4.4s)
+✔ [3330/3547] Built Completion.DelayGraph (25s)
+✔ [3332/3547] Built Completion.DelayDegrees (4.8s)
+✔ [3334/3547] Built Completion.DelayColors (6.1s)
+✔ [3336/3547] Built Completion.DelayFront (5.5s)
+✔ [3338/3547] Built Completion.DelayHard (4.6s)
+✔ [3340/3547] Built Completion.DelayFree (5.5s)
+✔ [3342/3547] Built Completion.DelayResult (3.6s)
+✔ [3344/3547] Built SplitBound.Graph (68s)
+✔ [3346/3547] Built SplitBound.Degrees (11s)
+✔ [3348/3547] Built SplitBound.Palette (26s)
+✔ [3350/3547] Built SplitBound.Priority (13s)
+✔ [3352/3547] Built SplitBound.Forcing (14s)
+✔ [3354/3547] Built SplitBound.Suffix (16s)
+✔ [3356/3547] Built SplitBound.Run (3.4s)
+✔ [3358/3547] Built SplitBound.Result (3.6s)
+✔ [3360/3547] Built SplitBound.Loss (2.6s)
+✔ [3362/3547] Built SplitBound (2.2s)
+✔ [3365/3547] Built Completion.Rainbow (4.8s)
+✔ [3367/3547] Built Completion.Residual (4.9s)
+✔ [3369/3547] Built Completion.PairGraph (55s)
+✔ [3371/3547] Built Completion.PairDegrees (14s)
+✔ [3373/3547] Built Completion.PairColors (20s)
+✔ [3375/3547] Built Completion.Paint (23s)
+✔ [3377/3547] Built Completion.Guard (10s)
+✔ [3379/3547] Built Completion.PairStart (14s)
+✔ [3381/3547] Built Completion.Late (4.9s)
+✔ [3383/3547] Built Completion.Price (2.8s)
+✔ [3385/3547] Built Completion.PairResult (2.7s)
+✔ [3387/3547] Built Completion.Bounds (3.6s)
+✔ [3389/3547] Built Completion.FIndex (3.0s)
+✔ [3391/3547] Built Completion.Limits (4.7s)
+✔ [3393/3547] Built Completion.Consequences (4.8s)
+✔ [3395/3547] Built Completion.FParameters (7.3s)
+✔ [3397/3547] Built Completion.Statement (4.4s)
+✔ [3399/3547] Built Completion.Start (4.1s)
+✔ [3401/3547] Built Completion.FBarrier (6.2s)
+✔ [3403/3547] Built Completion.FPairGraph (75s)
+✔ [3405/3547] Built Completion.FPairDegrees (15s)
+✔ [3407/3547] Built Completion.FPairColors (29s)
+✔ [3409/3547] Built Completion.FPaint (28s)
+✔ [3411/3547] Built Completion.FGuard (11s)
+✔ [3413/3547] Built Completion.FPairStart (14s)
+✔ [3415/3547] Built Completion.FLate (4.2s)
+✔ [3417/3547] Built Completion.FPrice (2.9s)
+✔ [3419/3547] Built Completion.FPairResult (2.7s)
+✔ [3421/3547] Built Completion.FOptimal (3.8s)
+✔ [3423/3547] Built Completion.FShape (6.3s)
+✔ [3425/3547] Built Completion.FMin (2.8s)
+✔ [3427/3547] Built Completion.FLimits (3.3s)
+✔ [3429/3547] Built Completion.PairLimit (3.5s)
+✔ [3431/3547] Built Completion.Within (2.8s)
+✔ [3433/3547] Built Completion.Spread (2.0s)
+✔ [3435/3547] Built Completion.Concentration (3.2s)
+✔ [3437/3547] Built Completion.SpreadLimit (2.0s)
+✔ [3439/3547] Built Completion.TripleDirection (3.4s)
+✔ [3441/3547] Built Completion.Selection (2.0s)
+✔ [3443/3547] Built Completion.TripleCount (2.9s)
+✔ [3445/3547] Built Completion.TripleFamily (2.8s)
+✔ [3447/3547] Built Completion.TripleExtract (3.0s)
+✔ [3449/3547] Built Completion.TripleLimit (2.9s)
+✔ [3451/3547] Built Completion.TripleSwap (3.4s)
+✔ [3453/3547] Built Completion.TurnLimit (5.1s)
+✔ [3455/3547] Built Completion.TripleEdges (3.1s)
+✔ [3457/3547] Built Completion.TripleGaps (2.9s)
+✔ [3459/3547] Built Completion.TripleDeficit (3.1s)
+✔ [3461/3547] Built Completion.TripleSum (2.9s)
+✔ [3463/3547] Built Completion.TripleTotal (3.0s)
+✔ [3465/3547] Built Completion.TripleLimits (2.9s)
+✔ [3467/3547] Built Completion.TripleResult (2.9s)
+✔ [3469/3547] Built Completion.ClipColor (4.4s)
+✔ [3471/3547] Built Completion.ClipPaint (3.1s)
+✔ [3473/3547] Built Completion.ClipThin (2.7s)
+✔ [3475/3547] Built Completion.ClipResult (2.7s)
+✔ [3477/3547] Built Completion.ClipLimit (2.8s)
+✔ [3479/3547] Built Completion.HighLink (2.7s)
+✔ [3481/3547] Built Completion.HighTable (3.2s)
+✔ [3483/3547] Built Completion.HighSide (2.7s)
+✔ [3485/3547] Built Completion.HighCount (2.8s)
+✔ [3487/3547] Built Completion.HighClique (2.9s)
+✔ [3489/3547] Built Completion.HighDegree (3.0s)
+✔ [3491/3547] Built Completion.HighLimits (2.8s)
+✔ [3493/3547] Built Completion.HighResult (2.7s)
+✔ [3495/3547] Built Completion.JoinEscape (2.7s)
+✔ [3497/3547] Built Completion.JoinRotate (2.7s)
+✔ [3499/3547] Built Completion.JoinCover (2.8s)
+✔ [3501/3547] Built Completion.JoinCross (2.7s)
+✔ [3503/3547] Built Completion.JoinBudget (2.8s)
+✔ [3505/3547] Built Completion.JoinMove (3.0s)
+✔ [3507/3547] Built Completion.JoinFinite (2.8s)
+✔ [3509/3547] Built Completion.JoinPattern (2.8s)
+✔ [3511/3547] Built Completion.JoinTotal (2.7s)
+✔ [3513/3547] Built Completion.JoinLimits (2.8s)
+✔ [3515/3547] Built Completion.JoinResult (3.1s)
+✔ [3517/3547] Built Completion.CoreSwitch (2.7s)
+✔ [3519/3547] Built Completion.CoreLate (2.8s)
+✔ [3521/3547] Built Completion.CoreStage (2.6s)
+✔ [3523/3547] Built Completion.CoreReserve (2.7s)
+✔ [3525/3547] Built Completion.CorePick (2.6s)
+✔ [3527/3547] Built Completion.CoreBuild (3.3s)
+✔ [3529/3547] Built Completion.CoreSides (2.7s)
+✔ [3531/3547] Built Completion.CoreLimits (2.8s)
+✔ [3533/3547] Built Completion.CoreResult (2.9s)
+✔ [3535/3547] Built Completion.Boundary (2.8s)
+✔ [3537/3547] Built Completion.MinimumCliques (2.7s)
+✔ [3539/3547] Built Completion.OrderRule (2.6s)
+✔ [3541/3547] Built Completion.CountRule (2.8s)
+✔ [3543/3547] Built Completion.ExactWitness (2.7s)
+✔ [3545/3547] Built Completion (2.6s)
+Build completed successfully (3547 jobs).
+$ lake env lean CompletionStatements.lean
+def EarlyColors.Graph.MaxDrop : {V : Type} → [inst : DecidableEq V] → Graph V → Graph V → [Fintype V] → ℕ → Prop :=
+fun {V} [DecidableEq V] G H [Fintype V] k =>
+  (∃ a y, a ≠ y ∧ a ∉ G.N y ∧ ∀ (u v : V), v ∈ H.N u ↔ v ∈ G.N u ∨ u = a ∧ v = y ∨ u = y ∧ v = a) ∧
+    (∀ (s : Finset V), s.Nonempty → s ≠ Finset.univ → ∃ u ∈ s, ∃ v ∈ G.N u, v ∉ s) ∧
+      (∀ (c : ℕ) (f : V → Fin c), G.Proper f → k ≤ c) ∧
+        (∃ f, G.Proper f) ∧
+          (∀ (f : V → Fin k), G.Proper f ↔ H.Proper f) ∧
+            (∀ (d : Bool) (ρ : V → ℕ) (f : V → Fin k), G.Proper f → ∀ (m : ℕ), G.Trace d ρ f ∅ m → m + 2 = k) ∧
+              ∀ (d : Bool) (ρ : V → ℕ), Function.Injective ρ → ∃ f, H.Proper f ∧ H.Trace d ρ f ∅ 0
+inductive EarlyColors.Graph.Trace : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → Graph V → [Fintype V] → Bool → (V → ℕ) → (V → Fin k) → Finset V → ℕ → Prop
+number of parameters: 8
+constructors:
+EarlyColors.Graph.Trace.done : ∀ {V : Type} [inst : DecidableEq V] {k : ℕ} {G : Graph V} [inst_1 : Fintype V] {d : Bool}
+  {ρ : V → ℕ} {f : V → Fin k}, G.Trace d ρ f Finset.univ 0
+EarlyColors.Graph.Trace.step : ∀ {V : Type} [inst : DecidableEq V] {k : ℕ} {G : Graph V} [inst_1 : Fintype V] {d : Bool}
+  {ρ : V → ℕ} {f : V → Fin k} {s : Finset V} {v : V} {m : ℕ},
+  G.Win d ρ f s v → G.Trace d ρ f (insert v s) m → G.Trace d ρ f s (G.price f s v + m)
+def EarlyColors.Paper.priceMin : {W : Type} → [inst : DecidableEq W] → [Fintype W] → Graph W → ℕ → Bool → (W → ℕ) → ℕ :=
+fun {W} [DecidableEq W] [Fintype W] G k d ρ => Paper.least (Paper.feasible G k d ρ)
+EarlyColors.Paper.prices {W : Type} [DecidableEq W] [Fintype W] {k : ℕ} {G H : Graph W} (pair : G.MaxDrop H k)
+  (d : Bool) (ρ : W → ℕ) (inj : Function.Injective ρ) :
+  Paper.feasible G k d ρ (k - 2) ∧
+    Paper.priceMin G k d ρ = k - 2 ∧ Paper.feasible H k d ρ 0 ∧ Paper.priceMin H k d ρ = 0
+EarlyColors.Paper.minimum_three_all : Paper.m 3 = 9 ∧ Paper.M₀ 3 = 9 ∧ Paper.M 3 = 9
+EarlyColors.Paper.sandwich_of_drop {k : ℕ} (h : 3 ≤ k) (att : Graph.DropAt k (Paper.M k)) :
+  Paper.m k ≤ Paper.M₀ k ∧ Paper.M₀ k ≤ Paper.M k
+EarlyColors.Paper.compact_both (p : Compact.Params) (d : Bool) (ρ : Compact.V p → ℕ) (f : Compact.V p → Fin (p.m + 1))
+  (h : (Compact.V.g p).Proper f) (n : ℕ) (tr : (Compact.V.g p).Trace d ρ f ∅ n) : n + 2 = p.m + 1
+EarlyColors.Compact.V.all_pairs (k : ℕ) (hk : 6 ≤ k) : Graph.DropAt k (2 * k + Compact.rootUp (4 * (k - 1)))
+EarlyColors.SplitBound.V.costBoth {p : SplitBound.Par} {f : SplitBound.V p → Fin (p.m + 1)} {b : Bool}
+  {ρ : SplitBound.V p → ℕ} (hf : (SplitBound.V.g p).Proper f) {m : ℕ} (r : (SplitBound.V.g p).Trace b ρ f ∅ m) :
+  m + 2 = p.m + 1
+EarlyColors.SplitBound.V.exactR (p : SplitBound.Par) :
+  (∃ Q,
+      SplitBound.V.x ∈ Q ∧
+        SplitBound.V.y ∈ Q ∧ Graph.Growth.Rigid.Rainbow (SplitBound.V.g p) (p.m + 1) Q ∧ Q.card = p.m + 1 - p.h + 7) ∧
+    ∀ (u v : SplitBound.V p) (Q : Finset (SplitBound.V p)),
+      (SplitBound.V.g p).First u →
+        v ∈ (SplitBound.V.g p).N u →
+          (∀ w ∈ (SplitBound.V.g p).N u, (SplitBound.V.g p).deg w ≤ (SplitBound.V.g p).deg v) →
+            u ∈ Q → v ∈ Q → Graph.Growth.Rigid.Rainbow (SplitBound.V.g p) (p.m + 1) Q → Q.card ≤ p.m + 1 - p.h + 7
+EarlyColors.Paired.large_pair (k : ℕ) (large : 432 ≤ k) : ∃ n, Graph.DropAt k n ∧ n ≤ 2 * k + (3 * k).sqrt + 16
+EarlyColors.Paper.main_bounds (k : ℕ) (hk : 432 ≤ k) :
+  √↑k - 33 * √√↑k ≤ ↑(Paper.m k) - 2 * ↑k ∧
+    ↑(Paper.m k) - 2 * ↑k ≤ √3 * √↑k + 15 ∧ ↑(Paper.m k) ≤ ↑(Paper.M k) ∧ ↑(Paper.M k) - 2 * ↑k ≤ √3 * √↑k + 16
+EarlyColors.Paper.sandwich {k : ℕ} (h : 6 ≤ k) : Paper.m k ≤ Paper.M₀ k ∧ Paper.M₀ k ≤ Paper.M k
+EarlyColors.Paper.theta (g : ℕ → ℕ) (h : ∀ (k : ℕ), 432 ≤ k → Paper.m k ≤ g k ∧ g k ≤ Paper.M k) :
+  ∀ᶠ (k : ℕ) in Filter.atTop, √↑k / 2 ≤ ↑(g k) - 2 * ↑k ∧ ↑(g k) - 2 * ↑k ≤ 3 * √↑k
+EarlyColors.Paper.limits_m :
+  1 ≤ Filter.liminf (Paper.normExcess Paper.m) Filter.atTop ∧
+    Filter.liminf (Paper.normExcess Paper.m) Filter.atTop ≤ Filter.limsup (Paper.normExcess Paper.m) Filter.atTop ∧
+      Filter.limsup (Paper.normExcess Paper.m) Filter.atTop ≤ √3
+EarlyColors.Paper.limits_M :
+  1 ≤ Filter.liminf (Paper.normExcess Paper.M) Filter.atTop ∧
+    Filter.liminf (Paper.normExcess Paper.M) Filter.atTop ≤ Filter.limsup (Paper.normExcess Paper.M) Filter.atTop ∧
+      Filter.limsup (Paper.normExcess Paper.M) Filter.atTop ≤ √3
+EarlyColors.Paper.limits_original :
+  1 ≤ Filter.liminf (Paper.normExcess Paper.M₀) Filter.atTop ∧
+    Filter.liminf (Paper.normExcess Paper.M₀) Filter.atTop ≤ Filter.limsup (Paper.normExcess Paper.M₀) Filter.atTop ∧
+      Filter.limsup (Paper.normExcess Paper.M₀) Filter.atTop ≤ √3
+EarlyColors.Paper.limit_full : Filter.Tendsto (Paper.normExcess Paper.mR) Filter.atTop (nhds 2)
+EarlyColors.Paper.gap (k : ℕ) (h : 432 ≤ k) : (2 - √3) * √↑k - 21 ≤ ↑(Paper.mR k) - ↑(Paper.m k)
+EarlyColors.Paper.deficit {k a : ℕ} (hk : 432 ≤ k) (H : Paper.Deficit k a) : √(↑k + 1) - √(3 * ↑k) / 2 - 11 ≤ ↑a
+EarlyColors.Paper.deficit_limit (a : ℕ → ℕ) (D : ∀ᶠ (k : ℕ) in Filter.atTop, Paper.Deficit k (a k)) (x : ℝ) :
+  x < 1 - √3 / 2 → ∀ᶠ (k : ℕ) in Filter.atTop, x ≤ ↑(a k) / √↑k
+EarlyColors.Paper.with_clique {V : Type} [DecidableEq V] [Fintype V] {G : Graph V} {k s : ℕ} {f : V → Fin k}
+  (H : G.Hard f) (size : Fintype.card V = 2 * k + s) (big : 10 * s + 18 ≤ k) :
+  ∃ U,
+    G.Clique U ∧
+      k ≤ U.card + 3 * s + 6 ∧
+        ∀ (d : Bool) (ρ : V → ℕ) (g : V → Fin k), G.Proper g → ∀ (n : ℕ), G.Trace d ρ g U n → n ≤ 3 * s + 6
+EarlyColors.Paper.prescribe {V : Type} [DecidableEq V] {k : ℕ} {G : Graph V} {f : V → Fin k} (good : G.Proper f)
+  (c : V → Fin k) (U : Finset V) (cl : G.Clique U) (pc : G.Partial U c) : ∃ g, G.Proper g ∧ ∀ u ∈ U, g u = c u
+EarlyColors.Paper.precolour {V : Type} [DecidableEq V] {k : ℕ} {G : Graph V} {f : V → Fin k} [Fintype V] {s : ℕ}
+  (H : G.Hard f) (size : Fintype.card V = 2 * k + s) (big : 10 * s + 18 ≤ k) :
+  ∃ U,
+    G.Clique U ∧
+      k ≤ U.card + 3 * s + 6 ∧
+        ∀ (c : V → Fin k),
+          G.Partial U c →
+            ∃ g, G.Proper g ∧ (∀ v ∈ U, g v = c v) ∧ ∀ (d : Bool) (ρ : V → ℕ), ∃ t, G.Trace d ρ g U t ∧ t ≤ 3 * s + 6
+EarlyColors.Paper.extremal_iff {V : Type} [DecidableEq V] {k : ℕ} {G : Graph V} {f : V → Fin k} [Fintype V]
+  (conn : G.Connected) (two : 2 ≤ Fintype.card V) (good : G.Proper f) :
+  (∀ (ρ : V → ℕ), Function.Injective ρ → Paper.priceMin G k false ρ = k - 2) ↔
+    ∀ (g : V → Fin k), G.Proper g → ∀ (t : ℕ), G.Run g ∅ t → t + 2 = k
+EarlyColors.Graph.Growth.Rigid.near_rainbow {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {e : ℕ} {x y : V} {a : ℕ} {R : Finset V} (H : G.Hard f) (first : G.First x) (xy : y ∈ G.N x)
+  (best : ∀ v ∈ G.N x, G.deg v ≤ G.deg y) (rain : Graph.Growth.Rigid.Rainbow G k R) (rx : x ∈ R) (ry : y ∈ R)
+  (sz : Fintype.card V = 2 * k + e) (defect : R.card + a = k) : 4 * (k - a) + 4 ≤ (e + 2 * a + 6) * (e + 2 * a + 6)
+EarlyColors.Compact.refined_lower {k e : ℕ} (hk : 3 ≤ k) (att : Compact.Attained k (2 * k + e)) (L : ℕ) :
+  k ≤ (e + 1) * (e + 8 + 10 * (L + 1) + (e + 2) / (L + 1)) + 5
+EarlyColors.Compact.strong_lower {k n : ℕ} (hk : 3 ≤ k) (att : Compact.Attained k n) : 2 * k + 3 ≤ n
+EarlyColors.Paper.rigid_finite {k : ℕ} (hk : 3 ≤ k) :
+  2 * k ≤ Paper.mR k ∧ 4 * k + 4 ≤ (Paper.mR k - 2 * k + 6) ^ 2 ∧ Paper.mR k ≤ 2 * k + Compact.rootUp (4 * (k - 1))
+EarlyColors.Paper.large (k : ℕ) (hk : 432 ≤ k) :
+  Paper.m k ≤ 2 * k + (3 * k).sqrt + 15 ∧ Paper.M k ≤ 2 * k + (3 * k).sqrt + 16
+EarlyColors.Paper.one_edge (k : ℕ) (hk : 6 ≤ k) :
+  Graph.DropAt k (Paper.M k) ∧ Paper.m k ≤ Paper.M k ∧ Paper.M k ≤ 2 * k + Compact.rootUp (4 * (k - 1))
+def EarlyColors.Flex.InClass : {V : Type} → [inst : DecidableEq V] → [Fintype V] → Graph V → ℕ → Prop :=
+fun {V} [DecidableEq V] [Fintype V] G k =>
+  (∃ q, Nonempty (Flex.Shape G k q)) ∧ (∀ (c : ℕ) (f : V → Fin c), G.Proper f → k ≤ c) ∧ ∃ f, G.Hard f
+def EarlyColors.Flex.restricted : Option Bool → ℕ → ℕ → Prop :=
+fun kind k n =>
+  ∃ W x x_1 G, Fintype.card W = n ∧ Flex.InClass G k ∧ ∀ (both : Bool), kind = some both → ∃ H, Flex.Drops G H k both
+EarlyColors.Flex.universal (k : ℕ) (hk : 338 ≤ k) :
+  ∃ h,
+    Flex.fits k h ∧
+      (∀ (j : ℕ), Flex.fits k j → h ≤ j) ∧ Graph.DropAt k (2 * k + (4 * h + 15)) ∧ 4 * h + 15 ≤ (8 * k / 3).sqrt + 21
+EarlyColors.Flex.barrier {V : Type} [DecidableEq V] [Fintype V] {k q s : ℕ} {G : Graph V} {f : V → Fin k}
+  (hard : G.Hard f) (size : Fintype.card V = 2 * k + s) (P : Flex.Shape G k q) :
+  8 * (k - 1) ≤ 3 * (s + 2) ^ 2 ∧ (q = 1 → 4 * (k - 1) ≤ (s + 2) ^ 2) ∧ (3 ≤ q → 3 * (k - 1) ≤ (s + 2) ^ 2)
+EarlyColors.Flex.joint (k : ℕ) (hk : 338 ≤ k) :
+  Paper.m k ≤ Paper.M₀ k ∧ Paper.M₀ k ≤ Paper.M k ∧ Paper.M k ≤ 2 * k + (8 * k / 3).sqrt + 21
+EarlyColors.Flex.sandwichStar (k : ℕ) (hk : 338 ≤ k) :
+  Flex.restricted none k (Flex.ms k) ∧
+    Flex.ms k ≤ Flex.ms₀ k ∧
+      Flex.ms₀ k ≤ Flex.ms₂ k ∧ Paper.M k ≤ Flex.ms₂ k ∧ Flex.ms₂ k ≤ 2 * k + (8 * k / 3).sqrt + 21
+EarlyColors.Flex.starLower (k : ℕ) (hk : 338 ≤ k) :
+  Paper.m k ≤ Flex.ms k ∧ 2 * k ≤ Flex.ms k ∧ 8 * (k - 1) ≤ 3 * (Flex.ms k - 2 * k + 2) ^ 2
+EarlyColors.Flex.gap23 (k : ℕ) (hk : 338 ≤ k) : Flex.ms₂ k ≤ Flex.ms k + 23
+EarlyColors.Flex.gaps (k : ℕ) (h : 432 ≤ k) :
+  ↑(Paper.M₀ k) - ↑(Paper.m k) ≤ (Flex.coeff - 1) * √↑k + 33 * √√↑k + 21 ∧
+    (2 - Flex.coeff) * √↑k - 27 ≤ ↑(Paper.mR k) - ↑(Paper.m k)
+EarlyColors.Flex.threeStar :
+  Filter.Tendsto (Paper.normExcess Flex.ms) Filter.atTop (nhds Flex.coeff) ∧
+    Filter.Tendsto (Paper.normExcess Flex.ms₀) Filter.atTop (nhds Flex.coeff) ∧
+      Filter.Tendsto (Paper.normExcess Flex.ms₂) Filter.atTop (nhds Flex.coeff)
+EarlyColors.Flex.conditional (h : ∀ᶠ (k : ℕ) in Filter.atTop, Flex.restricted none k (Paper.m k)) :
+  (∀ᶠ (k : ℕ) in Filter.atTop, Paper.M₀ k ≤ Paper.m k + 23) ∧
+    ∀ (g : ℕ → ℕ),
+      (∀ᶠ (k : ℕ) in Filter.atTop, Paper.m k ≤ g k ∧ g k ≤ Paper.M k) →
+        Filter.Tendsto (Paper.normExcess g) Filter.atTop (nhds Flex.coeff)
+EarlyColors.Flex.limits_m :
+  1 ≤ Filter.liminf (Paper.normExcess Paper.m) Filter.atTop ∧
+    Filter.liminf (Paper.normExcess Paper.m) Filter.atTop ≤ Filter.limsup (Paper.normExcess Paper.m) Filter.atTop ∧
+      Filter.limsup (Paper.normExcess Paper.m) Filter.atTop ≤ Flex.coeff
+EarlyColors.Flex.limits_M :
+  1 ≤ Filter.liminf (Paper.normExcess Paper.M) Filter.atTop ∧
+    Filter.liminf (Paper.normExcess Paper.M) Filter.atTop ≤ Filter.limsup (Paper.normExcess Paper.M) Filter.atTop ∧
+      Filter.limsup (Paper.normExcess Paper.M) Filter.atTop ≤ Flex.coeff
+EarlyColors.Flex.limits_original :
+  1 ≤ Filter.liminf (Paper.normExcess Paper.M₀) Filter.atTop ∧
+    Filter.liminf (Paper.normExcess Paper.M₀) Filter.atTop ≤ Filter.limsup (Paper.normExcess Paper.M₀) Filter.atTop ∧
+      Filter.limsup (Paper.normExcess Paper.M₀) Filter.atTop ≤ Flex.coeff
+EarlyColors.Graph.Growth.investigate {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {e : ℕ} {x y : V} (h : G.Hard f) (size : Fintype.card V = 2 * k + e) (first : G.First x) (edge : y ∈ G.N x)
+  (best : ∀ z ∈ G.N x, G.deg z ≤ G.deg y) : ∃ g S d a, e = d + a ∧ 1 ≤ d ∧ Graph.Growth.Study G g x y S d a
+EarlyColors.Graph.Growth.Book.pairCover {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {i t : Fin k} [Fintype V] {e : ℕ} {S : Fin k → Finset V} (B : Graph.Growth.Book G f s S e)
+  (A : Graph.Growth.Greedy G f s S) (ht : t ∉ Finset.image f s) (sm : (Graph.Growth.cls f t).card ≤ 2)
+  (hi : i ∈ Finset.image f (S t)) : ∃ U, U.card + 2 ≤ Graph.Growth.edges G f t i ∧ Graph.Growth.Selects G f s S e i t U
+EarlyColors.Graph.Growth.Book.weightedBound {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  {s : Finset V} {t : Fin k} [Fintype V] {e : ℕ} {S : Fin k → Finset V} (B : Graph.Growth.Book G f s S e)
+  (A : Graph.Growth.Greedy G f s S) (roots : Graph.Growth.Roots G f s S) (ht : t ∉ Finset.image f s)
+  (sm : (Graph.Growth.cls f t).card ≤ 2) (L : ℕ) {c d : ℕ} (cost : ∑ i, Graph.Growth.edges G f t i + 2 ≤ 2 * k + c)
+  (top : ∀ (x : V), G.deg x ≤ k + d) : k ≤ e + 5 + Graph.Growth.cutoff e L + c + (d + 1) * (c + (e + 2) / (L + 1))
+EarlyColors.Graph.Growth.Study.lowpair_bound {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  {t : Fin k} [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (h : Graph.Growth.PairAt f x y t) (inside : Graph.Growth.cls f t ⊆ G.N x) (L : ℕ) :
+  k ≤ d + a + 5 + Graph.Growth.cutoff (d + a) L + 2 * (a + 1) + (d + 1) * (2 * (a + 1) + (d + a + 2) / (L + 1))
+EarlyColors.Graph.Growth.Study.mixed_bound {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {t : Fin k}
+  [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (h : Graph.Growth.PairAt f x y t) (one : (Graph.Growth.cls f t ∩ G.N x).Nonempty) (L : ℕ) {c : ℕ}
+  (sum : ∀ z ∈ G.N x, G.deg z + d + 2 ≤ k + c) :
+  k ≤ d + a + 5 + Graph.Growth.cutoff (d + a) L + c + (d + 1) * (c + (d + a + 2) / (L + 1))
+EarlyColors.Graph.Growth.Study.lowpair_finite {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  {t : Fin k} [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (h : Graph.Growth.PairAt f x y t) (inside : Graph.Growth.cls f t ⊆ G.N x) :
+  k ≤ 2 * (a + 1) * (d + 1) + Graph.Growth.remainder (d + a) ∧ 2 * k ≤ (d + a) ^ 2 + 2 * Graph.Growth.remainder (d + a)
+EarlyColors.Graph.Growth.pair_liminf {K N : ℕ → ℕ} (inf : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (h : ∀ᶠ (j : ℕ) in Filter.atTop, 1 ≤ N j ∧ 2 * K j ≤ N j ^ 2 + 2 * Graph.Growth.remainder (N j)) (c : ℝ)
+  (hc : c < √2) : ∀ᶠ (j : ℕ) in Filter.atTop, c ≤ ↑(N j) / √↑(K j)
+EarlyColors.Graph.Growth.prefix_estimate {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  [Fintype V] {e b : ℕ} (H : G.Hard f) (size : Fintype.card V = 2 * k + e) (r : Graph.Growth.Route G f s)
+  (two : (Finset.image f s).card = 2) (hb : 1 ≤ b) : k + (e + 1) * s.card ≤ (e + 1) * (e + 8 + 10 * b + (e + 2) / b) + 5
+structure EarlyColors.Graph.Sync.Hit {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] (G H : Graph V) (d : Bool)
+  (ρ : V → ℕ) (f : V → Fin k) (s : Finset V) (a y : V) : Prop
+number of parameters: 12
+fields:
+  EarlyColors.Graph.Sync.Hit.past : Graph.Sync.Common G H d ρ f s
+  EarlyColors.Graph.Sync.Hit.first : a ∈ s
+  EarlyColors.Graph.Sync.Hit.win : H.Win d ρ f s y
+  EarlyColors.Graph.Sync.Hit.rest : H.Trace d ρ f (insert y s) 0
+  EarlyColors.Graph.Sync.Hit.zero : H.price f s y = 0
+  EarlyColors.Graph.Sync.Hit.missing : f a ∉ G.seen f s y
+  EarlyColors.Graph.Sync.Hit.add : H.seen f s y = insert (f a) (G.seen f s y)
+constructor:
+  EarlyColors.Graph.Sync.Hit.mk {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] {G H : Graph V} {d : Bool} {ρ : V → ℕ}
+    {f : V → Fin k} {s : Finset V} {a y : V} (past : Graph.Sync.Common G H d ρ f s) (first : a ∈ s)
+    (win : H.Win d ρ f s y) (rest : H.Trace d ρ f (insert y s) 0) (zero : H.price f s y = 0)
+    (missing : f a ∉ G.seen f s y) (add : H.seen f s y = insert (f a) (G.seen f s y)) : Graph.Sync.Hit G H d ρ f s a y
+EarlyColors.Graph.Sync.first_hit {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k} {a y : V}
+  {ρ : V → ℕ} {d : Bool} [Fintype V] (E : Graph.Sync.Added G H a y) (last : Graph.Sync.Last ρ a y)
+  (M : Graph.Sync.Maximal G d f) (hk : 3 ≤ k) (r : H.Trace d ρ f ∅ 0) :
+  ∃ s, Graph.Sync.Hit G H d ρ f s a y ∨ Graph.Sync.Hit G H d ρ f s y a
+EarlyColors.Graph.Sync.Hit.alternatives {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k}
+  {s : Finset V} {a y : V} {ρ : V → ℕ} {d : Bool} [Fintype V] (p : Graph.Sync.Hit G H d ρ f s a y)
+  (M : Graph.Sync.Maximal G d f) (hf : H.Proper f) :
+  (Finset.image f s).card ≤ 2 ∧
+    (G.seen f s y = ∅ ∧ f y ≠ f a ∧ ((Finset.image f s).card = 1 ∧ f y ∉ Finset.image f s ∨ f y ∈ Finset.image f s) ∨
+      G.sat f s y = 1 ∧ (Finset.image f s).card = 2 ∧ f y ∉ Finset.image f s)
+EarlyColors.Graph.Sync.Hit.second_or_third {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k}
+  {s : Finset V} {a y : V} {ρ : V → ℕ} {d : Bool} [Fintype V] (p : Graph.Sync.Hit G H d ρ f s a y)
+  (M : Graph.Sync.Maximal G d f)
+  (third : ∀ (t : Finset V), Graph.Sync.Common G H d ρ f t → 3 ≤ t.card → 3 ≤ (Finset.image f t).card) :
+  s.card + 1 = 2 ∨ s.card + 1 = 3
+EarlyColors.Graph.Sync.Hit.prefix_length {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k}
+  {s : Finset V} {a y : V} {ρ : V → ℕ} [Fintype V] {e b : ℕ} (p : Graph.Sync.Hit G H false ρ f s a y)
+  (M : Graph.Sync.Maximal G false f) (h : G.Hard f) (size : Fintype.card V = 2 * k + e) (hb : 1 ≤ b) (hs : 2 ≤ s.card) :
+  k + (e + 1) * s.card ≤ (e + 1) * (e + 8 + 10 * b + (e + 2) / b) + 5
+EarlyColors.Graph.Sync.synchronized {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {a y : V} {ρ : V → ℕ} {d : Bool} {l : List V} (E : Graph.Sync.Added G H a y) (p : Graph.Sync.Plan G d ρ f a s l)
+  (hy : y ∈ s) (ha : a ∉ s) (old : f a ∈ Finset.image f s) : Graph.Sync.Free H d ρ f (insert a s) l
+EarlyColors.Graph.Sync.sufficient {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {a y : V} {ρ : V → ℕ} {d : Bool} [Fintype V] {l : List V} (E : Graph.Sync.Added G H a y)
+  (p : Graph.Sync.Plan G d ρ f a s l) (hy : y ∈ s) (ha : a ∉ s) (old : f a ∈ Finset.image f s)
+  (b : Graph.Sync.Before H d ρ f (insert a s)) : H.Trace d ρ f ∅ 0
+structure EarlyColors.Graph.Growth.Study {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] (G : Graph V) (f : V → Fin k)
+  (x y : V) (S : Fin k → Finset V) (d a : ℕ) : Prop
+number of parameters: 11
+fields:
+  EarlyColors.Graph.Growth.Study.book : Graph.Growth.Book G f {y, x} S (d + a)
+  EarlyColors.Graph.Growth.Study.greedy : Graph.Growth.Greedy G f {y, x} S
+  EarlyColors.Graph.Growth.Study.roots : Graph.Growth.Roots G f {y, x} S
+  EarlyColors.Graph.Growth.Study.dx : G.deg x = k + d
+  EarlyColors.Graph.Growth.Study.max : ∀ (z : V), G.deg z ≤ k + d
+  EarlyColors.Graph.Growth.Study.xy : y ∈ G.N x
+  EarlyColors.Graph.Growth.Study.apart : Disjoint (G.N x) (G.N y)
+  EarlyColors.Graph.Growth.Study.low : ∀ z ∈ G.N x, G.deg z ≤ k + a
+constructor:
+  EarlyColors.Graph.Growth.Study.mk {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] {G : Graph V} {f : V → Fin k}
+    {x y : V} {S : Fin k → Finset V} {d a : ℕ} (book : Graph.Growth.Book G f {y, x} S (d + a))
+    (greedy : Graph.Growth.Greedy G f {y, x} S) (roots : Graph.Growth.Roots G f {y, x} S) (dx : G.deg x = k + d)
+    (max : ∀ (z : V), G.deg z ≤ k + d) (xy : y ∈ G.N x) (apart : Disjoint (G.N x) (G.N y))
+    (low : ∀ z ∈ G.N x, G.deg z ≤ k + a) : Graph.Growth.Study G f x y S d a
+structure EarlyColors.Graph.Growth.Data (k n b a : ℕ) : Prop
+number of parameters: 4
+fields:
+  EarlyColors.Graph.Growth.Data.pos : 1 ≤ n
+  EarlyColors.Graph.Growth.Data.count : b ≤ n + 2
+  EarlyColors.Graph.Growth.Data.gap : n ^ 2 + 2 * Graph.Growth.remainder n < 2 * k →
+      2 * ↑k + (2 * ↑a + ↑b - ↑n) ^ 2 ≤ ↑n ^ 2 + ↑b ^ 2 + 2 * ↑(Graph.Growth.remainder n)
+constructor:
+  EarlyColors.Graph.Growth.Data.mk {k n b a : ℕ} (pos : 1 ≤ n) (count : b ≤ n + 2)
+    (gap :
+      n ^ 2 + 2 * Graph.Growth.remainder n < 2 * k →
+        2 * ↑k + (2 * ↑a + ↑b - ↑n) ^ 2 ≤ ↑n ^ 2 + ↑b ^ 2 + 2 * ↑(Graph.Growth.remainder n)) :
+    Graph.Growth.Data k n b a
+EarlyColors.Graph.Growth.Study.capacity {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (no : ∀ (j : Fin k), Graph.Growth.PairAt f x y j → ¬Graph.Growth.cls f j ⊆ G.N x) (L : ℕ) :
+  ∃ W,
+    W.card ≤ d + a + 4 + (d + a + 2) / (L + 1) ∧
+      (W \ G.N x).card ≤ a + (Graph.Growth.bulk f {y, x} (G.N x)).card + 2 + (d + a + 2) / (L + 1) ∧
+        (∀ w ∈ W, Graph.Growth.Full G f w) ∧
+          k ≤ d + a + 4 + Graph.Growth.cutoff (d + a) L + (W.biUnion (Graph.Growth.targets G f)).card
+EarlyColors.Graph.Growth.Study.concentration {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (no : ∀ (j : Fin k), Graph.Growth.PairAt f x y j → ¬Graph.Growth.cls f j ⊆ G.N x) (le : a ≤ d) :
+  have n := d + a;
+  have b := (Graph.Growth.bulk f {y, x} (G.N x)).card;
+  k + 2 * a ^ 2 + 2 * a * b ≤ 2 * a * n + n * b + Graph.Growth.remainder n
+EarlyColors.Graph.Growth.Study.other_side {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (no : ∀ (j : Fin k), Graph.Growth.PairAt f x y j → ¬Graph.Growth.cls f j ⊆ G.N x) (le : d < a) :
+  2 * k ≤ (d + a) ^ 2 + 2 * Graph.Growth.remainder (d + a)
+EarlyColors.Graph.Growth.Study.square {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a)
+  (lt : (d + a) ^ 2 + 2 * Graph.Growth.remainder (d + a) < 2 * k) :
+  have n := d + a;
+  have b := (Graph.Growth.bulk f {y, x} (G.N x)).card;
+  (∀ (j : Fin k), Graph.Growth.PairAt f x y j → ¬Graph.Growth.cls f j ⊆ G.N x) ∧
+    a ≤ d ∧ 2 * ↑k + (2 * ↑a + ↑b - ↑n) ^ 2 ≤ ↑n ^ 2 + ↑b ^ 2 + 2 * ↑(Graph.Growth.remainder n)
+EarlyColors.Graph.Growth.Study.data {V : Type} [DecidableEq V] [Fintype V] {G : Graph V} {k d a : ℕ} {f : V → Fin k}
+  {x y : V} {S : Fin k → Finset V} (D : Graph.Growth.Study G f x y S d a) (h : 1 ≤ d) :
+  Graph.Growth.Data k (d + a) (Graph.Growth.bulk f {y, x} (G.N x)).card a
+EarlyColors.Graph.Growth.eventual_gap {K N : ℕ → ℕ} {c : ℝ} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto N Filter.atTop Filter.atTop) (hc : 0 < c) (lt : c < √2)
+  (hyp : Filter.Tendsto (fun j => ↑(N j) / √↑(K j)) Filter.atTop (nhds c)) :
+  ∀ᶠ (j : ℕ) in Filter.atTop, 1 ≤ K j ∧ 0 < Graph.Growth.budgetRatio (K j) (N j)
+EarlyColors.Graph.Growth.beta_lower {K N B A : ℕ → ℕ} {c : ℝ} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto N Filter.atTop Filter.atTop) (hc : 0 < c) (lt : c < √2)
+  (hyp : Filter.Tendsto (fun j => ↑(N j) / √↑(K j)) Filter.atTop (nhds c))
+  (data : ∀ (j : ℕ), Graph.Growth.Data (K j) (N j) (B j) (A j)) :
+  √(2 / c ^ 2 - 1) ≤ Filter.liminf (fun j => ↑(B j) / ↑(N j)) Filter.atTop
+EarlyColors.Graph.Growth.sharp {K N B A : ℕ → ℕ} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(N j) / √↑(K j)) Filter.atTop (nhds 1))
+  (data : ∀ (j : ℕ), Graph.Growth.Data (K j) (N j) (B j) (A j)) :
+  Filter.Tendsto (fun j => ↑(B j) / ↑(N j)) Filter.atTop (nhds 1) ∧
+    Filter.Tendsto (fun j => ↑(A j) / ↑(N j)) Filter.atTop (nhds 0)
+EarlyColors.Graph.Sync.ranked_cut {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k} {a y : V}
+  {ρ : V → ℕ} {d : Bool} [Fintype V] (E : Graph.Sync.Added G H a y) (last : Graph.Sync.Last ρ a y)
+  (M : Graph.Sync.Maximal G d f) (hk : 3 ≤ k) (r : H.Trace d ρ f ∅ 0) :
+  ∃ s σ,
+    Function.Injective σ ∧
+      Graph.Sync.Joint G H d ρ σ f s ∧
+        (Finset.image f s).card ≤ 2 ∧ (Graph.Sync.Hit G H d ρ f s a y ∨ Graph.Sync.Hit G H d ρ f s y a)
+EarlyColors.Graph.Sync.Hit.unique_pair {V : Type} [DecidableEq V] {G H : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {a y : V} {ρ : V → ℕ} {d : Bool} [Fintype V] {x z : V} (p : Graph.Sync.Hit G H d ρ f s a y)
+  (M : Graph.Sync.Maximal G d f)
+  (third : ∀ (t : Finset V), Graph.Sync.Common G H d ρ f t → 3 ≤ t.card → 3 ≤ (Finset.image f t).card)
+  (unique : ∀ (t : Finset V), Graph.Sync.Common G H d ρ f t → t.card ≤ 2 → t ⊆ {x, z}) : a = x ∨ a = z
+def EarlyColors.Delay.AtTurn : {V : Type} → [inst : DecidableEq V] → [Fintype V] → Graph V → Graph V → ℕ → ℕ → Prop :=
+fun {V} [DecidableEq V] [Fintype V] G H k j =>
+  G.MaxDrop H k ∧
+    ∃ x t,
+      Graph.Sync.Added G H x t ∧
+        ∀ (d : Bool) (ρ : V → ℕ) (f : V → Fin k),
+          H.Proper f →
+            ∀ (m : ℕ),
+              H.Trace d ρ f ∅ m →
+                m = 0 ∧
+                  ∃ s,
+                    s.card + 1 = j ∧
+                      x ∈ s ∧ Graph.Sync.Before H d ρ f s ∧ H.Win d ρ f s t ∧ H.Trace d ρ f (insert t s) 0
+EarlyColors.Delay.arbitrary (k j : ℕ) (hk : 6 ≤ k) (hj : 2 ≤ j) : ∃ W x x_1 G H, Delay.AtTurn G H k j
+EarlyColors.Graph.Growth.edge_direction {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {v u w : V} {i j : Fin k} [Fintype V] {S : Fin k → Finset V} (R : Graph.Growth.Request G f s S i j)
+  (good : G.Proper f) (ev : f v = j) (eu : f u = j) (ne : u ≠ v) (miss : i ∉ G.seen f (S j) v)
+  (m : Graph.Growth.Supports G f S i j w) (n : Graph.Growth.edges G f i j = 3) :
+  ∃ a ∈ S j, f a = i ∧ u ∈ G.N a ∧ ∀ (x : V), f x = i → x ≠ w → ∀ b ∈ G.N x, f b = j → x = a ∧ b = u
+EarlyColors.Graph.Growth.redirect {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {v u w p : V} {i j t : Fin k} [Fintype V] {S : Fin k → Finset V} (R : Graph.Growth.Request G f s S i j)
+  (good : G.Proper f) (ev : f v = j) (eu : f u = j) (ne : u ≠ v) (l : Graph.Growth.Locked G f (S j) v)
+  (miss : i ∉ G.seen f (S j) v) (m : Graph.Growth.Supports G f S i j w) (n : Graph.Growth.edges G f i j = 3)
+  (ti : t ≠ i) (tj : t ≠ j) (fp : f p = t) (only : ∀ x ∈ G.N w, f x = t → x = p) : p ∈ S j ∨ p ∈ G.N u
+EarlyColors.Graph.Growth.Book.allocate {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  [Fintype V] {e : ℕ} {S : Fin k → Finset V} (B : Graph.Growth.Book G f s S e) (roots : Graph.Growth.Roots G f s S)
+  (L : ℕ) : ∃ W J, Graph.Growth.Allocation G f s S e L W J
+EarlyColors.Graph.Growth.Study.trip_count {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a) :
+  2 * (Graph.Growth.bulk f {y, x} (G.N x)).card ≤ d + a + 2 + (Graph.Growth.triples f {y, x} (G.N x)).card
+EarlyColors.Graph.Growth.Study.holes {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a) (big : 3 * (d + a) + 8 < k)
+  (best : ∀ z ∈ G.N x, G.deg z ≤ G.deg y) :
+  k + (d + a) * (Graph.Growth.vacant G x y).card ≤ (d + a) ^ 2 + Graph.Growth.remainder (d + a)
+structure EarlyColors.Graph.Growth.Family {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] (G : Graph V) (f : V → Fin k)
+  (x y : V) (S : Fin k → Finset V) (n a : ℕ) (T : Finset V) (J : V → Finset (Fin k)) : Prop
+number of parameters: 13
+fields:
+  EarlyColors.Graph.Growth.Family.count : n + 2 * (Graph.Growth.bulk f {y, x} (G.N x)).card ≤
+      T.card + 2 * n + 6 + (n + 2).sqrt + 3 * Graph.Growth.trim k n + a
+  EarlyColors.Graph.Growth.Family.upper : T.card ≤ n + 2 + (n + 2).sqrt
+  EarlyColors.Graph.Growth.Family.many : ∀ w ∈ T, n + 1 ≤ (J w).card + Graph.Growth.trim k n + 2 * (a + 1)
+  EarlyColors.Graph.Growth.Family.touch : ∀ w ∈ T,
+      w ∈ G.N y ∧ Graph.Growth.Full G f w ∧ f w ∈ Graph.Growth.triples f {y, x} (G.N x)
+  EarlyColors.Graph.Growth.Family.privateFor : ∀ w ∈ T,
+      ∀ j ∈ J w,
+        Graph.Growth.PrivateFor G f {y, x} S (f w) w j ∧
+          Graph.Growth.cutoff n (n + 2).sqrt < (Graph.Growth.rest f S j).card
+  EarlyColors.Graph.Growth.Family.disjoint : ∀ (w v : V), ∀ j ∈ J w, j ∈ J v → w = v
+  EarlyColors.Graph.Growth.Family.injective : Set.InjOn f ↑T
+constructor:
+  EarlyColors.Graph.Growth.Family.mk {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] {G : Graph V} {f : V → Fin k}
+    {x y : V} {S : Fin k → Finset V} {n a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+    (count :
+      n + 2 * (Graph.Growth.bulk f {y, x} (G.N x)).card ≤
+        T.card + 2 * n + 6 + (n + 2).sqrt + 3 * Graph.Growth.trim k n + a)
+    (upper : T.card ≤ n + 2 + (n + 2).sqrt) (many : ∀ w ∈ T, n + 1 ≤ (J w).card + Graph.Growth.trim k n + 2 * (a + 1))
+    (touch : ∀ w ∈ T, w ∈ G.N y ∧ Graph.Growth.Full G f w ∧ f w ∈ Graph.Growth.triples f {y, x} (G.N x))
+    (privateFor :
+      ∀ w ∈ T,
+        ∀ j ∈ J w,
+          Graph.Growth.PrivateFor G f {y, x} S (f w) w j ∧
+            Graph.Growth.cutoff n (n + 2).sqrt < (Graph.Growth.rest f S j).card)
+    (disjoint : ∀ (w v : V), ∀ j ∈ J w, j ∈ J v → w = v) (injective : Set.InjOn f ↑T) :
+    Graph.Growth.Family G f x y S n a T J
+EarlyColors.Graph.Growth.Study.extract {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} (D : Graph.Growth.Study G f x y S d a) (big : 3 * (d + a) + 8 < k)
+  (pos : 1 ≤ d) (best : ∀ z ∈ G.N x, G.deg z ≤ G.deg y) : ∃ T J, Graph.Growth.Family G f x y S (d + a) a T J
+EarlyColors.Graph.Growth.Allocation.private_pairs {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  {w : V} [Fintype V] {S : Fin k → Finset V} {x y : V} {d a L : ℕ} {W : Finset V} {J : V → Finset (Fin k)}
+  (D : Graph.Growth.Study G f x y S d a) (P : Graph.Growth.Allocation G f {y, x} S (d + a) L W J) {h : ℕ}
+  (r : w ∈ Graph.Growth.picked G f x y W J (d + a) h) :
+  (J w).card ≤ (Graph.Growth.clean G f x J w).card + 2 * (a + 1) ∧
+    ∀ j ∈ Graph.Growth.clean G f x J w,
+      Graph.Growth.PrivateFor G f {y, x} S (f w) w j ∧ Graph.Growth.cutoff (d + a) L < (Graph.Growth.rest f S j).card
+EarlyColors.Graph.Growth.trim_small {K N : ℕ → ℕ} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(N j) / √↑(K j)) Filter.atTop (nhds 1)) :
+  Filter.Tendsto (fun j => ↑(Graph.Growth.trim (K j) (N j)) / ↑(N j)) Filter.atTop (nhds 0)
+EarlyColors.Graph.Growth.family_limit {K N B A T : ℕ → ℕ} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(N j) / √↑(K j)) Filter.atTop (nhds 1))
+  (data : ∀ (j : ℕ), Graph.Growth.Data (K j) (N j) (B j) (A j))
+  (count :
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      N j + 2 * B j ≤ T j + 2 * N j + 6 + (N j + 2).sqrt + 3 * Graph.Growth.trim (K j) (N j) + A j ∧
+        T j ≤ N j + 2 + (N j + 2).sqrt) :
+  Filter.Tendsto (fun j => ↑(T j) / ↑(N j)) Filter.atTop (nhds 1) ∧
+    Filter.Tendsto (fun j => (↑(Graph.Growth.trim (K j) (N j)) + 2 * (↑(A j) + 1)) / ↑(N j)) Filter.atTop (nhds 0)
+structure EarlyColors.Graph.Growth.Rich {V : Type} {k : ℕ} (T : Finset V) (J : V → Finset (Fin k)) (s a : ℕ) : Prop
+number of parameters: 6
+fields:
+  EarlyColors.Graph.Growth.Rich.large : 16 ≤ s
+  EarlyColors.Graph.Growth.Rich.small : 4 * a ≤ s
+  EarlyColors.Graph.Growth.Rich.many : 3 * s ≤ 4 * T.card
+  EarlyColors.Graph.Growth.Rich.long : ∀ w ∈ T, 3 * s ≤ 4 * (J w).card
+constructor:
+  EarlyColors.Graph.Growth.Rich.mk {V : Type} {k : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {s a : ℕ} (large : 16 ≤ s)
+    (small : 4 * a ≤ s) (many : 3 * s ≤ 4 * T.card) (long : ∀ w ∈ T, 3 * s ≤ 4 * (J w).card) : Graph.Growth.Rich T J s a
+def EarlyColors.Graph.Growth.Regular : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → [Fintype V] → Graph V → (V → Fin k) → V → V → Prop :=
+fun {V} [DecidableEq V] {k} [Fintype V] G f w u =>
+  w ≠ u ∧ ¬Graph.Growth.Twice G f w (f u) ∧ ¬Graph.Growth.Twice G f u (f w) ∧ Graph.Growth.edges G f (f w) (f u) = 4
+def EarlyColors.Graph.Growth.pairErrors : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → [Fintype V] → Graph V → (V → Fin k) → V → V → Finset V → ℕ :=
+fun {V} [DecidableEq V] {k} [Fintype V] G f x y T =>
+  ∑ w ∈ T, {j ∈ Graph.Growth.paired f x y | Graph.Growth.edges G f (f w) j ≠ 3}.card
+def EarlyColors.Graph.Growth.tripleErrors : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → [Fintype V] → Graph V → (V → Fin k) → Finset V → ℕ :=
+fun {V} [DecidableEq V] {k} [Fintype V] G f T => ∑ w ∈ T, {u ∈ T | ¬Graph.Growth.Regular G f w u}.card
+EarlyColors.Graph.Growth.Family.links {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {u w : V}
+  [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a)
+  (R : Graph.Growth.Rich T J (d + a) a) (m : w ∈ T) (r : u ∈ T) (ne : w ≠ u) (sw : ¬Graph.Growth.Twice G f w (f u))
+  (su : ¬Graph.Growth.Twice G f u (f w)) (old : f w ∈ Finset.image f (S (f u))) :
+  u ∉ G.N w ∧
+    (∃ z ∈ G.N w, f z = f u ∧ z ∈ G.N x ∧ Graph.Growth.Twice G f z (f w)) ∧ 4 ≤ Graph.Growth.edges G f (f w) (f u)
+EarlyColors.Graph.Growth.Family.deficit {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {t : Fin k}
+  [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a)
+  (R : Graph.Growth.Rich T J (d + a) a) (best : ∀ z ∈ G.N x, G.deg z ≤ G.deg y) (p : Graph.Growth.PairAt f x y t) :
+  (Graph.Growth.gapsAt G f T t).card ≤ if t ∈ Graph.Growth.misses G f x y then 3 else 0
+EarlyColors.Graph.Growth.Family.total_errors {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a)
+  (R : Graph.Growth.Rich T J (d + a) a) (best : ∀ z ∈ G.N x, G.deg z ≤ G.deg y)
+  (no : ∀ (j : Fin k), Graph.Growth.PairAt f x y j → ¬Graph.Growth.cls f j ⊆ G.N x) :
+  Graph.Growth.pairErrors G f x y T + Graph.Growth.tripleErrors G f T + 4 * T.card ^ 2 ≤
+    T.card * (4 * (d + a) + 11 * a + 37 + 10 * Graph.Growth.trim k (d + a)) + 6 * (2 * (d + a) + 4)
+EarlyColors.Graph.Growth.rigid_triples {K D A : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)}
+  {S : (j : ℕ) → Fin (K j) → Finset (V j)} {x y : (j : ℕ) → V j} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto (fun j => D j + A j) Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(D j + A j) / √↑(K j)) Filter.atTop (nhds 1))
+  (study : ∀ (j : ℕ), Graph.Growth.Study (G j) (f j) (x j) (y j) (S j) (D j) (A j)) (pos : ∀ (j : ℕ), 1 ≤ D j)
+  (best : ∀ (j : ℕ), ∀ z ∈ (G j).N (x j), (G j).deg z ≤ (G j).deg (y j)) :
+  ∃ T J,
+    (∀ᶠ (j : ℕ) in Filter.atTop,
+        Graph.Growth.Family (G j) (f j) (x j) (y j) (S j) (D j + A j) (A j) (T j) (J j) ∧
+          Graph.Growth.Rich (T j) (J j) (D j + A j) (A j)) ∧
+      Filter.Tendsto (fun j => ↑(T j).card / ↑(D j + A j)) Filter.atTop (nhds 1) ∧
+        Filter.Tendsto (fun j => (↑(Graph.Growth.trim (K j) (D j + A j)) + 2 * (↑(A j) + 1)) / ↑(D j + A j))
+            Filter.atTop (nhds 0) ∧
+          Filter.Tendsto
+            (fun j =>
+              ↑(Graph.Growth.pairErrors (G j) (f j) (x j) (y j) (T j) + Graph.Growth.tripleErrors (G j) (f j) (T j)) /
+                ↑(D j + A j) ^ 2)
+            Filter.atTop (nhds 0)
+structure EarlyColors.Graph.Growth.Representatives {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] (G : Graph V)
+  (f : V → Fin k) (x : V) (T : Finset V) (J : V → Finset (Fin k)) (U : Finset V) (r : V → V) : Prop
+number of parameters: 11
+fields:
+  EarlyColors.Graph.Growth.Representatives.sub : U ⊆ T
+  EarlyColors.Graph.Growth.Representatives.valid : ∀ w ∈ U, Graph.Growth.ReprFor G f J w (r w)
+  EarlyColors.Graph.Growth.Representatives.location : ∀ w ∈ U, r w ∈ G.N x
+  EarlyColors.Graph.Growth.Representatives.injective : Set.InjOn r ↑U
+  EarlyColors.Graph.Growth.Representatives.clique : G.Clique (Finset.image r U)
+  EarlyColors.Graph.Growth.Representatives.agrees : ∀ w ∈ U,
+      ∀ j ∈ J w,
+        Graph.Growth.edges G f (f w) j = 3 →
+          Graph.Growth.Touch G f (r w) j ∧ ∀ (v : V), f v = f w → v ≠ w → Graph.Growth.Touch G f v j → v = r w
+constructor:
+  EarlyColors.Graph.Growth.Representatives.mk {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] {G : Graph V}
+    {f : V → Fin k} {x : V} {T : Finset V} {J : V → Finset (Fin k)} {U : Finset V} {r : V → V} (sub : U ⊆ T)
+    (valid : ∀ w ∈ U, Graph.Growth.ReprFor G f J w (r w)) (location : ∀ w ∈ U, r w ∈ G.N x) (injective : Set.InjOn r ↑U)
+    (clique : G.Clique (Finset.image r U))
+    (agrees :
+      ∀ w ∈ U,
+        ∀ j ∈ J w,
+          Graph.Growth.edges G f (f w) j = 3 →
+            Graph.Growth.Touch G f (r w) j ∧ ∀ (v : V), f v = f w → v ≠ w → Graph.Growth.Touch G f v j → v = r w) :
+    Graph.Growth.Representatives G f x T J U r
+def EarlyColors.Graph.Growth.ReprFor : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → [Fintype V] → Graph V → (V → Fin k) → (V → Finset (Fin k)) → V → V → Prop :=
+fun {V} [DecidableEq V] {k} [Fintype V] G f J w r =>
+  r ≠ w ∧
+    f r = f w ∧
+      ∃ j ∈ J w, Graph.Growth.edges G f (f w) j = 3 ∧ ∀ (v : V), f v = f w → v ≠ w → Graph.Growth.Touch G f v j → v = r
+EarlyColors.Graph.Growth.all_used {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  (chi : ∀ (c : ℕ) (p : V → Fin c), G.Proper p → k ≤ c) (ok : G.Proper f) (i : Fin k) : ∃ v, f v = i
+EarlyColors.Graph.Growth.pair_labels {V : Type} [DecidableEq V] (G : Graph V) (R : V → V → Prop) (B : Finset V)
+  (pop : ∀ w ∈ B, ∃ r, R w r) :
+  ∃ U Z r p,
+    U ⊆ B ∧
+      Z ⊆ B ∧
+        B.card = U.card + 2 * Z.card ∧
+          Graph.Growth.CompleteAcross G R U ∧
+            (∀ w ∈ B, R w (r w) ∧ p w ∈ B \ Z) ∧ ∀ w ∈ B, ∀ v ∈ B, r v ∈ G.N (r w) → p v ≠ p w
+EarlyColors.Graph.Growth.Family.free_count {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a) {B : Finset V} {r : V → V}
+  (chi : ∀ (c : ℕ) (p : V → Fin c), G.Proper p → k ≤ c) (sub : B ⊆ T) (Z : Finset V) (zB : Z ⊆ B) (p : V → V)
+  (rp : ∀ w ∈ B, Graph.Growth.ReprFor G f J w (r w) ∧ p w ∈ B \ Z)
+  (safe : ∀ w ∈ B, ∀ v ∈ B, r v ∈ G.N (r w) → p v ≠ p w) (q : V → V) (qz : ∀ w ∈ B, q w ∈ Z)
+  (free : ∀ w ∈ B, ∀ v ∈ B, v ∈ G.N w → q v ≠ q w) (z : V) : z ∈ Z → ∃ w ∈ B, q w = z
+EarlyColors.Graph.Growth.Family.forced {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a)
+  (R : Graph.Growth.Rich T J (d + a) a) (chi : ∀ (c : ℕ) (p : V → Fin c), G.Proper p → k ≤ c)
+  (small : Graph.Growth.radius G f x y T ≤ 3 * (d + a) / 4) :
+  ∃ U r, Graph.Growth.Representatives G f x T J U r ∧ T.card ≤ U.card + 4 * Graph.Growth.radius G f x y T
+EarlyColors.Graph.Growth.forced_clique {K D A : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)}
+  {S : (j : ℕ) → Fin (K j) → Finset (V j)} {x y : (j : ℕ) → V j} {T : (j : ℕ) → Finset (V j)}
+  {J : (j : ℕ) → V j → Finset (Fin (K j))} (sn : Filter.Tendsto (fun j => D j + A j) Filter.atTop Filter.atTop)
+  (study : ∀ (j : ℕ), Graph.Growth.Study (G j) (f j) (x j) (y j) (S j) (D j) (A j))
+  (chi : ∀ (j c : ℕ) (p : V j → Fin c), (G j).Proper p → K j ≤ c)
+  (good :
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      Graph.Growth.Family (G j) (f j) (x j) (y j) (S j) (D j + A j) (A j) (T j) (J j) ∧
+        Graph.Growth.Rich (T j) (J j) (D j + A j) (A j))
+  (tt : Filter.Tendsto (fun j => ↑(T j).card / ↑(D j + A j)) Filter.atTop (nhds 1))
+  (he :
+    Filter.Tendsto
+      (fun j =>
+        ↑(Graph.Growth.pairErrors (G j) (f j) (x j) (y j) (T j) + Graph.Growth.tripleErrors (G j) (f j) (T j)) /
+          ↑(D j + A j) ^ 2)
+      Filter.atTop (nhds 0)) :
+  ∃ U r,
+    (∀ᶠ (j : ℕ) in Filter.atTop, Graph.Growth.Representatives (G j) (f j) (x j) (T j) (J j) (U j) (r j)) ∧
+      Filter.Tendsto (fun j => ↑(U j).card / ↑(D j + A j)) Filter.atTop (nhds 1)
+EarlyColors.Graph.Sync.delay_inequality {k n l : ℕ}
+  (h : ∀ (b : ℕ), 1 ≤ b → k + (n + 1) * l ≤ (n + 1) * (n + 8 + 10 * b + (n + 2) / b) + 5) :
+  ↑(l + 1) ≤ ↑n - ↑k / (↑n + 1) + 24 + 11 * ↑(n + 2).sqrt
+EarlyColors.Graph.Sync.Hit.minimum_turn {V : Type} [DecidableEq V] [Fintype V] {G H : Graph V} {k n : ℕ} {ρ : V → ℕ}
+  {f : V → Fin k} {s : Finset V} {a y : V} (p : Graph.Sync.Hit G H false ρ f s a y) (M : Graph.Sync.Maximal G false f)
+  (h : G.Hard f) (size : Fintype.card V = 2 * k + n) (big : 338 ≤ k) (minim : 2 * k + n = Paper.M₀ k) :
+  ↑(s.card + 1) ≤ (√(8 / 3) - √(3 / 8)) * √↑k + 122 * √√↑k
+structure EarlyColors.Graph.Growth.TopPairs {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] (G : Graph V) (f : V → Fin k)
+  (x y : V) (S : Fin k → Finset V) (C : Finset (Fin k)) (P Q : Fin k → V) : Prop
+number of parameters: 12
+parents:
+  EarlyColors.Graph.Growth.TopPairs.toSides : Graph.Growth.Sides G f x y C P Q
+fields:
+  EarlyColors.Graph.Growth.Sides.low : ∀ t ∈ C, P t ∈ G.N x ∧ f (P t) = t
+  EarlyColors.Graph.Growth.Sides.high : ∀ t ∈ C, Q t ∈ G.N y ∧ f (Q t) = t
+  EarlyColors.Graph.Growth.Sides.diff : ∀ t ∈ C, P t ≠ Q t
+  EarlyColors.Graph.Growth.Sides.both : ∀ t ∈ C, ∀ (z : V), f z = t → z = P t ∨ z = Q t
+  EarlyColors.Graph.Growth.TopPairs.visits : ∀ j ∈ C, Graph.Growth.Opening G f {y, x} S j (P j) (Q j)
+  EarlyColors.Graph.Growth.TopPairs.joined : ∀ j ∈ C, ∀ t ∈ C, j ≠ t → Q t ∈ G.N (Q j)
+constructor:
+  EarlyColors.Graph.Growth.TopPairs.mk {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] {G : Graph V} {f : V → Fin k}
+    {x y : V} {S : Fin k → Finset V} {C : Finset (Fin k)} {P Q : Fin k → V} (toSides : Graph.Growth.Sides G f x y C P Q)
+    (visits : ∀ j ∈ C, Graph.Growth.Opening G f {y, x} S j (P j) (Q j))
+    (joined : ∀ j ∈ C, ∀ t ∈ C, j ≠ t → Q t ∈ G.N (Q j)) : Graph.Growth.TopPairs G f x y S C P Q
+field notation resolution order:
+  EarlyColors.Graph.Growth.TopPairs, EarlyColors.Graph.Growth.Sides
+structure EarlyColors.Graph.Growth.GoodDegrees {V : Type} [DecidableEq V] (G : Graph V) (k n : ℕ) (C : Finset (Fin k))
+  (P Q : Fin k → V) (b : ℕ) : Prop
+number of parameters: 9
+fields:
+  EarlyColors.Graph.Growth.GoodDegrees.top : ∀ i ∈ C, G.deg (P i) ≤ k + b ∧ k ≤ G.deg (P i) + b
+  EarlyColors.Graph.Growth.GoodDegrees.endpt : ∀ i ∈ C, G.deg (Q i) ≤ k + n ∧ k + n ≤ G.deg (Q i) + b
+constructor:
+  EarlyColors.Graph.Growth.GoodDegrees.mk {V : Type} [DecidableEq V] {G : Graph V} {k n : ℕ} {C : Finset (Fin k)}
+    {P Q : Fin k → V} {b : ℕ} (top : ∀ i ∈ C, G.deg (P i) ≤ k + b ∧ k ≤ G.deg (P i) + b)
+    (endpt : ∀ i ∈ C, G.deg (Q i) ≤ k + n ∧ k + n ≤ G.deg (Q i) + b) : Graph.Growth.GoodDegrees G k n C P Q b
+EarlyColors.Graph.Growth.Opening.twice {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {v u w p q : V} {j t : Fin k} [Fintype V] {S : Fin k → Finset V} (O : Graph.Growth.Opening G f s S j v u)
+  (good : G.Proper f) (fr : t ∉ Finset.image f (S j)) (ne : t ≠ j) (cleft : f q = t) (cright : f p = t) (diff : p ≠ q)
+  (small : (Graph.Growth.cls f t).card ≤ 2) (off : q ∉ G.N u) (miss : p ∉ G.N v)
+  (R : Graph.Growth.PrivateFor G f s S (f w) w j) (free : f w ∉ G.seen f (S j) v)
+  (thin : Graph.Growth.edges G f (f w) j = 3) : Graph.Growth.Twice G f p (f w)
+EarlyColors.Graph.Growth.Sheet.spent {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {A : Finset (Fin k)}
+  {W L B P Q : Fin k → V} (H : Graph.Growth.Sheet G f x y S T J A W L B) (U : Graph.Growth.Sides G f x y A P Q)
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a) :
+  ∑ j ∈ A, (Graph.Growth.irregular G f A W B P j).card ≤ k * ((a + 4) * (d + a + 1))
+EarlyColors.Graph.Growth.Sheet.high {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {A : Finset (Fin k)}
+  {W L B P Q : Fin k → V} (H : Graph.Growth.Sheet G f x y S T J A W L B) (U : Graph.Growth.Sides G f x y A P Q)
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a)
+  (big : 8 * (d + a + 1) + 5 + 2 * Graph.Growth.margin k (d + a) a < A.card) :
+  ∃ C ⊆ A,
+    Graph.Growth.TopPairs G f x y S C P Q ∧
+      (∀ j ∈ C, L j = P j ∧ B j = Q j) ∧ A.card ≤ C.card + 3 * Graph.Growth.margin k (d + a) a + (d + a) + 3
+EarlyColors.Graph.Growth.high_clique {K D A : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)}
+  {S : (j : ℕ) → Fin (K j) → Finset (V j)} {x y : (j : ℕ) → V j} {T : (j : ℕ) → Finset (V j)}
+  {J : (j : ℕ) → V j → Finset (Fin (K j))} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto (fun j => D j + A j) Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(D j + A j) / √↑(K j)) Filter.atTop (nhds 1))
+  (study : ∀ (j : ℕ), Graph.Growth.Study (G j) (f j) (x j) (y j) (S j) (D j) (A j)) (pos : ∀ (j : ℕ), 1 ≤ D j)
+  (best : ∀ (j : ℕ), ∀ z ∈ (G j).N (x j), (G j).deg z ≤ (G j).deg (y j))
+  (good :
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      Graph.Growth.Family (G j) (f j) (x j) (y j) (S j) (D j + A j) (A j) (T j) (J j) ∧
+        Graph.Growth.Rich (T j) (J j) (D j + A j) (A j))
+  (tt : Filter.Tendsto (fun j => ↑(T j).card / ↑(D j + A j)) Filter.atTop (nhds 1))
+  (he :
+    Filter.Tendsto
+      (fun j =>
+        ↑(Graph.Growth.pairErrors (G j) (f j) (x j) (y j) (T j) + Graph.Growth.tripleErrors (G j) (f j) (T j)) /
+          ↑(D j + A j) ^ 2)
+      Filter.atTop (nhds 0)) :
+  ∃ C P Q b,
+    (∀ᶠ (j : ℕ) in Filter.atTop,
+        Graph.Growth.TopPairs (G j) (f j) (x j) (y j) (S j) (C j) (P j) (Q j) ∧
+          Graph.Growth.GoodDegrees (G j) (K j) (D j + A j) (C j) (P j) (Q j) (b j) ∧
+            ∀ i ∈ C j,
+              ∃ w ∈ T j,
+                i ∈ J j w ∧ Graph.Growth.edges (G j) (f j) (f j w) i = 3 ∧ f j w ∉ (G j).seen (f j) (S j i) (P j i)) ∧
+      Filter.Tendsto (fun j => ↑(b j) / ↑(D j + A j)) Filter.atTop (nhds 0) ∧
+        Filter.Tendsto (fun j => ↑(C j).card / ↑(D j + A j) ^ 2) Filter.atTop (nhds 1) ∧
+          Filter.Tendsto (fun j => ↑(C j).card / ↑(K j)) Filter.atTop (nhds 1)
+EarlyColors.Graph.Growth.Escape.conflict {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {v w : V}
+  [Fintype V] {A Z : Finset (Fin k)} (chi : ∀ (c : ℕ) (p : V → Fin c), G.Proper p → k ≤ c)
+  (left : Graph.Growth.Escape G f w A) (right : Graph.Growth.Escape G f v Z) (dis : Disjoint A Z) : v ∈ G.N w
+EarlyColors.Graph.Growth.TopPairs.shift {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {w r : V}
+  {j : Fin k} [Fintype V] {S : Fin k → Finset V} {x y : V} {C : Finset (Fin k)} {P Q : Fin k → V} {l b c : Fin k}
+  (H : Graph.Growth.TopPairs G f x y S C P Q) (good : G.Proper f) (u : l ∈ C) (v : b ∈ C) (z : c ∈ C) (lb : l ≠ b)
+  (lc : l ≠ c) (bc : b ≠ c) (na : Q b ∉ G.N (P l)) (nb : Q c ∉ G.N (P b)) (nc : Q l ∉ G.N (P c)) (fr : f r = f w)
+  (wz : f w ∉ C) (jw : f w ≠ j) (jt : j ∉ {l, b, c})
+  (only : ∀ (p : V), f p = f w → p ≠ w → Graph.Growth.Touch G f p j → p = r) (a : P l ∉ G.N r) (b0 : Q b ∉ G.N r) :
+  Graph.Growth.Escape G f w {f w, j, l, b, c}
+structure EarlyColors.Graph.Growth.Joined {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] (G : Graph V) (f : V → Fin k)
+  (x y : V) (I U : Finset V) (R : V → V) (Z C : Finset (Fin k)) (Q : Fin k → V) (e : ℕ) : Prop
+number of parameters: 15
+fields:
+  EarlyColors.Graph.Growth.Joined.left : I ⊆ U
+  EarlyColors.Graph.Growth.Joined.right : Z ⊆ C
+  EarlyColors.Graph.Growth.Joined.through : ∀ w ∈ I, ∀ j ∈ Z, Q j ∈ G.N (R w)
+  EarlyColors.Graph.Growth.Joined.reaches : ∀ w ∈ I,
+      (Graph.Growth.paired f x y).card ≤
+        (Finset.filter (Graph.Growth.Touch G f (R w)) (Graph.Growth.paired f x y)).card + e
+constructor:
+  EarlyColors.Graph.Growth.Joined.mk {V : Type} [DecidableEq V] {k : ℕ} [Fintype V] {G : Graph V} {f : V → Fin k}
+    {x y : V} {I U : Finset V} {R : V → V} {Z C : Finset (Fin k)} {Q : Fin k → V} {e : ℕ} (left : I ⊆ U) (right : Z ⊆ C)
+    (through : ∀ w ∈ I, ∀ j ∈ Z, Q j ∈ G.N (R w))
+    (reaches :
+      ∀ w ∈ I,
+        (Graph.Growth.paired f x y).card ≤
+          (Finset.filter (Graph.Growth.Touch G f (R w)) (Graph.Growth.paired f x y)).card + e) :
+    Graph.Growth.Joined G f x y I U R Z C Q e
+def EarlyColors.Graph.Growth.FourEdges : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → [Fintype V] → Graph V → (V → Fin k) → (V → V) → V → V → Prop :=
+fun {V} [DecidableEq V] {k} [Fintype V] G f R w v =>
+  Graph.Growth.edges G f (f w) (f v) = 4 ∧
+    R v ∈ G.N (R w) ∧
+      ∃ p q, f p = f w ∧ p ≠ w ∧ p ≠ R w ∧ f q = f v ∧ q ≠ v ∧ q ≠ R v ∧ q ∈ G.N p ∧ q ∈ G.N w ∧ p ∈ G.N v
+def EarlyColors.Graph.Growth.patternErrors : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → [Fintype V] → Graph V → (V → Fin k) → (V → V) → Finset V → ℕ :=
+fun {V} [DecidableEq V] {k} [Fintype V] G f R I => ∑ w ∈ I, {v ∈ I | ¬Graph.Growth.FourEdges G f R w v}.card
+def EarlyColors.Graph.Growth.Strong.shortage : ℕ → ℕ → ℕ → ℕ :=
+fun k n c => (n ^ 2 + 32 * (n + 1) + 2 * Graph.Growth.maxCross k n - c) / n
+def EarlyColors.Graph.Growth.Boundary : {V : ℕ → Type} →
+  [inst : (j : ℕ) → DecidableEq (V j)] → ((j : ℕ) → Graph (V j)) → (ℕ → ℕ) → ((j : ℕ) → V j) → ((j : ℕ) → V j) → Prop :=
+fun {V} [(j : ℕ) → DecidableEq (V j)] G K x y =>
+  ∃ l h r b,
+    Filter.Tendsto (fun j => ↑(l j) / √↑(K j)) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun j => ↑(h j) / ↑(K j)) Filter.atTop (nhds 1) ∧
+        Filter.Tendsto (fun j => ↑(r j) / ↑(K j)) Filter.atTop (nhds 1) ∧
+          Filter.Tendsto (fun j => ↑(b j) / √↑(K j)) Filter.atTop (nhds 1) ∧
+            ∀ᶠ (j : ℕ) in Filter.atTop,
+              ∃ X Y U W,
+                X ⊆ (G j).N (x j) ∧
+                  Y ⊆ (G j).N (y j) ∧
+                    X.card = l j ∧
+                      Y.card = h j ∧
+                        (G j).Clique (X ∪ Y) ∧
+                          (G j).Clique U ∧
+                            (G j).Clique W ∧
+                              W ⊆ (G j).N (y j) ∧
+                                r j ≤ W.card ∧
+                                  K j ≤ U.card + b j ∧
+                                    (r j ≤ (U ∩ (G j).N (y j)).card ∨ Disjoint U W ∧ r j ≤ (U ∩ (G j).N (x j)).card) ∧
+                                      ∀ (Z : Finset (V j)), (G j).Clique Z → Z.card ≤ K j
+EarlyColors.Graph.Growth.TopPairs.before_bound {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  [Fintype V] {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {C : Finset (Fin k)}
+  {P Q : Fin k → V} {b : Fin k} (H : Graph.Growth.TopPairs G f x y S C P Q)
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (D : Graph.Growth.Study G f x y S d a)
+  (cover : Graph.Growth.Covered G f S P C T J) (mb : b ∈ Graph.Growth.notCrowded G C P Q (d + a)) :
+  (Graph.Growth.earlierJobs C S b).card + (Graph.Growth.outsideBudget G f T (Q b)).card * (d + a + 1) ≤
+    (d + a + 1) ^ 2 + (d + a + 1) + Graph.Growth.maxCross k (d + a)
+EarlyColors.Graph.Growth.Family.joined {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {C : Finset (Fin k)}
+  {P Q : Fin k → V} {U : Finset V} {R : V → V} (F : Graph.Growth.Family G f x y S (d + a) a T J)
+  (D : Graph.Growth.Study G f x y S d a) (M : Graph.Growth.Representatives G f x T J U R)
+  (H : Graph.Growth.TopPairs G f x y S C P Q) (enough : Graph.Growth.Rich T J (d + a) a)
+  (chi : ∀ (c : ℕ) (p : V → Fin c), G.Proper p → k ≤ c) (cover : Graph.Growth.Covered G f S P C T J)
+  (small : Graph.Growth.quota k (d + a) a C.card + 10 ≤ d + a + 1)
+  (many : Graph.Growth.maxCross k (d + a) + (d + a) + 10 < C.card) :
+  ∃ I Z,
+    Graph.Growth.Joined G f x y I U R Z C Q (Graph.Growth.radius G f x y T) ∧
+      U.card ≤ I.card + ((k - C.card).sqrt + 1) + Graph.Growth.radius G f x y T ∧
+        C.card ≤
+          Z.card + Graph.Growth.cutCost k (d + a) (Graph.Growth.quota k (d + a) a C.card) +
+            Graph.Growth.radius G f x y T
+EarlyColors.Graph.Growth.Joined.pattern {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {v w : V}
+  [Fintype V] {e : ℕ} {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)}
+  {C : Finset (Fin k)} {Q : Fin k → V} {U : Finset V} {R : V → V} {I : Finset V} {Z : Finset (Fin k)}
+  (H : Graph.Growth.Joined G f x y I U R Z C Q e) (F : Graph.Growth.Family G f x y S (d + a) a T J)
+  (D : Graph.Growth.Study G f x y S d a) (M : Graph.Growth.Representatives G f x T J U R)
+  (rich : Graph.Growth.Rich T J (d + a) a) (m : w ∈ I) (n : v ∈ I) (good : Graph.Growth.Regular G f w v)
+  (off : ¬Graph.Growth.Twice G f (R w) (f v)) (back : ¬Graph.Growth.Twice G f (R v) (f w))
+  (old : f w ∈ Finset.image f (S (f v))) : Graph.Growth.FourEdges G f R w v
+EarlyColors.Graph.Growth.Joined.totals {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {e : ℕ} {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {C : Finset (Fin k)}
+  {Q : Fin k → V} {U : Finset V} {R : V → V} {I : Finset V} {Z : Finset (Fin k)}
+  (H : Graph.Growth.Joined G f x y I U R Z C Q e) (F : Graph.Growth.Family G f x y S (d + a) a T J)
+  (D : Graph.Growth.Study G f x y S d a) (M : Graph.Growth.Representatives G f x T J U R)
+  (rich : Graph.Growth.Rich T J (d + a) a) :
+  Graph.Growth.patternErrors G f R I + 2 * I.card ^ 2 ≤
+    Graph.Growth.tripleErrors G f T + 2 * I.card * (d + a + a + e + 5)
+EarlyColors.Graph.Growth.Joined.merge {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {e : ℕ} {S : Fin k → Finset V} {x y : V} {T : Finset V} {J : V → Finset (Fin k)} {C : Finset (Fin k)}
+  {P Q : Fin k → V} {U : Finset V} {R : V → V} {I : Finset V} {Z : Finset (Fin k)}
+  (H : Graph.Growth.Joined G f x y I U R Z C Q e) (M : Graph.Growth.Representatives G f x T J U R)
+  (p : Graph.Growth.TopPairs G f x y S C P Q) :
+  G.Clique (Finset.image R I ∪ Finset.image Q Z) ∧
+    (Finset.image R I).card = I.card ∧
+      (Finset.image Q Z).card = Z.card ∧
+        Finset.image R I ⊆ G.N x ∧ Finset.image Q Z ⊆ G.N y ∧ ∀ w ∈ I, {i ∈ C | Q i ∉ G.N (R w)}.card ≤ C.card - Z.card
+EarlyColors.Graph.Growth.joint_clique {K D A : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)}
+  {S : (j : ℕ) → Fin (K j) → Finset (V j)} {x y : (j : ℕ) → V j} {T : (j : ℕ) → Finset (V j)}
+  {J : (j : ℕ) → V j → Finset (Fin (K j))} {U : (j : ℕ) → Finset (V j)} {R : (j : ℕ) → V j → V j}
+  {C : (j : ℕ) → Finset (Fin (K j))} {P Q : (j : ℕ) → Fin (K j) → V j} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto (fun j => D j + A j) Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(D j + A j) / √↑(K j)) Filter.atTop (nhds 1))
+  (study : ∀ (j : ℕ), Graph.Growth.Study (G j) (f j) (x j) (y j) (S j) (D j) (A j)) (pos : ∀ (j : ℕ), 1 ≤ D j)
+  (good :
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      Graph.Growth.Family (G j) (f j) (x j) (y j) (S j) (D j + A j) (A j) (T j) (J j) ∧
+        Graph.Growth.Rich (T j) (J j) (D j + A j) (A j))
+  (he :
+    Filter.Tendsto
+      (fun j =>
+        ↑(Graph.Growth.pairErrors (G j) (f j) (x j) (y j) (T j) + Graph.Growth.tripleErrors (G j) (f j) (T j)) /
+          ↑(D j + A j) ^ 2)
+      Filter.atTop (nhds 0))
+  (chi : ∀ (j c : ℕ) (p : V j → Fin c), (G j).Proper p → K j ≤ c)
+  (rep : ∀ᶠ (j : ℕ) in Filter.atTop, Graph.Growth.Representatives (G j) (f j) (x j) (T j) (J j) (U j) (R j))
+  (tu : Filter.Tendsto (fun j => ↑(U j).card / ↑(D j + A j)) Filter.atTop (nhds 1))
+  (top :
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      Graph.Growth.TopPairs (G j) (f j) (x j) (y j) (S j) (C j) (P j) (Q j) ∧
+        Graph.Growth.Covered (G j) (f j) (S j) (P j) (C j) (T j) (J j))
+  (tc : Filter.Tendsto (fun j => ↑(C j).card / ↑(D j + A j) ^ 2) Filter.atTop (nhds 1)) :
+  ∃ I Z,
+    (∀ᶠ (j : ℕ) in Filter.atTop,
+        Graph.Growth.Joined (G j) (f j) (x j) (y j) (I j) (U j) (R j) (Z j) (C j) (Q j)
+          (Graph.Growth.radius (G j) (f j) (x j) (y j) (T j))) ∧
+      Filter.Tendsto (fun j => ↑(I j).card / ↑(D j + A j)) Filter.atTop (nhds 1) ∧
+        Filter.Tendsto (fun j => ↑(Z j).card / ↑(K j)) Filter.atTop (nhds 1) ∧
+          Filter.Tendsto (fun j => ↑(Graph.Growth.patternErrors (G j) (f j) (R j) (I j)) / ↑(D j + A j) ^ 2)
+            Filter.atTop (nhds 0)
+EarlyColors.Graph.Growth.Strong.change {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} {s : Finset V}
+  {v u p q : V} {i : Fin k} (H : Graph.Growth.CoreClique.Pivot G f s v f u)
+  (E : Graph.Growth.CoreClique.Arm G f s v u i p q) :
+  ∃ g,
+    Graph.Growth.CoreClique.Pivot G g s v g q ∧
+      g v = f v ∧ (∀ z ∈ s, g z = f z) ∧ ∀ (t : Fin k), t ≠ f v → t ≠ i → ∀ (z : V), g z = t ↔ f z = t
+EarlyColors.Graph.Growth.Strong.late {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {A C : Finset (Fin k)}
+  {P Q : Fin k → V} (H : Graph.Growth.TopPairs G f x y S C P Q) (D : Graph.Growth.Study G f x y S d a)
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (cover : Graph.Growth.Covered G f S P C T J)
+  (big : Graph.Growth.maxCross k (d + a) + 16 * (d + a + 1) < C.card) (cost : A.card ≤ d + a + 3) (pos : 1 ≤ d) :
+  ∃ b ∈ C,
+    b ∉ A ∧
+      (Graph.Growth.outsideBudget G f T (Q b)).card ≤ Graph.Growth.Strong.shortage k (d + a) C.card ∧
+        ∃ W ⊆ C \ A, 8 * (d + a + 1) + 3 < W.card ∧ ∀ m ∈ W, (S b).card ≤ (S m).card
+EarlyColors.Graph.Growth.Strong.Stage.clique {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f g : V → Fin k}
+  {s : Finset V} {v u : V} [Fintype V] {S : Fin k → Finset V} {x y : V} {n : ℕ} {A : Finset (Fin k)} {L B : Fin k → V}
+  {l : Fin k} (Z : Graph.Growth.Strong.Stage G f g x y S n s v u A L B) {W' : Finset (Fin k)} (sub : W' ⊆ A)
+  (sz : 8 * (n + 1) + 3 < W'.card) (hl : l ∈ A) (later : ∀ m ∈ W', (S l).card ≤ (S m).card) :
+  ∃ U, G.Clique U ∧ A.card ≤ U.card + (A ∩ Graph.Growth.targets G g (B l)).card
+EarlyColors.Graph.Growth.Strong.build {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a : ℕ} {T : Finset V} {J : V → Finset (Fin k)} {C : Finset (Fin k)}
+  {P Q : Fin k → V} (D : Graph.Growth.Study G f x y S d a) (H : Graph.Growth.TopPairs G f x y S C P Q)
+  (F : Graph.Growth.Family G f x y S (d + a) a T J) (cover : Graph.Growth.Covered G f S P C T J)
+  (big : Graph.Growth.maxCross k (d + a) + 16 * (d + a + 1) < C.card) (pos : 1 ≤ d) :
+  ∃ U, G.Clique U ∧ k ≤ U.card + (d + a) + 2 * (a + 1 + Graph.Growth.Strong.shortage k (d + a) C.card) + 6
+EarlyColors.Graph.Growth.Strong.sides {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k} [Fintype V]
+  {S : Fin k → Finset V} {x y : V} {d a n : ℕ} {C : Finset (Fin k)} {P Q : Fin k → V} {U : Finset V}
+  (D : Graph.Growth.Study G f x y S d a) (H : Graph.Growth.TopPairs G f x y S C P Q) (cl : G.Clique U)
+  (size : k ≤ U.card + (d + a) + n) :
+  ∃ W,
+    G.Clique W ∧
+      W ⊆ G.N y ∧
+        W.card = C.card ∧
+          (C.card ≤ (U ∩ G.N y).card + 2 * (d + a) + n + 1 ∨
+            Disjoint U W ∧ C.card ≤ (U ∩ G.N x).card + 2 * (d + a) + n + 1)
+EarlyColors.Graph.Growth.Strong.result {N K C : ℕ → ℕ} (sn : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (kr : Filter.Tendsto (fun j => ↑(K j) / ↑(N j) ^ 2) Filter.atTop (nhds 1))
+  (tc : Filter.Tendsto (fun j => ↑(C j) / ↑(N j) ^ 2) Filter.atTop (nhds 1)) :
+  Filter.Tendsto (fun j => ↑(Graph.Growth.Strong.shortage (K j) (N j) (C j)) / ↑(N j)) Filter.atTop (nhds 0) ∧
+    ∀ᶠ (j : ℕ) in Filter.atTop, Graph.Growth.maxCross (K j) (N j) + 16 * (N j + 1) < C j
+EarlyColors.Graph.Growth.strong_core {K D A : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)}
+  {S : (j : ℕ) → Fin (K j) → Finset (V j)} {x y : (j : ℕ) → V j} {T : (j : ℕ) → Finset (V j)}
+  {J : (j : ℕ) → V j → Finset (Fin (K j))} {C : (j : ℕ) → Finset (Fin (K j))} {P Q : (j : ℕ) → Fin (K j) → V j}
+  (kn : Filter.Tendsto K Filter.atTop Filter.atTop) (sn : Filter.Tendsto (fun j => D j + A j) Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(D j + A j) / √↑(K j)) Filter.atTop (nhds 1))
+  (study : ∀ (j : ℕ), Graph.Growth.Study (G j) (f j) (x j) (y j) (S j) (D j) (A j)) (pos : ∀ (j : ℕ), 1 ≤ D j)
+  (good : ∀ᶠ (j : ℕ) in Filter.atTop, Graph.Growth.Family (G j) (f j) (x j) (y j) (S j) (D j + A j) (A j) (T j) (J j))
+  (top :
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      Graph.Growth.TopPairs (G j) (f j) (x j) (y j) (S j) (C j) (P j) (Q j) ∧
+        Graph.Growth.Covered (G j) (f j) (S j) (P j) (C j) (T j) (J j))
+  (tc : Filter.Tendsto (fun j => ↑(C j).card / ↑(D j + A j) ^ 2) Filter.atTop (nhds 1))
+  (ck : Filter.Tendsto (fun j => ↑(C j).card / ↑(K j)) Filter.atTop (nhds 1)) :
+  ∃ E r,
+    Filter.Tendsto (fun j => ↑(E j) / ↑(D j + A j)) Filter.atTop (nhds 0) ∧
+      Filter.Tendsto (fun j => ↑(r j) / ↑(K j)) Filter.atTop (nhds 1) ∧
+        ∀ᶠ (j : ℕ) in Filter.atTop,
+          ∃ U W,
+            (G j).Clique U ∧
+              (G j).Clique W ∧
+                W ⊆ (G j).N (y j) ∧
+                  r j ≤ W.card ∧
+                    K j ≤ U.card + (D j + A j) + E j ∧
+                      (r j ≤ (U ∩ (G j).N (y j)).card ∨ Disjoint U W ∧ r j ≤ (U ∩ (G j).N (x j)).card)
+EarlyColors.Graph.Growth.extremal_structure {K D A : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)}
+  {S : (j : ℕ) → Fin (K j) → Finset (V j)} {x y : (j : ℕ) → V j} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (sn : Filter.Tendsto (fun j => D j + A j) Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(D j + A j) / √↑(K j)) Filter.atTop (nhds 1))
+  (study : ∀ (j : ℕ), Graph.Growth.Study (G j) (f j) (x j) (y j) (S j) (D j) (A j)) (pos : ∀ (j : ℕ), 1 ≤ D j)
+  (best : ∀ (j : ℕ), ∀ z ∈ (G j).N (x j), (G j).deg z ≤ (G j).deg (y j))
+  (chi : ∀ (j c : ℕ) (p : V j → Fin c), (G j).Proper p → K j ≤ c) : Graph.Growth.Boundary G K x y
+EarlyColors.Graph.Growth.clique_boundary {K : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)} {x y : (j : ℕ) → V j}
+  {N : ℕ → ℕ} (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => ↑(N j) / √↑(K j)) Filter.atTop (nhds 1))
+  (size : ∀ (j : ℕ), Fintype.card (V j) = 2 * K j + N j) (hard : ∀ (j : ℕ), (G j).Hard (f j))
+  (chi : ∀ (j c : ℕ) (p : V j → Fin c), (G j).Proper p → K j ≤ c) (first : ∀ (j : ℕ), (G j).First (x j))
+  (edge : ∀ (j : ℕ), y j ∈ (G j).N (x j)) (best : ∀ (j : ℕ), ∀ z ∈ (G j).N (x j), (G j).deg z ≤ (G j).deg (y j)) :
+  Graph.Growth.Boundary G K x y
+EarlyColors.Graph.Growth.minimum_cliques {K : ℕ → ℕ} {V : ℕ → Type} [(j : ℕ) → DecidableEq (V j)]
+  [(j : ℕ) → Fintype (V j)] {G : (j : ℕ) → Graph (V j)} {f : (j : ℕ) → V j → Fin (K j)} {x y : (j : ℕ) → V j}
+  (kn : Filter.Tendsto K Filter.atTop Filter.atTop)
+  (hyp : Filter.Tendsto (fun j => Paper.normExcess Paper.m (K j)) Filter.atTop (nhds 1))
+  (size : ∀ (j : ℕ), Fintype.card (V j) = Paper.m (K j)) (hard : ∀ (j : ℕ), (G j).Hard (f j))
+  (chi : ∀ (j c : ℕ) (p : V j → Fin c), (G j).Proper p → K j ≤ c) (first : ∀ (j : ℕ), (G j).First (x j))
+  (edge : ∀ (j : ℕ), y j ∈ (G j).N (x j)) (best : ∀ (j : ℕ), ∀ z ∈ (G j).N (x j), (G j).deg z ≤ (G j).deg (y j)) :
+  Graph.Growth.Boundary G K x y
+inductive EarlyColors.Graph.Schedule : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → Graph V → Bool → (V → ℕ) → (V → Fin k) → Finset V → List V → Finset V → Prop
+number of parameters: 7
+constructors:
+EarlyColors.Graph.Schedule.stop : ∀ {V : Type} [inst : DecidableEq V] {k : ℕ} {G : Graph V} {d : Bool} {ρ : V → ℕ}
+  {f : V → Fin k} {s : Finset V}, G.Schedule d ρ f s [] s
+EarlyColors.Graph.Schedule.next : ∀ {V : Type} [inst : DecidableEq V] {k : ℕ} {G : Graph V} {d : Bool} {ρ : V → ℕ}
+  {f : V → Fin k} {s t : Finset V} {l : List V} {v : V},
+  G.Win d ρ f s v → G.Schedule d ρ f (insert v s) l t → G.Schedule d ρ f s (v :: l) t
+def EarlyColors.Graph.AllEarly : {V : Type} →
+  [inst : DecidableEq V] → {k : ℕ} → Graph V → (V → Fin k) → Finset V → List V → Prop :=
+fun {V} [DecidableEq V] {k} G f x x_1 => List.brecOn (motive := fun x => Finset V → Prop) x_1 (Graph.AllEarly._f G f) x
+EarlyColors.Graph.fixed_prefix {V : Type} [DecidableEq V] {G : Graph V} {t : Finset V} {d : Bool} {k : ℕ}
+  {f : V → Fin k} {l : List V} [Fintype V] (h : G.Schedule d (fun x => 0) f ∅ l t) :
+  ∃ ρ, Function.Injective ρ ∧ ∀ (g : V → Fin k), (∀ z ∈ t, g z = f z) → G.Schedule d ρ g ∅ l t
+EarlyColors.Graph.Schedule.balance {V : Type} [DecidableEq V] {G : Graph V} {s t : Finset V} {d : Bool} {k : ℕ}
+  {f : V → Fin k} {ρ : V → ℕ} {l : List V} [Fintype V] (h : G.Schedule d ρ f s l t) (conn : G.Connected) :
+  G.charges f s l + max 2 (Finset.image f s).card ≤ max 2 (Finset.image f t).card ∧
+    (G.charges f s l + max 2 (Finset.image f s).card = max 2 (Finset.image f t).card ↔ G.AllEarly f s l)
+EarlyColors.Graph.Trace.schedule {V : Type} [DecidableEq V] {G : Graph V} {s : Finset V} {d : Bool} {k m : ℕ}
+  {f : V → Fin k} {ρ : V → ℕ} [Fintype V] (h : G.Trace d ρ f s m) :
+  ∃ l, G.Schedule d ρ f s l Finset.univ ∧ G.charges f s l = m
+EarlyColors.Graph.introduction_count {V : Type} [DecidableEq V] {G : Graph V} {d : Bool} {k m : ℕ} {f : V → Fin k}
+  {ρ : V → ℕ} [Fintype V] (run : G.Trace d ρ f ∅ m) (conn : G.Connected) (two : 2 ≤ k) (ok : G.Proper f)
+  (chi : ∀ (c : ℕ) (p : V → Fin c), G.Proper p → k ≤ c) :
+  m ≤ k - 2 ∧ ∃ l, G.Schedule d ρ f ∅ l Finset.univ ∧ G.charges f ∅ l = m ∧ (m = k - 2 ↔ G.AllEarly f ∅ l)
+EarlyColors.Graph.Growth.Book.witness_set {V : Type} [DecidableEq V] {G : Graph V} {k : ℕ} {f : V → Fin k}
+  {s : Finset V} {i : Fin k} [Fintype V] {e : ℕ} {S : Fin k → Finset V} (B : Graph.Growth.Book G f s S e)
+  (roots : Graph.Growth.Roots G f s S) {b : ℕ} (paid : i ∉ Finset.image f s) (lo : 3 ≤ (Graph.Growth.cls f i).card)
+  (hi : (Graph.Growth.cls f i).card ≤ b + 1) :
+  ∃ U ⊆ Graph.Growth.cls f i,
+    U.card + 2 = (Graph.Growth.cls f i).card ∧
+      ∀ (j : Fin k),
+        Graph.Growth.Request G f s S i j →
+          2 * (e + 2 + 5 * b * (e + 1)) + e + 1 < (Graph.Growth.rest f S j).card →
+            ∃ z ∈ U, Graph.Growth.Supports G f S i j z
+$ lake env lean --stdin
+'EarlyColors.Compact.V.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.cheapSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.small_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.chooseBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.march' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.cap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.low_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.price_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.price_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.sat_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.extremal_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.least_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.least_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.full_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.full_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.rigid_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.one_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.nat_sqrt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.ceil_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.main_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.all_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sparse_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.pair_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sqrtTiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.forced_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.can_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.out_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.free_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.many_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.multi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.conc_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.other_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.bulkle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.deficit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.with_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.tailSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.firstPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.takeArm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.lastEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.strong_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.Stage.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.sameEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Strong.sameDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Schedule.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trace.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.introduction_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.clC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.clB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.colorZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.colorY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.xt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.degLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.startEarly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.pickT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.clH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.Hpalette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.Hmove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.satY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.satFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.pickY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.undirected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.sizeJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.inB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.imageY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.yuis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.gsz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.uinter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.pickU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.costly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.V.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Delay.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Win.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Win.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Win.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trace.pop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trace.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trace.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Ranked.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.via' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Win.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Win.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trace.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.witness_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.ClosedPair.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.ClosedPair.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.ClosedPair.transport_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.ClosedPair.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.resources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.limitZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.mem_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.left_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.yout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.t_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.Par.cap_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.Par.in_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.Par.cut_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.Par.sizeMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.Par.sizeSkip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sbase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.rsub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.nearT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.seenT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.countT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.special_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.rootFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.realUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.realLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.gap23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.starLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.threeStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.limits_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.limits_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.limits_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.base_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.upperStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.sandwichStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.starLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.barrier_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.mark_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.y_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.same_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.base_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.all_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.is_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.is_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sameR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sameZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sameX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.onB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.x_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degZeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.degL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.zval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.main0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.skip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.ex_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.boost_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sizeL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.undirected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.smax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.size0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.sw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.distinctColors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.base₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Flex.V.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.pickCheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.RankedPast.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Greedy.touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.history_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.greedyTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.chooseTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.limitZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.mem_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.left_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.yout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.t_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.bulk_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.trim_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.high_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.k_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.margin_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.high_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Locked.past_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Opening.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Opening.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Opening.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.high_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Sheet.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.kept_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.before_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.limited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.uniquely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CanFree.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.match_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.noLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.charged_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.cross_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Escape.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.shift_to_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.thin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.clipFraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sqTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.oSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.crossLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.cutLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.smallDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.patternsLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.outside_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.job' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.job_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.can_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Joined.rr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Joined.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Joined.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.joint_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Escape.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.TopPairs.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.FourEdges.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Joined.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Joined.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sbase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.rsub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.nearT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.seenT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.countT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.special_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.sqrtInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.limits_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.limits_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.full_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.limit_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.closed_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.zeroBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.drop_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.excess_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.clique_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.minimum_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.implicit_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Example.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Schedule.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Schedule.past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Schedule.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Schedule.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.fixed_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.mark_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.y_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.same_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.base_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.all_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.is_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.is_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sameC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sameR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sameZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sameX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.onB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.x_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.local_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.weightedCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.weightedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.pairCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degZeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.degL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.zval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.main0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.skip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.ex_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.boost_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sizeL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.undirected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sqrt_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.lowpair_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.small_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.pair_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.no_doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.absent_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.unused_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.large_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.smax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.size0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.sw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.investigate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.lowpair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.past_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.length_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.prefixCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Route.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.linked_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Route.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Route.freeRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Route.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.prefix_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.distinctColors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paired.V.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.flex_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.repSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.repGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.exactR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.pickBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.finishBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.costBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.enough_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.moreDeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.leftx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.frontmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.secondNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.startG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.boostZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.switchSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.disjoint_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.target_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.large_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Data.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.natReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.eventual_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.beta_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.extremal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.precolour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.sandwich_of_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.limits_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.minimum_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.minimum_three_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Paper.compact_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.firstPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.after4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Switch.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Last.flip' does not depend on any axioms
+'EarlyColors.Graph.Sync.Added.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.key_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.key_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.key_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.compare_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.change_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Common.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Common.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Common.atMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.first_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Hit.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Hit.second_or_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Hit.prefix_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Common.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Common.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Hit.unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.ranked_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Added.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Free.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Before.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.trip_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.pair_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.vacancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.pair_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.near_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Request.pastEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.three_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.edge_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.redirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.paired_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.many_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.miss_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.trim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.picked_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.single_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Allocation.private_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Study.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.neq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.gap_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.trim_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.trim_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.little_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.family_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.error_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.proportions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.rigid_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.countFlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.bills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.flipFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Family.total_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.delay_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.turn_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sync.Hit.minimum_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.withinBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.noCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.four_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.three_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.noEarlyCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.hard_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pair.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pivot.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pivot.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pivot.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pivot.secondFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pool.badCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pool.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pool.first_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pool.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.CoreClique.Pool.clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Position.can' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Position.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Position.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.exists_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.error_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Rooting.zero_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Rooting.lower_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Rooting.touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Rooting.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.bags_to_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.width_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.injective' does not depend on any axioms
+'EarlyColors.Bridge.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.colored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.chromatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Bridge.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.zero_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.close_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.end_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.change_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.adjacent_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.follow_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.adjust_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.initial_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.make_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.add_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.minimal_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.extend_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.extension_from_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.Params.cap_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.sizeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.sizeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.sizeZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.sizeL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.sizeT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.yB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.sizeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.undirected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.degT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.cliqueA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.cliqueB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.xA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.chi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.V.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.two_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.disjoint_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.ranked_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.until_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.second_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Frame.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.borders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.seen_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.top_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.linked_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.linked_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.choose_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.ranked_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.two_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.not_done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.ranked_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.step_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.flex_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.guided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.high_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.fill_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.high_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.shield_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.shield_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.high_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.high_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.path_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.top_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.ranked_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.part_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.part_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.part_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.local_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.shift_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.split_used' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.split_seen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.shift_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.local_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.local_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.ranked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.merge_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.chain_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.hit_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.max_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.kempe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.high_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.few_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.run_from_flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.order_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.clique_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.clique_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.sat_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.uncons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.tight_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.rename_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.rename_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.rename_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.used_rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.rename_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.split_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.split_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.paste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Join.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.outer_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sparse.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sparse.neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sparse.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sparse.only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Sparse.no_full_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.restrict_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.open_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.advance_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.advance_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Gap.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.walk_to_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.phases_to_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.phase_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.erase_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.change_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.static_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.low_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.inside_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Settled.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Settled.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Settled.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Settled.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Settled.almost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Settled.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cardA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cardB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cardL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cardH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.yB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cardR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.degX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.degZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.degA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.degB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.degL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.degH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.ca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.xa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.clx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Hard.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Hard.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Hard.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Hard.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Hard.small_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Hard.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.strong_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.sharp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.exact_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Tree.root_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Tree.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Tree.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Tree.table_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.erase_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.add_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.one_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.sat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.sat_border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.saturated_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.quiet_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.pick_to_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.from_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.walk_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.lift_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.cert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.first_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.cert_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.certificate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.no_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Sharp.U.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.same_seen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Trap.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.triangle_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Square.triangle_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.rootUp_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.growth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.gap_tends_to_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.growth_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.final_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.large_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.omit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.pool_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.target_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.mem_cls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sum_cls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.sum_cnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.cnt_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.one_cnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.two_cnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.count_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.min_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.extra_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.paid_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.witness_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Locked.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Locked.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Locked.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Locked.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.helper_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.from_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.delivery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.helper_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.group_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Panel.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Panel.capacities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.tail_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.cover_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.refined_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.refined_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.liminf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Apart.rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.split_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Request.some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.PrivateFor.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Request.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.pair_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.one_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Panel.lower_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Panel.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Panel.dense_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.Panel.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.rigid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Rigid.near_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Compact.full_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.preciseTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.other_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.root_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.all_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.few_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.few_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.few_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.later_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.later_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.Graph.Growth.Book.test_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.degL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sameC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sameR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sameZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sameX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.onB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.x_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.sizeL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.undirected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.cap_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.in_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.cut_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.sizeMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.sizeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.sizeSkip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.Par.sizeBoost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.no_small_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.base_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.all_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.is_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.is_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.first_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.limitZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyColors.SplitBound.V.pickT' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 1027 named theorems across all six libraries.
+Completion covers all 193 project modules, including their imports.
+$ lake env leanchecker --fresh -v Completion
+replaying Completion with --fresh
+$ lake env ~/.elan/toolchains/leanprover--lean4---v4.37.1/bin/leanchecker-paranoid --fresh -v Completion
+replaying Completion with --fresh
+Negative controls. Only lines 4 to 8 should be rejected.
+import Completion
+open EarlyColors.SplitBound
+example : (173:ℕ)*173 ≤ 3*10000 ∧ 3*10000 < 174*174 := by decide
+example : (432 : ℕ) ≤ 431 := by decide
+example : (4*10000+4 : ℕ) ≤ (173+2*2+22)*(173+2*2+22) := by decide
+example : (2 : Fin 9) ∈ (EarlyColors.Example.g false).N 0 := by decide
+example : (2:ℤ)*1*2 - 2*1^2 = 2*1*2 - 3*1^2 := by decide
+example : EarlyColors.Delay.V.turn ⟨4,5,false,by decide,by decide,by decide⟩ = 6 := by decide
+
+$ lake env lean --stdin
+<stdin>:4:32: error: Tactic `decide` proved that the proposition
+  432 ≤ 431
+is false
+<stdin>:5:60: error: Tactic `decide` proved that the proposition
+  4 * 10000 + 4 ≤ (173 + 2 * 2 + 22) * (173 + 2 * 2 + 22)
+is false
+<stdin>:6:64: error: Tactic `decide` proved that the proposition
+  2 ∈ (EarlyColors.Example.g false).N 0
+is false
+<stdin>:7:50: error: Tactic `decide` proved that the proposition
+  2 * 1 * 2 - 2 * 1 ^ 2 = 2 * 1 * 2 - 3 * 1 ^ 2
+is false
+<stdin>:8:87: error: Tactic `decide` proved that the proposition
+  EarlyColors.Delay.V.turn { m := 4, r := 5, small := false, low := ⋯, pos := ⋯, early := ⋯ } = 6
+is false
+PASS. All requested checks succeeded. All five negative controls rejected.
